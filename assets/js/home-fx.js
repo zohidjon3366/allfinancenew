@@ -38,7 +38,7 @@
       return r?[{...r,id:b.id,name:b.name,stale:b.stale}]:[];
     }).sort(sort);
     if(!direct.length&&!external.length){out.textContent=missing;return;}
-    const limit=Math.max(8,12-direct.length);
+    const limit=Math.max(4,6-direct.length);
     const total=direct.length+external.length;
     out.innerHTML='<table class="home-fx-table"><thead><tr>'+[logo,bank,buy,sell].map(x=>'<th scope="col">'+esc(x)+'</th>').join('')+'</tr></thead>'+
       group(desk,direct,Infinity)+group(other,external,limit,'home-fx-other')+'</table>'+

@@ -36,3 +36,28 @@
  .home-fx-table thead th:first-child{width:19%}
  .home-fx-table thead th:nth-child(2){width:39%}
 }
+
+/* Keep the exchange table secondary to services and give it a readable width. */
+.home-service-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:2rem;align-items:start}
+.home-services,.home-fx{min-width:0}
+.home-fx{width:100%;max-width:600px;justify-self:start}
+.home-fx-top{padding:1rem;gap:.6rem;flex-wrap:wrap}
+.home-fx-top h2{font-size:clamp(1.2rem,2vw,1.5rem)}
+.home-fx-tag{font-size:.7rem}
+.home-fx-date{flex-direction:row;align-items:center;gap:.4rem;padding:.3rem .45rem}
+.home-fx-date time{font-size:.78rem}
+.home-fx-date span{font-size:.67rem}
+.home-fx-table{font-size:clamp(.74rem,1.25vw,.85rem)}
+.home-fx-table :is(th,td){padding:.42rem clamp(.3rem,1vw,.55rem)}
+.home-fx-logo img{height:24px}
+.home-fx-foot{padding:.72rem .85rem;gap:.42rem}
+.home-fx-foot p,.home-fx-foot a{font-size:.79rem}
+@media(min-width:1040px){
+ .home-service-layout{grid-template-columns:minmax(0,1fr) minmax(360px, min(36%, 440px));gap:clamp(1.6rem,3vw,2.6rem)}
+ .home-service-layout .home-services .services-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .home-services{grid-area:1 / 1}
+ .home-fx{grid-area:1 / 2;margin-top:.1rem}
+}
+@media(max-width:640px){
+ .home-fx{max-width:none}
+}

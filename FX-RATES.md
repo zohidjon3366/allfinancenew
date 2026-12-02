@@ -16,7 +16,7 @@ It never contacts a provider for an individual page view.
 - Sources are attributed in the UI. No scraping or reuse from valyutalarkursi.uz;
   no promise that a branch will accept these indicative quotes.
 
-The four homepages display a USD/UZS table after the hero and key figures.
+The four homepages display a compact USD/UZS sidebar to the right of the services on wide screens, or above the services on narrow screens. Extra rows can be expanded in place.
 It groups confirmed exchange-office quotes separately from channel-unspecified
 quotes. Bank logos are size-optimized local assets from the [Central Bank
 directory](https://cbu.uz/en/credit-organizations/banks/head-offices/), mapped
