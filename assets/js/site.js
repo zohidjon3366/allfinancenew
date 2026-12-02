@@ -216,7 +216,7 @@ if (consultForm) {
     requestAnimationFrame(function () { return elements.forEach(function (element) { return observer.observe(element); }); });
 })();
 var calcLabels = {
-    uz: ["Hisoblaş asosi: Basic", "QQS guruhi", "aylanma soliği guruhi", "Xodimlar", "Hisob-fakturalar", "Bank operatsiyalari", "Import-eksport", "Yaxlitlaş", "Bazaviy hisob: 5 xodimgacha, oyiga 30 ta fakturagacha va 50 ta bank operatsiyasigacha.", "söm"],
+    uz: ["Hisoblaş asosi: Basic", "QQS guruhi", "aylanma soliği guruhi", "Xodimlar", "Hisob-fakturalar", "Bank operatsiyalari", "Import-eksport", "Yaxlitlaş", "Bazaviy hisob: 5 xodimgaça, oyiga 30 ta fakturagaça va 50 ta bank operatsiyasigaça.", "söm"],
     ru: ["Базовый тариф: Basic", "НДС", "налог с оборота", "Сотрудники", "Счета-фактуры", "Банковские операции", "Импорт и экспорт", "Округление", "В базовый расчет входят до 5 сотрудников, 30 счетов-фактур и 50 банковских операций в месяц.", "сум"],
     en: ["Base plan: Basic", "VAT", "turnover tax", "Employees", "Invoices", "Bank transactions", "Import and export", "Rounding", "The base estimate covers up to 5 employees, 30 invoices and 50 bank transactions per month.", "UZS"],
     zh: ["基础套餐：Basic", "增值税", "营业额税", "员工", "发票", "银行交易", "进出口", "取整", "基础预估覆盖最多5名员工，以及每月最多30张发票和50笔银行交易。", "乌兹别克斯坦苏姆"]

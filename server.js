@@ -3,6 +3,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const consultSecurity = require('./consult-security');
+const { uzDisplay, uzArticleHtml, uzUsefulView } = require('./uz-copy');
 
 const ROOT = __dirname;
 const PORT = Number(process.env.PORT || 3000);
@@ -224,11 +225,16 @@ function teamLangPart(item, lang) {
 }
 function localizedTeamItem(item, lang) {
   const normalized = normalizeTeamItem(item);
+  const selected = teamLangPart(normalized, lang);
+  if (lang === 'uz') {
+    // Full names remain as entered in the CMS.
+    for (const key of ['role', 'experienceText', 'bio']) selected[key] = uzDisplay(selected[key]);
+  }
   return {
     id: normalized.id,
     order: normalized.order,
     image: normalized.image,
-    ...teamLangPart(normalized, lang)
+    ...selected
   };
 }
 function validateTeamInput(data, existingId = '') {
@@ -243,11 +249,11 @@ function validateTeamInput(data, existingId = '') {
       bio: String(part.bio || '').trim()
     };
   }
-  if (!translations.uz.name || translations.uz.name.length < 3) throw new Error('Özbekça F.I.Sh. majburiy');
+  if (!translations.uz.name || translations.uz.name.length < 3) throw new Error('Özbekça F.I.Ş. majburiy');
   if (!translations.uz.role || translations.uz.role.length < 2) throw new Error('Özbekça lavozim majburiy');
   if (!translations.uz.experienceText || translations.uz.experienceText.length < 3) throw new Error('Özbekça tajriba/maʼlumot majburiy');
   for (const lang of SUPPORTED_LANGS) {
-    if (translations[lang].name.length > 160) throw new Error(`${lang.toUpperCase()}: F.I.Sh. juda uzun`);
+    if (translations[lang].name.length > 160) throw new Error(`${lang.toUpperCase()}: F.I.Ş. juda uzun`);
     if (translations[lang].role.length > 120) throw new Error(`${lang.toUpperCase()}: lavozim juda uzun`);
     if (translations[lang].experienceText.length > 800) throw new Error(`${lang.toUpperCase()}: tajriba matni juda uzun`);
     if (translations[lang].bio.length > 1200) throw new Error(`${lang.toUpperCase()}: izoh juda uzun`);
@@ -420,7 +426,12 @@ function localizedNewsItem(item,lang){
   const normalized=normalizeNewsItem(item);
   const selected=normalized.translations?.[lang]||{};
   const {translations,...meta}=normalized;
-  return {...meta,title:String(selected.title||'').trim(),category:String(selected.category||'').trim(),excerpt:String(selected.excerpt||'').trim(),content:String(selected.content||'').trim()};
+  const localized = {...meta,title:String(selected.title||'').trim(),category:String(selected.category||'').trim(),excerpt:String(selected.excerpt||'').trim(),content:String(selected.content||'').trim()};
+  if (lang === 'uz') {
+    for (const key of ['title', 'category', 'excerpt']) localized[key] = uzDisplay(localized[key]);
+    localized.content = uzArticleHtml(localized.content);
+  }
+  return localized;
 }
 
 function validateNewsInput(data, existingId = '') {
@@ -617,7 +628,8 @@ async function getUsefulData(slug, force = false, lang = 'uz') {
   if (!found) return null;
   let updatedAt = new Date().toISOString();
   try { updatedAt = fs.statSync(USEFUL_STATIC_FILE).mtime.toISOString(); } catch {}
-  return { ...usefulTranslate(found, lang), updatedAt, fromCache: false, internal: true };
+  const localized = usefulTranslate(found, lang);
+  return { ...(lang === 'uz' ? uzUsefulView(localized) : localized), updatedAt, fromCache: false, internal: true };
 }
 
 
@@ -809,6 +821,7 @@ function hasKeys(value) {
   return plainObject(value) && Object.keys(value).length > 0;
 }
 function publicUsefulSection(section, lang) {
+  const display = data => lang === 'uz' ? uzUsefulView(data, { cyrillic: data.kind === 'calendar' && data.til === 'uz-Cyrl' }) : data;
   const base = deepClone(section || {});
   const langData = plainObject(base.langData) ? base.langData : null;
   delete base.langData;
@@ -822,10 +835,10 @@ function publicUsefulSection(section, lang) {
       merged.subtitle = base.subtitle;
       merged.sourceName = base.sourceName;
       merged.sourceUrl = base.sourceUrl;
-      return merged;
+      return display(merged);
     }
   }
-  return base;
+  return display(base);
 }
 function usefulPublicPayload(lang){
   const store = readUsefulCustom();
@@ -836,7 +849,7 @@ function usefulPublicPayload(lang){
 function sanitizeUsefulSection(input, existingSlug){
   const section = input && typeof input === 'object' ? input : {};
   const slug = String(section.slug || existingSlug || '').trim().toLowerCase();
-  if (!/^[a-z0-9-]+$/.test(slug)) throw new Error('Bo‘lim slug qiymati noto‘g‘ri');
+  if (!/^[a-z0-9-]+$/.test(slug)) throw new Error('Bölim slug qiymati notöğri');
   const kind = String(section.kind || '').trim() || slug;
   const title = section.title && typeof section.title === 'object' ? section.title : {};
   const subtitle = section.subtitle && typeof section.subtitle === 'object' ? section.subtitle : {};
@@ -852,7 +865,7 @@ function sanitizeUsefulSection(input, existingSlug){
       out.langData[l] = value && typeof value === 'object' && !Array.isArray(value) ? value : {};
     }
   }
-  if (!out.title.uz) throw new Error('O‘zbekcha sarlavha majburiy');
+  if (!out.title.uz) throw new Error('Özbekça sarlavha majburiy');
   return out;
 }
 
@@ -886,7 +899,7 @@ const server = http.createServer(async (req, res) => {
       pathname = decodeURIComponent(url.pathname);
     } catch (error) {
       if (error instanceof URIError || error.code === 'ERR_INVALID_URL') {
-        return sendJson(res, 400, { message: 'Noto‘g‘ri URL' });
+        return sendJson(res, 400, { message: 'Notöğri URL' });
       }
       throw error;
     }
@@ -905,10 +918,11 @@ const server = http.createServer(async (req, res) => {
       const lang = SUPPORTED_LANGS.includes(url.searchParams.get('lang')) ? url.searchParams.get('lang') : 'uz';
       const store = readUsefulCustom();
       const section = store.sections && store.sections[usefulCustomMatch[1]];
-      if (!section) return sendJson(res, 404, { message: 'Foydali bo‘lim topilmadi' });
+      if (!section) return sendJson(res, 404, { message: 'Foydali bölim topilmadi' });
       const localized = publicUsefulSection(section, lang);
       if (['calendar', 'rent'].includes(usefulCustomMatch[1])) {
-        localized.verifiedUseful = require('./data/verified-useful/' + usefulCustomMatch[1] + '.json');
+        const verified = require('./data/verified-useful/' + usefulCustomMatch[1] + '.json');
+        localized.verifiedUseful = lang === 'uz' ? uzUsefulView(verified) : verified;
       }
       return sendJson(res, 200, localized);
     }
@@ -941,7 +955,7 @@ const server = http.createServer(async (req, res) => {
       const lang = SUPPORTED_LANGS.includes(url.searchParams.get('lang')) ? url.searchParams.get('lang') : 'uz';
       const slug = usefulMatch[1];
       const data = await getUsefulData(slug, url.searchParams.get('refresh') === '1', lang);
-      if (!data) return sendJson(res, 404, { message: 'Foydali bo‘lim topilmadi' });
+      if (!data) return sendJson(res, 404, { message: 'Foydali bölim topilmadi' });
       return sendJson(res, 200, data);
     }
 
@@ -961,18 +975,18 @@ const server = http.createServer(async (req, res) => {
       if (!gate.ok) {
         console.warn('Blocked /api/consult:', gate.reason);
         if (gate.status === 415) return sendJson(res, 415, { message: 'JSON formati talab qilinadi' });
-        return sendJson(res, 429, { message: 'Juda ko‘p murojaat. Keyinroq urinib ko‘ring.' },
+        return sendJson(res, 429, { message: 'Juda köp murojaat. Keyinroq urinib köring.' },
           { 'Retry-After': String(gate.retryAfter) });
       }
       let data;
       try { data = consultSecurity.validate(await readJsonBody(req, 10_000)); }
       catch (error) {
-        if (error.message === 'INVALID_FIELDS') return sendJson(res, 400, { message: 'Ism yoki telefon raqami noto‘g‘ri' });
+        if (error.message === 'INVALID_FIELDS') return sendJson(res, 400, { message: 'Ism yoki telefon raqami notöğri' });
         if (error.message === 'SUSPICIOUS_SUBMISSION') {
           console.warn('Blocked /api/consult: malicious submission pattern');
-          return sendJson(res, 400, { message: 'Murojaat ma’lumotlari qabul qilinmadi' });
+          return sendJson(res, 400, { message: 'Murojaat maʼlumotlari qabul qilinmadi' });
         }
-        if (error.message === 'INVALID_JSON') return sendJson(res, 400, { message: 'Noto‘g‘ri JSON formati' });
+        if (error.message === 'INVALID_JSON') return sendJson(res, 400, { message: 'Notöğri JSON formati' });
         throw error;
       }
       let requests = [];
@@ -980,7 +994,7 @@ const server = http.createServer(async (req, res) => {
       if (!Array.isArray(requests)) requests = [];
       if (consultSecurity.isDuplicate(data, requests)) {
         console.warn('Blocked /api/consult: repeated phone or same message');
-        return sendJson(res, 429, { message: 'Ushbu raqamdan yaqinda murojaat yuborilgan.' },
+        return sendJson(res, 429, { message: 'Uşbu raqamdan yaqinda murojaat yuborilgan.' },
           { 'Retry-After': '600' });
       }
       data.createdAt = new Date().toISOString();

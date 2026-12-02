@@ -84,6 +84,13 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
 (function () {
     var LANG = (document.documentElement.lang || 'uz').toLowerCase().split('-')[0];
     var lang = ['uz', 'ru', 'en', 'zh'].includes(LANG) ? LANG : 'uz';
+    // Uzbek searches accept both the previous and revised alphabet.
+    function searchKey(value) {
+        var text = String(value || '').toLowerCase();
+        if (lang !== 'uz') return text;
+        return text.replace(/ö/g, 'o').replace(/ğ/g, 'g').replace(/ş/g, 'sh').replace(/ç/g, 'ch')
+            .replace(/[ \t]*[‘’ʻʼ'`][ \t]*/g, '').replace(/\s+/g, ' ').trim();
+    }
     var root = document.querySelector('[data-useful-custom-page]');
     var hub = document.querySelector('[data-useful-hub]');
     var infoBoxes = Array.from(document.querySelectorAll('[data-useful-info]'));
@@ -95,7 +102,7 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
         zh: ['一月', '二月', '三月', '四月', '五月', '六月', '七月', '八月', '九月', '十月', '十一月', '十二月']
     };
     var WEEKDAYS = {
-        uz: ['Du', 'Se', 'Cho', 'Pa', 'Ju', 'Sha', 'Ya'],
+        uz: ['Du', 'Se', 'Ço', 'Pa', 'Ju', 'Şa', 'Ya'],
         ru: ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'],
         en: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
         zh: ['一', '二', '三', '四', '五', '六', '日']
@@ -214,7 +221,7 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
         var d = normalizeInfoData(data);
         var metrics = (d.metrics || []).map(function (m) { return "<div><span>".concat(esc(t(m.label)), "</span><strong>").concat(esc(fmt(m.value)), "</strong></div>"); }).join('');
         var links = (d.links || []).slice(0, 8).map(function (l) { return "<a href=\"".concat(esc(l.url), "\" target=\"_blank\" rel=\"noopener noreferrer\">").concat(esc(t(l.title)), "</a>"); }).join('');
-        target.innerHTML = "<div class=\"bp-info-head\"><h3>".concat(esc(t(d.title)), "</h3><p>").concat(esc(t(d.subtitle)), "</p></div><div class=\"bp-info-list\">").concat(metrics || "<div><span>".concat(lang === 'ru' ? 'Нет данных' : lang === 'en' ? 'No data' : lang === 'zh' ? '无数据' : 'Maʼlumot yo‘q', "</span><strong>\u2014</strong></div>"), "</div><div class=\"quick-links-box\"><h4>").concat(lang === 'ru' ? 'Быстрый переход' : lang === 'en' ? 'Quick access' : lang === 'zh' ? '快捷入口' : 'Tezkor o‘tish', "</h4><div>").concat(links, "</div></div>");
+        target.innerHTML = "<div class=\"bp-info-head\"><h3>".concat(esc(t(d.title)), "</h3><p>").concat(esc(t(d.subtitle)), "</p></div><div class=\"bp-info-list\">").concat(metrics || "<div><span>".concat(lang === 'ru' ? 'Нет данных' : lang === 'en' ? 'No data' : lang === 'zh' ? '无数据' : 'Maʼlumot yöq', "</span><strong>\u2014</strong></div>"), "</div><div class=\"quick-links-box\"><h4>").concat(lang === 'ru' ? 'Быстрый переход' : lang === 'en' ? 'Quick access' : lang === 'zh' ? '快捷入口' : 'Tezkor ötiş', "</h4><div>").concat(links, "</div></div>");
     }
     function dateParts(value) {
         if (!value)
@@ -276,15 +283,15 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
         var raw = String(value || '').toLowerCase();
         var map = {
             hisobot: { uz: 'Hisobot', ru: 'Отчёт', en: 'Report', zh: '报表' },
-            tolov: { uz: 'To‘lov', ru: 'Платёж', en: 'Payment', zh: '付款' },
+            tolov: { uz: 'Tölov', ru: 'Платёж', en: 'Payment', zh: '付款' },
             boshqa: { uz: 'Boşqa', ru: 'Другое', en: 'Other', zh: '其他' },
-            hisobot_va_tolov: { uz: 'Hisobot / to‘lov', ru: 'Отчёт / платёж', en: 'Report / payment', zh: '报表/付款' },
-            reestr_va_tolov: { uz: 'Reyestr / to‘lov', ru: 'Реестр / платёж', en: 'Register / payment', zh: '登记/付款' },
+            hisobot_va_tolov: { uz: 'Hisobot / tölov', ru: 'Отчёт / платёж', en: 'Report / payment', zh: '报表/付款' },
+            reestr_va_tolov: { uz: 'Reyestr / tölov', ru: 'Реестр / платёж', en: 'Register / payment', zh: '登记/付款' },
             ariza: { uz: 'Ariza', ru: 'Заявление', en: 'Application', zh: '申请' },
-            tuzatish: { uz: 'Tuzatish', ru: 'Исправление', en: 'Correction', zh: '更正' },
+            tuzatish: { uz: 'Tuzatiş', ru: 'Исправление', en: 'Correction', zh: '更正' },
             malumotnoma: { uz: 'Maʼlumotnoma', ru: 'Справка', en: 'Reference', zh: '证明' }
         };
-        return map[raw === 'hisobot_tolov' ? 'hisobot_va_tolov' : raw] || (raw ? langObj(raw.replaceAll('_', ' ')) : langObj('Boshqa'));
+        return map[raw === 'hisobot_tolov' ? 'hisobot_va_tolov' : raw] || (raw ? langObj(raw.replaceAll('_', ' ')) : langObj(lang === 'uz' ? 'Boşqa' : 'Boshqa'));
     }
     var verifiedLabels = {
         uz: ['Rasmiy manba', 'Taqvim töliq emas. Özingizga taalluqli muddatni soliq kabinetidan tekşiring.', 'Tekşirilgan sana'],
@@ -421,14 +428,14 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
             return '<button type="button" class="bp-filter month-filter' + (key === month ? ' active' : '') + '" data-month="' + esc(key) + '" aria-pressed="' + (key === month) + '">' + esc(text) + '</button>';
         }).join('');
         var notice = d.verifiedUseful ? '<p class="bp-calendar-verification"><small>' + esc(verifiedLabels[lang][1]) + '</small> ' + checkedDate(d.verifiedUseful.checked) + '</p>' : '';
-        root.innerHTML = sectionHeader(d) + notice + "<div class=\"bp-controls\"><input class=\"bp-search\" data-search placeholder=\"".concat(lang === 'ru' ? 'Поиск по срокам' : lang === 'en' ? 'Search deadlines' : lang === 'zh' ? '搜索期限' : 'Muddatlar bo‘yicha qidirish', "\"><div class=\"bp-filters\"><button class=\"bp-filter active\" data-type=\"all\">").concat(lang === 'ru' ? 'Все' : lang === 'en' ? 'All' : lang === 'zh' ? '全部' : 'Hammasi', "</button><button class=\"bp-filter\" data-type=\"hisobot\">").concat(lang === 'ru' ? 'Отчет' : lang === 'en' ? 'Report' : lang === 'zh' ? '报表' : 'Hisobot', "</button><button class=\"bp-filter\" data-type=\"tolov\">").concat(lang === 'ru' ? 'Платеж' : lang === 'en' ? 'Payment' : lang === 'zh' ? '付款' : 'To‘lov', "</button><button class=\"bp-filter\" data-type=\"boshqa\">").concat(lang === 'ru' ? 'Другое' : lang === 'en' ? 'Other' : lang === 'zh' ? '其他' : 'Boshqa', "</button></div></div><div class=\"bp-month-strip\">").concat(monthButtons, "</div><div class=\"bp-calendar-list\" data-calendar-list></div>");
+        root.innerHTML = sectionHeader(d) + notice + "<div class=\"bp-controls\"><input class=\"bp-search\" data-search placeholder=\"".concat(lang === 'ru' ? 'Поиск по срокам' : lang === 'en' ? 'Search deadlines' : lang === 'zh' ? '搜索期限' : 'Muddatlar böyiça qidiriş', "\"><div class=\"bp-filters\"><button class=\"bp-filter active\" data-type=\"all\">").concat(lang === 'ru' ? 'Все' : lang === 'en' ? 'All' : lang === 'zh' ? '全部' : 'Hammasi', "</button><button class=\"bp-filter\" data-type=\"hisobot\">").concat(lang === 'ru' ? 'Отчет' : lang === 'en' ? 'Report' : lang === 'zh' ? '报表' : 'Hisobot', "</button><button class=\"bp-filter\" data-type=\"tolov\">").concat(lang === 'ru' ? 'Платеж' : lang === 'en' ? 'Payment' : lang === 'zh' ? '付款' : 'Tölov', "</button><button class=\"bp-filter\" data-type=\"boshqa\">").concat(lang === 'ru' ? 'Другое' : lang === 'en' ? 'Other' : lang === 'zh' ? '其他' : 'Boşqa', "</button></div></div><div class=\"bp-month-strip\">").concat(monthButtons, "</div><div class=\"bp-calendar-list\" data-calendar-list></div>");
         var list = root.querySelector('[data-calendar-list]');
         var type = 'all';
         var render = function () {
-            var q = (root.querySelector('[data-search]').value || '').toLowerCase();
+            var q = searchKey(root.querySelector('[data-search]').value);
             var rows = events.filter(function (e) {
                 var m = monthKey(e);
-                var hay = [t(e.title), t(e.description), t(e.weekday), e.type, e.count].join(' ').toLowerCase();
+                var hay = searchKey([t(e.title), t(e.description), t(e.weekday), e.type, e.count].join(' '));
                 return (month === 'all' || month === m) && (type === 'all' || (type === 'boshqa' ? !/hisobot|tolov/.test(e.type) : String(e.type || '').includes(type))) && (!q || hay.includes(q));
             });
             list.innerHTML = rows.length ? rows.map(function (e) {
@@ -485,7 +492,7 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
     }
     function renderWorkdays(data) {
         var d = normalizeWorkdaysData(data);
-        root.innerHTML = sectionHeader(d) + "<div class=\"bp-switch\"><button class=\"active\" data-work-mode=\"5\">5 ".concat(lang === 'ru' ? 'дней' : lang === 'en' ? 'days' : lang === 'zh' ? '天' : 'kunlik', "</button><button data-work-mode=\"6\">6 ").concat(lang === 'ru' ? 'дней' : lang === 'en' ? 'days' : lang === 'zh' ? '天' : 'kunlik', "</button></div><div class=\"bp-workday-months\">").concat((d.months || []).map(renderMonthCard).join(''), "</div><div class=\"bp-subblock\"><h3>").concat(lang === 'ru' ? 'Баланс рабочего времени' : lang === 'en' ? 'Working time balance' : lang === 'zh' ? '工作时间平衡' : 'Ish vaqti balansi', "</h3><div class=\"bp-table-card\"><table class=\"bp-table\"><thead><tr><th>").concat(lang === 'ru' ? 'Месяц' : lang === 'en' ? 'Month' : lang === 'zh' ? '月份' : 'Oy', "</th><th>").concat(lang === 'ru' ? 'Рабочие дни' : lang === 'en' ? 'Workdays' : lang === 'zh' ? '工作日' : 'Ish kuni', "</th><th>").concat(lang === 'ru' ? 'Рабочие часы' : lang === 'en' ? 'Work hours' : lang === 'zh' ? '工时' : 'Ish soati', "</th></tr></thead><tbody data-balance></tbody></table></div></div><div class=\"bp-subblock\"><h3>").concat(lang === 'ru' ? 'Нерабочие праздничные дни' : lang === 'en' ? 'Non-working holidays' : lang === 'zh' ? '非工作节假日' : 'Ishlanmaydigan bayram kunlari', "</h3><ul class=\"bp-clean-list\">").concat((d.holidays || []).map(function (h) { return "<li><strong>".concat(esc(h.date), "</strong> \u2014 ").concat(esc(t(h.name)), "</li>"); }).join(''), "</ul></div>");
+        root.innerHTML = sectionHeader(d) + "<div class=\"bp-switch\"><button class=\"active\" data-work-mode=\"5\">5 ".concat(lang === 'ru' ? 'дней' : lang === 'en' ? 'days' : lang === 'zh' ? '天' : 'kunlik', "</button><button data-work-mode=\"6\">6 ").concat(lang === 'ru' ? 'дней' : lang === 'en' ? 'days' : lang === 'zh' ? '天' : 'kunlik', "</button></div><div class=\"bp-workday-months\">").concat((d.months || []).map(renderMonthCard).join(''), "</div><div class=\"bp-subblock\"><h3>").concat(lang === 'ru' ? 'Баланс рабочего времени' : lang === 'en' ? 'Working time balance' : lang === 'zh' ? '工作时间平衡' : 'Iş vaqti balansi', "</h3><div class=\"bp-table-card\"><table class=\"bp-table\"><thead><tr><th>").concat(lang === 'ru' ? 'Месяц' : lang === 'en' ? 'Month' : lang === 'zh' ? '月份' : 'Oy', "</th><th>").concat(lang === 'ru' ? 'Рабочие дни' : lang === 'en' ? 'Workdays' : lang === 'zh' ? '工作日' : 'Iş kuni', "</th><th>").concat(lang === 'ru' ? 'Рабочие часы' : lang === 'en' ? 'Work hours' : lang === 'zh' ? '工时' : 'Iş soati', "</th></tr></thead><tbody data-balance></tbody></table></div></div><div class=\"bp-subblock\"><h3>").concat(lang === 'ru' ? 'Нерабочие праздничные дни' : lang === 'en' ? 'Non-working holidays' : lang === 'zh' ? '非工作节假日' : 'Işlanmaydigan bayram kunlari', "</h3><ul class=\"bp-clean-list\">").concat((d.holidays || []).map(function (h) { return "<li><strong>".concat(esc(h.date), "</strong> \u2014 ").concat(esc(t(h.name)), "</li>"); }).join(''), "</ul></div>");
         var body = root.querySelector('[data-balance]');
         var mode = '5';
         var render = function () { body.innerHTML = (d.balance || []).map(function (r) { return "<tr><td>".concat(esc(t(r.name)), "</td><td>").concat(esc(mode === '5' ? r.days5 : (r.days6 || r.days5)), "</td><td>").concat(esc(mode === '5' ? r.hours5 : (r.hours6 || r.hours5)), "</td></tr>"); }).join('') || "<tr><td colspan=\"3\">".concat(lang === 'ru' ? 'Данные не внесены' : lang === 'en' ? 'No data entered' : lang === 'zh' ? '未录入数据' : 'Maʼlumot kiritilmagan', "</td></tr>"); };
@@ -501,7 +508,7 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
             return ({ region: region, name: langObj(name), residential: residential, nonResidential: nonResidential, zone: extra.zone || '', isZone: !!extra.isZone, type: extra.type || '' });
         };
         if (Array.isArray(src.regions) && Array.isArray(src.rates) && src.rates.length) {
-            return __assign(__assign({}, src), { regions: src.regions, rows: src.rates, source: 'allfinance', stats: src.statistics || src.statistika || {}, unit: src.unit || src.olchov_birligi || "so‘m/m²/oy" });
+            return __assign(__assign({}, src), { regions: src.regions, rows: src.rates, source: 'allfinance', stats: src.statistics || src.statistika || {}, unit: src.unit || src.olchov_birligi || (lang === 'uz' ? "söm/m²/oy" : "so‘m/m²/oy") });
         }
         if (Array.isArray(src.hududlar)) {
             var regions = [];
@@ -539,7 +546,7 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
                             try {
                                 for (var _o = (e_5 = void 0, __values(Object.entries(nr))), _p = _o.next(); !_p.done; _p = _o.next()) {
                                     var _q = __read(_p.value, 2), key = _q[0], val = _q[1];
-                                    var labels = { omborxona: { uz: 'Omborxona', ru: 'Склад', en: 'Warehouse', zh: '仓库' }, ishlab_chiqarish: { uz: 'Ishlab chiqarish', ru: 'Производство', en: 'Production', zh: '生产' }, hunarmandchilik: { uz: 'Hunarmandchilik', ru: 'Ремесленничество', en: 'Handicraft', zh: '手工业' }, xizmat: { uz: 'Xizmat ko‘rsatish', ru: 'Услуги', en: 'Services', zh: '服务' }, umumiy_ovqatlanish: { uz: 'Umumiy ovqatlanish', ru: 'Общественное питание', en: 'Catering', zh: '餐饮' }, boshqalar: { uz: 'Boshqalar', ru: 'Прочие', en: 'Other', zh: '其他' }, savdo: { uz: 'Savdo', ru: 'Торговля', en: 'Trade', zh: '贸易' }, ofis: { uz: 'Ofis', ru: 'Офис', en: 'Office', zh: '办公室' } };
+                                    var labels = { omborxona: { uz: 'Omborxona', ru: 'Склад', en: 'Warehouse', zh: '仓库' }, ishlab_chiqarish: { uz: 'Işlab çiqariş', ru: 'Производство', en: 'Production', zh: '生产' }, hunarmandchilik: { uz: 'Hunarmandçilik', ru: 'Ремесленничество', en: 'Handicraft', zh: '手工业' }, xizmat: { uz: 'Xizmat körsatiş', ru: 'Услуги', en: 'Services', zh: '服务' }, umumiy_ovqatlanish: { uz: 'Umumiy ovqatlaniş', ru: 'Общественное питание', en: 'Catering', zh: '餐饮' }, boshqalar: { uz: 'Boşqalar', ru: 'Прочие', en: 'Other', zh: '其他' }, savdo: { uz: 'Savdo', ru: 'Торговля', en: 'Trade', zh: '贸易' }, ofis: { uz: 'Ofis', ru: 'Офис', en: 'Office', zh: '办公室' } };
                                     rows.push(makeRow(region, labels[key] || key.replaceAll('_', ' '), '', val, { zone: zoneName, type: key }));
                                 }
                             }
@@ -570,20 +577,20 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
                 }
                 finally { if (e_2) throw e_2.error; }
             }
-            return __assign(__assign({}, src), { regions: regions, rows: rows, source: 'buxgalterpro-json', stats: src.statistika || src.statistics || {}, unit: src.olchov_birligi || src.unit || "so‘m/m²/oy", headline: src.sarlavha || '' });
+            return __assign(__assign({}, src), { regions: regions, rows: rows, source: 'buxgalterpro-json', stats: src.statistika || src.statistics || {}, unit: src.olchov_birligi || src.unit || (lang === 'uz' ? "söm/m²/oy" : "so‘m/m²/oy"), headline: src.sarlavha || '' });
         }
-        return __assign(__assign({}, src), { regions: [], rows: [], source: 'empty', stats: src.statistika || src.statistics || {}, unit: src.olchov_birligi || src.unit || "so‘m/m²/oy" });
+        return __assign(__assign({}, src), { regions: [], rows: [], source: 'empty', stats: src.statistika || src.statistics || {}, unit: src.olchov_birligi || src.unit || (lang === 'uz' ? "söm/m²/oy" : "so‘m/m²/oy") });
     }
     function renderRent(data) {
         var d = normalizeRentData(data);
         var regions = d.regions || [];
         var rowsAll = d.rows || [];
         var allLabel = lang === 'ru' ? 'Все' : lang === 'en' ? 'All' : lang === 'zh' ? '全部' : 'Hammasi';
-        var noData = lang === 'ru' ? 'По этому региону данные пока не внесены' : lang === 'en' ? 'No data entered for this region yet' : lang === 'zh' ? '该地区尚无数据' : 'Bu hudud bo‘yicha maʼlumot hali kiritilmagan';
+        var noData = lang === 'ru' ? 'По этому региону данные пока не внесены' : lang === 'en' ? 'No data entered for this region yet' : lang === 'zh' ? '该地区尚无数据' : 'Bu hudud böyiça maʼlumot hali kiritilmagan';
         var regionButtons = ["<button class=\"active\" data-region=\"__all\">".concat(allLabel, "</button>")].concat(regions.map(function (r) { return "<button data-region=\"".concat(esc(r), "\">").concat(esc(r), "</button>"); })).join('');
         var stat = d.stats || {};
         var statBadges = [stat.hududlar_soni ? "".concat(stat.hududlar_soni, " ").concat(lang === 'ru' ? 'регионов' : lang === 'en' ? 'regions' : lang === 'zh' ? '个地区' : 'ta hudud') : '', stat.oddiy_shahar_tuman_qatorlari ? "".concat(stat.oddiy_shahar_tuman_qatorlari, " ").concat(lang === 'ru' ? 'строк' : lang === 'en' ? 'rows' : lang === 'zh' ? '行' : 'ta qator') : '', d.unit || ''].filter(Boolean).map(function (x) { return "<span class=\"bp-rent-stat\">".concat(esc(x), "</span>"); }).join('');
-        root.innerHTML = sectionHeader(d) + "<div class=\"bp-rent-layout\"><aside class=\"bp-region-list\">".concat(regionButtons, "</aside><div><div class=\"bp-rent-banner\"><span>\uD83D\uDCCB ").concat(esc(d.yil || 2026), " yil</span><h3>").concat(esc(d.headline || t(d.title)), "</h3><p>").concat(esc(t(d.subtitle)), "</p><div class=\"bp-rent-stats\">").concat(statBadges, "</div></div><div class=\"bp-controls\"><input class=\"bp-search\" data-rent-search placeholder=\"").concat(lang === 'ru' ? 'Поиск по городу, району или виду деятельности' : lang === 'en' ? 'Search city, district or activity' : lang === 'zh' ? '搜索城市、区或业务类型' : 'Shahar, tuman yoki faoliyat turini qidirish', "\"></div><div class=\"bp-table-card\"><table class=\"bp-table\"><thead><tr><th>").concat(lang === 'ru' ? 'Регион / город / район' : lang === 'en' ? 'Region / city / district' : lang === 'zh' ? '地区/城市/区域' : 'Hudud / shahar / tuman', "</th><th>").concat(lang === 'ru' ? 'Жилое' : lang === 'en' ? 'Residential' : lang === 'zh' ? '住宅' : 'Turar joy', "</th><th>").concat(lang === 'ru' ? 'Нежилое' : lang === 'en' ? 'Non-residential' : lang === 'zh' ? '非住宅' : 'Noturar joy', "</th></tr></thead><tbody data-rent-body></tbody></table></div></div></div>");
+        root.innerHTML = sectionHeader(d) + "<div class=\"bp-rent-layout\"><aside class=\"bp-region-list\">".concat(regionButtons, "</aside><div><div class=\"bp-rent-banner\"><span>\uD83D\uDCCB ").concat(esc(d.yil || 2026), " yil</span><h3>").concat(esc(d.headline || t(d.title)), "</h3><p>").concat(esc(t(d.subtitle)), "</p><div class=\"bp-rent-stats\">").concat(statBadges, "</div></div><div class=\"bp-controls\"><input class=\"bp-search\" data-rent-search placeholder=\"").concat(lang === 'ru' ? 'Поиск по городу, району или виду деятельности' : lang === 'en' ? 'Search city, district or activity' : lang === 'zh' ? '搜索城市、区或业务类型' : 'Şahar, tuman yoki faoliyat turini qidiriş', "\"></div><div class=\"bp-table-card\"><table class=\"bp-table\"><thead><tr><th>").concat(lang === 'ru' ? 'Регион / город / район' : lang === 'en' ? 'Region / city / district' : lang === 'zh' ? '地区/城市/区域' : 'Hudud / şahar / tuman', "</th><th>").concat(lang === 'ru' ? 'Жилое' : lang === 'en' ? 'Residential' : lang === 'zh' ? '住宅' : 'Turar joy', "</th><th>").concat(lang === 'ru' ? 'Нежилое' : lang === 'en' ? 'Non-residential' : lang === 'zh' ? '非住宅' : 'Noturar joy', "</th></tr></thead><tbody data-rent-body></tbody></table></div></div></div>");
         if (d.verifiedUseful && verifiedSource(d.verifiedUseful.source)) {
             var rentLaw = document.createElement('p');
             rentLaw.className = 'bp-rent-legal-note';
@@ -593,7 +600,7 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
         var body = root.querySelector('[data-rent-body]');
         var search = root.querySelector('[data-rent-search]');
         var activeRegion = '__all';
-        var render = function () { var q = (search.value || '').toLowerCase(); var rows = rowsAll.filter(function (r) { var hay = [r.region, t(r.name), r.type, r.zone, r.residential, r.nonResidential].join(' ').toLowerCase(); return (activeRegion === '__all' || r.region === activeRegion) && (!q || hay.includes(q)); }); if (!rows.length) {
+        var render = function () { var q = searchKey(search.value); var rows = rowsAll.filter(function (r) { var hay = searchKey([r.region, t(r.name), r.type, r.zone, r.residential, r.nonResidential].join(' ')); return (activeRegion === '__all' || r.region === activeRegion) && (!q || hay.includes(q)); }); if (!rows.length) {
             body.innerHTML = "<tr><td colspan=\"3\">".concat(noData, "</td></tr>");
             return;
         } var lastRegion = ''; body.innerHTML = rows.map(function (r) { var regionLine = activeRegion === '__all' && r.region !== lastRegion ? (lastRegion = r.region, "<tr class=\"bp-region-row\"><td colspan=\"3\">\uD83D\uDCCD ".concat(esc(r.region), "</td></tr>")) : ''; if (r.isZone)
@@ -614,9 +621,9 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
     }
     function renderLaws(data) {
         var d = normalizeLawsData(data);
-        root.innerHTML = sectionHeader(d) + "<div class=\"bp-controls\"><input class=\"bp-search\" data-law-search placeholder=\"".concat(lang === 'ru' ? 'Поиск документа' : lang === 'en' ? 'Search document' : lang === 'zh' ? '搜索文件' : 'Hujjat qidirish', "\"></div><div class=\"bp-law-grid\" data-law-grid></div>");
+        root.innerHTML = sectionHeader(d) + "<div class=\"bp-controls\"><input class=\"bp-search\" data-law-search placeholder=\"".concat(lang === 'ru' ? 'Поиск документа' : lang === 'en' ? 'Search document' : lang === 'zh' ? '搜索文件' : 'Hujjat qidiriş', "\"></div><div class=\"bp-law-grid\" data-law-grid></div>");
         var grid = root.querySelector('[data-law-grid]'), search = root.querySelector('[data-law-search]');
-        var render = function () { var q = (search.value || '').toLowerCase(); var rows = (d.items || []).filter(function (x) { return [t(x.category), t(x.title), t(x.note)].join(' ').toLowerCase().includes(q); }); grid.innerHTML = rows.map(function (x) { return "<a class=\"bp-law-item\" href=\"".concat(esc(x.url || '#'), "\" target=\"_blank\" rel=\"noopener noreferrer\"><span>").concat(esc(t(x.category)), "</span><strong>").concat(esc(t(x.title)), "</strong><em>").concat(esc(t(x.note)), "</em></a>"); }).join('') || "<div class=\"bp-empty-note\">".concat(lang === 'ru' ? 'Ничего не найдено' : lang === 'en' ? 'Nothing found' : lang === 'zh' ? '未找到' : 'Maʼlumot topilmadi', "</div>"); };
+        var render = function () { var q = searchKey(search.value); var rows = (d.items || []).filter(function (x) { return searchKey([t(x.category), t(x.title), t(x.note)].join(' ')).includes(q); }); grid.innerHTML = rows.map(function (x) { return "<a class=\"bp-law-item\" href=\"".concat(esc(x.url || '#'), "\" target=\"_blank\" rel=\"noopener noreferrer\"><span>").concat(esc(t(x.category)), "</span><strong>").concat(esc(t(x.title)), "</strong><em>").concat(esc(t(x.note)), "</em></a>"); }).join('') || "<div class=\"bp-empty-note\">".concat(lang === 'ru' ? 'Ничего не найдено' : lang === 'en' ? 'Nothing found' : lang === 'zh' ? '未找到' : 'Maʼlumot topilmadi', "</div>"); };
         search.addEventListener('input', render);
         render();
     }
@@ -694,7 +701,7 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
                         cards = ['calendar', 'workdays', 'rent', 'laws', 'links'];
                         labels_1 = { calendar: '📅', workdays: '🗓️', rent: '🏢', laws: '⚖️', links: '🔗' };
                         urls_1 = { calendar: 'foydali-calendar.html', workdays: 'foydali-workdays.html', rent: 'foydali-rent.html', laws: 'foydali-laws.html', links: 'foydali-links.html' };
-                        hub.innerHTML = cards.map(function (slug) { var d = normalizedForHub(slug, (all_1.sections || {})[slug] || {}); return "<a class=\"bp-tool-card\" href=\"".concat(urls_1[slug], "\"><div class=\"bp-tool-icon\"><span class=\"bp-card-emoji\">").concat(labels_1[slug], "</span></div><div class=\"bp-tool-body\"><strong>").concat(esc(t(d.title)), "</strong><em>").concat(esc(t(d.subtitle)), "</em></div><span class=\"bp-open\">").concat(lang === 'ru' ? 'Открыть' : lang === 'en' ? 'Open' : lang === 'zh' ? '打开' : 'Ochish', " \u2192</span></a>"); }).join('');
+                        hub.innerHTML = cards.map(function (slug) { var d = normalizedForHub(slug, (all_1.sections || {})[slug] || {}); return "<a class=\"bp-tool-card\" href=\"".concat(urls_1[slug], "\"><div class=\"bp-tool-icon\"><span class=\"bp-card-emoji\">").concat(labels_1[slug], "</span></div><div class=\"bp-tool-body\"><strong>").concat(esc(t(d.title)), "</strong><em>").concat(esc(t(d.subtitle)), "</em></div><span class=\"bp-open\">").concat(lang === 'ru' ? 'Открыть' : lang === 'en' ? 'Open' : lang === 'zh' ? '打开' : 'Oçiş', " \u2192</span></a>"); }).join('');
                         return [3 /*break*/, 8];
                     case 7:
                         e_7 = _a.sent();

@@ -42,7 +42,7 @@ var __generator = (this && this.__generator) || function (thisArg, body) {
     var lang = ((_b = (_a = document.body) === null || _a === void 0 ? void 0 : _a.dataset) === null || _b === void 0 ? void 0 : _b.lang) || 'uz';
     var depthPrefix = location.pathname.split('/').filter(Boolean).length > 1 ? '../' : '';
     var fallbackMessage = {
-        uz: 'Jamoa maʼlumotlari vaqtincha yuklanmadi. Sahifadagi saqlangan maʼlumotlar ko‘rsatilmoqda.',
+        uz: 'Jamoa maʼlumotlari vaqtincha yuklanmadi. Sahifadagi saqlangan maʼlumotlar körsatilmoqda.',
         ru: 'Данные команды временно не загрузились. Показаны сохранённые данные страницы.',
         en: 'Team data could not be loaded now. Saved page data is displayed.',
         zh: '团队数据暂时无法加载，页面显示已保存的信息。'
