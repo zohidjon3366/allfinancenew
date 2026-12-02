@@ -5,6 +5,7 @@ const crypto = require('crypto');
 const consultSecurity = require('./consult-security');
 const editorial = require('./editorial-releases');
 const { publicBrandHtml } = require('./site-brand');
+const telegramCrosspost = require('./telegram-crosspost');
 const {createRatesStore} = require('./fx-rates');
 const { uzDisplay, uzArticleHtml, uzUsefulView } = require('./uz-copy');
 
@@ -1307,4 +1308,4 @@ const server = http.createServer(async (req, res) => {
   }
 });
 
-server.listen(PORT, '0.0.0.0', () => { console.log(`ALL FINANCE running on port ${PORT}`); scheduleBackups(); fxRates.schedule(); });
+server.listen(PORT, '0.0.0.0', () => { console.log(`ALL FINANCE running on port ${PORT}`); scheduleBackups(); fxRates.schedule(); telegramCrosspost.start({dataDir: DATA_DIR}); });
