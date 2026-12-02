@@ -66,8 +66,9 @@ test('the two specifically requested replacements get topic covers and separate 
  const at=Date.parse('2026-12-02T14:00:00Z');
  const article={...fresh,id:'2026-12-02-valyuta-va-mxik',date:'2026-12-02'};
  const job=editorialCommand(article,{now:at,startedDay:article.date});
- assert.equal(job.id,'site-cover-v2.2026-12-02-valyuta-va-mxik');
- assert.equal(job.coverFile,'mxik.jpg');
+ assert.equal(job.id,'site-video-v3.2026-12-02-valyuta-va-mxik');
+ assert.equal(job.videoFile,'mxik-action-2026-12-02.mp4');
+ assert.equal(job.method,'sendVideo');
  const expert=editorialCommand({...article,id:'ikkinchi-imkon-2026-soliq-qarzi-penya',category:'Soliq'}, {now:at,startedDay:article.date});
  assert.equal(expert.coverFile,'ikkinchi.jpg');
  assert.match(expert.payload.caption,/Ekspert maqolasi/);

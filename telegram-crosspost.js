@@ -13,9 +13,16 @@ function command(post, now = Date.now()) {
   const permalink = typeof post?.permalink === 'string' && /^https:\/\/www\.instagram\.com\/(?:p|reel)\/([A-Za-z0-9_-]{5,24})\/$/.exec(post.permalink);
   const verified = typeof post?.verifiedAt === 'string' && /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d{3})?Z$/.test(post.verifiedAt) ? Date.parse(post.verifiedAt) : NaN;
   if (!permalink || post.account !== CHANNEL || !Number.isFinite(verified) || verified < Math.max(START, now - MAX_AGE) || verified > now) return null;
-  if (typeof post.caption !== 'string' || !post.caption.trim() || !Array.isArray(post.media) || post.media.length < 1 || post.media.length > 10) return null;
+  if (typeof post.caption !== 'string' || !post.caption.trim()) return null;
   const caption = post.caption.trim() + '\n\nInstagram: ' + post.permalink;
   if (caption.length > 1024) return null;
+  if (post.kind === 'carousel-video') {
+    const video = 'https://allfinance.uz/assets/social/story-'+permalink[1]+'.mp4';
+    if (post.videoUrl !== video) return null;
+    return {id:permalink[1],method:'sendVideo',videoPath:'story-'+permalink[1]+'.mp4',
+      payload:{chat_id:CHANNEL,caption,supports_streaming:true,width:1080,height:1920}};
+  }
+  if (post.kind !== undefined || !Array.isArray(post.media) || post.media.length < 1 || post.media.length > 10) return null;
   const media = post.media.map(url => {
     if (typeof url !== 'string' || !/^https:\/\/static\.metricool\.com\/planner\/\d{6}\/8508241-file-\d{6,30}\.(jpe?g|png|mp4)$/i.test(url)) return null;
     return { type: url.toLowerCase().endsWith('.mp4') ? 'video' : 'photo', media: url };
@@ -69,12 +76,15 @@ async function deliver({job, verifiedChat, dir, api, log}) {
   let entry;
   try {
     let payload = {...job.payload, chat_id:verifiedChat};
-    if (job.photoBytes) {
+    if (job.photoBytes || job.videoBytes) {
       const form = new FormData();
       form.set('chat_id',String(verifiedChat));
       form.set('caption',payload.caption);
-      form.set('reply_markup',JSON.stringify(payload.reply_markup));
-      form.set('photo',new Blob([job.photoBytes],{type:'image/jpeg'}),'all-finance.jpg');
+      if (payload.reply_markup) form.set('reply_markup',JSON.stringify(payload.reply_markup));
+      if (job.videoBytes) {
+        for (const k of ['duration','width','height','supports_streaming']) if (payload[k] !== undefined) form.set(k,String(payload[k]));
+        form.set('video',new Blob([job.videoBytes],{type:'video/mp4'}),'ALL_FINANCE.mp4');
+      } else form.set('photo',new Blob([job.photoBytes],{type:'image/jpeg'}),'all-finance.jpg');
       payload = form;
     }
     const result = await api(job.method,payload);
@@ -125,7 +135,14 @@ function start({dataDir, readPublishedEditorial, env = process.env, log = consol
       status('ready: verified bot, channel and posting permission');
       for (const post of queue.posts) {
         const job = command(post);
-        if (job) await deliver({job,verifiedChat,dir,api,log});
+        if (job?.videoPath) {
+          let videoBytes;
+          try { videoBytes = await fs.readFile(path.join(__dirname,'assets','social',job.videoPath)); }
+          catch (error) { if (error.code !== 'ENOENT') throw error; }
+          if (videoBytes?.length > 1000 && videoBytes.length < 20000000 && videoBytes.subarray(4,8).toString()==='ftyp')
+            await deliver({job:{...job,videoBytes},verifiedChat,dir,api,log});
+          else log('[telegram-crosspost] carousel_video_not_ready ' + job.id);
+        } else if (job) await deliver({job,verifiedChat,dir,api,log});
         else if (typeof post?.permalink === 'string' && Date.parse(post.verifiedAt) >= Date.now()-MAX_AGE) status('queue_entry_needs_review');
       }
     } catch { status('crosspost_check_unavailable'); }

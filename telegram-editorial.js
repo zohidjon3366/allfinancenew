@@ -37,6 +37,15 @@ function editorialCommand(article, {startedDay, now = Date.now()} = {}) {
     tags.includes('expert') || article.id === 'ikkinchi-imkon-2026-soliq-qarzi-penya' || /ekspert|expert|tahlil/i.test(category) ? '📊 Ekspert maqolasi' : '📄 Maqola · ' + category;
   const url = 'https://allfinance.uz/maqola.html?id=' + article.id;
   const replacement = forceForToday(article, now);
+  if (replacement && article.id === '2026-12-02-valyuta-va-mxik') {
+    return {id:'site-video-v3.'+article.id,method:'sendVideo',articleUrl:url,
+      videoFile:'mxik-action-2026-12-02.mp4',payload:{
+        duration:20,width:1080,height:1920,supports_streaming:true,
+        caption:'🎬 84 ta umumiy MXIK kodi: nimalarni tekşiriş kerak?\n\n2026-yil 11-dekabrdan majburiy raqamli markirovkalanadigan mahsulotlarga tegişli 84 ta umumiy MXIK nofaol böladi. Videoda röyxat, mos kod va EHF hamda kassa çekini tekşirişni körsatdik.\n\nTo‘liq maqola: '+url,
+        reply_markup:{inline_keyboard:[[{text:'Saytda o‘qish',url}]]}
+      }
+    };
+  }
   return {id:(replacement ? 'site-cover-v2.' : 'site.')+article.id,method:'sendPhoto',articleUrl:url,
     coverFile:COVERS.get(article.id)||'maqola.jpg',payload:{
       caption:label + '\n\n' + title + '\n\n' + excerpt + '\n\nTo‘liq o‘qish: ' + url,
@@ -97,6 +106,12 @@ async function publishEditorial({items,dir,api,deliver,verifiedChat,log,request,
     try { await fs.access(path.join(dir,job.id+'.json')); continue; }
     catch (e) { if (e.code!=='ENOENT') throw e; }
     if (!(await verifiedPublicArticle(job,{request}))) continue;
+    if (job.videoFile) {
+      const videoBytes = await fs.readFile(path.join(__dirname,'assets','social',job.videoFile));
+      await deliver({job:{...job,videoBytes},verifiedChat,dir,api,log});
+      if (++attempts>=3) break;
+      continue;
+    }
     const photoBytes = await fs.readFile(path.join(__dirname,'assets','img','telegram',job.coverFile));
     await deliver({job:{...job,photoBytes},verifiedChat,dir,api,log});
     if (++attempts>=3) break;

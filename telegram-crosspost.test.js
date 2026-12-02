@@ -53,3 +53,28 @@ test('request failures cannot expose token in error messages',async()=>{
   const api=telegram('synthetic-token',async url=>{throw new Error(url);});
   await assert.rejects(api('getMe'),e=>e.message==='transport_or_response');
 });
+
+test('carousel video publishing only accepts the precise first-party MP4 for the Instagram post',()=>{
+  const good={...example,kind:'carousel-video',videoUrl:'https://allfinance.uz/assets/social/story-Synthetic007.mp4'};
+  const j=command(good,now);
+  assert.equal(j.method,'sendVideo');
+  assert.equal(j.videoPath,'story-Synthetic007.mp4');
+  assert.equal(j.payload.supports_streaming,true);
+  assert.equal(command({...good,videoUrl:'https://allfinance.uz/assets/social/story-other.mp4'},now),null);
+  assert.equal(command({...good,kind:'unverified'},now),null);
+});
+test('uploads video as multipart with caption, width, height and streaming',async()=>{
+  const dir=await fs.mkdtemp(path.join(os.tmpdir(),'af-tgv-'));
+  try {
+   const j={id:'sample',method:'sendVideo',videoBytes:Buffer.from('mockvideo'),payload:{caption:'Post',duration:20,width:1080,height:1920,supports_streaming:true}};
+   assert.equal(await deliver({job:j,dir,verifiedChat:-10012,log:()=>{},api:async(method,body)=>{
+    assert.equal(method,'sendVideo');
+    assert.equal(body.get('chat_id'),'-10012');
+    assert.equal(body.get('supports_streaming'),'true');
+    assert.equal(body.get('width'),'1080');
+    assert.equal(body.get('video').type,'video/mp4');
+    assert.equal(body.get('caption'),'Post');
+    return {message_id:1};
+   }}),'published');
+  } finally {await fs.rm(dir,{recursive:true,force:true});}
+});
