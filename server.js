@@ -4,6 +4,7 @@ const path = require('path');
 const crypto = require('crypto');
 const consultSecurity = require('./consult-security');
 const editorial = require('./editorial-releases');
+const {createRatesStore} = require('./fx-rates');
 const { uzDisplay, uzArticleHtml, uzUsefulView } = require('./uz-copy');
 
 const ROOT = __dirname;
@@ -11,6 +12,7 @@ const PORT = Number(process.env.PORT || 3000);
 const DATA_DIR = process.env.DATA_DIR || path.join(ROOT, 'data');
 const REQUESTS_FILE = path.join(DATA_DIR, 'consult-requests.json');
 const NEWS_FILE = path.join(DATA_DIR, 'news.json');
+const fxRates = createRatesStore({dir:DATA_DIR, disabled:process.env.FX_RATES_DISABLED === '1'});
 const EDITORIAL_RECEIPTS = path.join(DATA_DIR, '.editorial-releases');
 const TEAM_FILE = path.join(DATA_DIR, 'team.json');
 const MEDIA_DIR = path.join(DATA_DIR, 'media');
@@ -844,7 +846,7 @@ function usefulSafeLink(value) {
     return target;
   } catch { return null; }
 }
-function publicUsefulDirectory(data) {
+function publicUsefulDirectory(data, lang) {
   const kind = data.kind || data.slug;
   if (data.sourceUrl && !usefulSafeLink(data.sourceUrl)) data.sourceUrl = '';
   const firstList = keys => keys.map(k => data[k]).find(Array.isArray) || [];
@@ -875,7 +877,7 @@ function publicUsefulDirectory(data) {
   const selected = kind === 'info' ? usefulLinkDirectory.links.filter(row => row.sidebar) : usefulLinkDirectory.links;
   const library = usefulLinkDirectory.links;
   const curatedURLs = new Set(library.map(row => usefulSafeLink(row.url).href));
-  data.links = [...selected.map(({url, title, note}) => ({url,title,note})), ...existing.filter(row => {
+  data.links = [...selected.map(({url, title, note}) => ({url:url === '/foydali-valyuta.html' && lang !== 'uz' ? '/' + lang + url : url,title,note})), ...existing.filter(row => {
     const url = openUrl(row);
     const displayNames = names(row);
     return url && !curatedURLs.has(url.href) && !library.some(known =>
@@ -889,7 +891,7 @@ function publicUsefulDirectory(data) {
 }
 function publicUsefulSection(section, lang) {
   const display = data => {
-    const prepared = publicUsefulDirectory(data);
+    const prepared = publicUsefulDirectory(data, lang);
     return lang === 'uz' ? uzUsefulView(prepared, { cyrillic: prepared.kind === 'calendar' && prepared.til === 'uz-Cyrl' }) : prepared;
   };
   const base = deepClone(section || {});
@@ -978,6 +980,8 @@ const server = http.createServer(async (req, res) => {
 
 
 
+
+    if (pathname === '/api/exchange-rates' && req.method === 'GET') return sendJson(res, 200, fxRates.getView());
 
     if (pathname === '/api/useful-custom' && req.method === 'GET') {
       const lang = SUPPORTED_LANGS.includes(url.searchParams.get('lang')) ? url.searchParams.get('lang') : 'uz';
@@ -1288,4 +1292,4 @@ const server = http.createServer(async (req, res) => {
   }
 });
 
-server.listen(PORT, '0.0.0.0', () => { console.log(`ALL FINANCE running on port ${PORT}`); scheduleBackups(); });
+server.listen(PORT, '0.0.0.0', () => { console.log(`ALL FINANCE running on port ${PORT}`); scheduleBackups(); fxRates.schedule(); });

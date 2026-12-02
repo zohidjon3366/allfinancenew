@@ -37,6 +37,10 @@ const directory = JSON.parse(fs.readFileSync(path.join(root, 'data', 'verified-u
 const approvedHosts = new Set(['lex.uz','gov.uz','my.soliq.uz','oldmy.soliq.uz','my.gov.uz','nps.xb.uz','faktura.uz','cbu.uz']);
 const seenIds = new Set();
 function verifyUsefulURL(raw) {
+  if (raw === '/foydali-valyuta.html') {
+    for (const lang of langs) if (!fs.existsSync(path.join(root, lang === 'uz' ? '' : lang, raw.slice(1)))) throw new Error('Missing local exchange rates page: ' + lang);
+    return;
+  }
   const url = new URL(raw);
   if (url.protocol !== 'https:' || url.port || url.username || url.password || !approvedHosts.has(url.hostname)) throw new Error('Unverified Useful URL: ' + raw);
 }

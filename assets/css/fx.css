@@ -1,0 +1,24 @@
+.fx-panel h2,.fx-panel h3{color:var(--navy);line-height:1.25}
+.fx-panel h3{margin:0 0 8px}
+.fx-panel p{margin:8px 0;color:#345071}
+.fx-panel section{margin-top:26px}
+.fx-controls{display:flex;flex-wrap:wrap;gap:16px;margin:16px 0}
+.fx-controls label{font-weight:600;display:grid;gap:5px;min-width:140px;color:#10294b}
+.fx-controls select{font:inherit;color:#10294b;background:#fff;border:1px solid #afc5df;border-radius:9px;padding:.55em .65em}
+.fx-table-wrap{width:100%;overflow:auto;border:1px solid #d6e2f2;border-radius:14px}
+.fx-table{border-collapse:collapse;text-align:left;min-width:550px;width:100%;font-variant-numeric:tabular-nums}
+.fx-table th,.fx-table td{padding:11px 13px;border-bottom:1px solid #e2eaf7;vertical-align:top}
+.fx-table thead{background:#edf4fc;color:#10294b}
+.fx-table tr:last-child td,.fx-table tbody tr:last-child th{border-bottom:0}
+.fx-state{font-size:.925rem;color:#694918!important}
+.fx-source a{text-decoration:underline;text-underline-offset:.16em}
+.fx-ref strong{font-size:1.3rem;color:#123b8b}
+
+.fx-datestamp{display:flex;flex-wrap:wrap;align-items:baseline;gap:.45rem 1rem;background:#edf4fc;color:#123b8b!important;border-radius:12px;padding:10px 13px}
+.fx-datestamp time{font-size:clamp(1.14rem,2.4vw,1.55rem);font-weight:800;line-height:1.25;font-variant-numeric:tabular-nums}
+.fx-datestamp span{font-weight:600}
+
+.fx-hero{padding:28px 0 16px}
+.fx-section{padding:18px 0 48px}
+.fx-hero h1{margin:6px 0}
+.fx-hero p{margin:8px 0 0}
