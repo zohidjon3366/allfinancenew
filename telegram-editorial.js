@@ -8,6 +8,14 @@ const validDay = date => typeof date === 'string' && /^\d{4}-\d\d-\d\d$/.test(da
   Number.isFinite(Date.parse(date)) && new Date(date).toISOString().slice(0,10) === date;
 const localDay = time => dayFormat.format(new Date(time));
 
+// One-time instruction to send these two live 2 December articles.
+const SAME_DAY_SEND = new Map([['2026-12-02',new Set([
+  '2026-12-02-valyuta-va-mxik',
+  'ikkinchi-imkon-2026-soliq-qarzi-penya'
+])]]);
+const forceForToday = (article, now) => article?.date === localDay(now) &&
+  SAME_DAY_SEND.get(article.date)?.has(article.id) === true;
+
 function plain(value) {
   return typeof value === 'string' ? value.replace(/<[^>]*>/g,' ')
     .replace(/https?:\/\/[^\s]+/gi,' ').replace(/[\u0000-\u001f\u007f\u202a-\u202e\u2066-\u2069]/g,' ')
@@ -76,7 +84,7 @@ async function publishEditorial({items,dir,api,deliver,verifiedChat,log,request,
   const baseline = await loadBaseline(path.join(dir,'site-baseline.json'),items,now);
   if (baseline.created) { log('[telegram-crosspost] editorial ready: baseline '+baseline.ids.length); return; }
   const previous = new Set(baseline.ids);
-  const jobs = items.filter(x=>!previous.has(x?.id))
+  const jobs = items.filter(x=>!previous.has(x?.id) || forceForToday(x, now))
     .map(x=>editorialCommand(x,{startedDay:baseline.startedDay,now})).filter(Boolean);
   let attempts = 0;
   for (const job of jobs) {
