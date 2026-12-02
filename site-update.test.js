@@ -12,9 +12,9 @@ function element(value = '') {
   return { value, handlers: {}, addEventListener(event, fn) { this.handlers[event] = fn; },
     reportValidity: () => true, hasAttribute: () => true, focus() {} };
 }
-function initialize(elements, { search = '', fetch, values = [] } = {}) {
-  const document = { querySelectorAll: () => [], getElementById: id => elements[id],
-    addEventListener() {}, body: { dataset: { lang: 'uz' } }, documentElement: { lang: 'uz' } };
+function initialize(elements, { search = '', fetch, values = [], lang = 'uz', links = [] } = {}) {
+  const document = { querySelectorAll: selector => selector === '[data-campaign-language]' ? links : [], getElementById: id => elements[id],
+    addEventListener() {}, body: { dataset: { lang } }, documentElement: { lang } };
   const window = { matchMedia: () => ({ matches: true }) };
   class FormData { entries() { return values; } }
   vm.runInNewContext(source, { document, window, location: { search }, URLSearchParams, fetch, FormData });
@@ -100,3 +100,46 @@ test('server intake only retains the recognized Instagram campaign', () => {
   assert.equal(security.validate({ ...input, source: 'instagram', campaign: 'unexpected' }).campaign, undefined);
   assert.equal(security.validate({ ...input, source: 'unknown', campaign: 'qqs-aos-2026' }).source, undefined);
 });
+
+const locationWords = {
+  uz: [/Hisoblaş asosi/, /Xodimlar/, /Murojaat saqlandi/],
+  ru: [/Базовый тариф/, /Сотрудники/, /Заявка сохранена/],
+  en: [/Base plan/, /Employees/, /Your request was saved/],
+  zh: [/基础套餐/, /员工/, /您的申请已保存/]
+};
+for (const [lang, words] of Object.entries(locationWords)) {
+  test('locale parity: ' + lang, async () => {
+    const prefix = lang === 'uz' ? '' : '/' + lang;
+    for (const slug of ['qqsdan-aosga-otish.html','maxfiylik.html']) {
+      const page = read(prefix.slice(1) + (prefix ? '/' : '') + slug);
+      assert.ok(page.includes('rel="canonical" href="https://allfinance.uz' + prefix + '/' + slug + '"'));
+      for (const alt of ['uz','ru','en','zh-Hans','x-default']) assert.ok(page.includes('hreflang="' + alt + '"'));
+      assert.match(page, /aria-current="page"/);
+    }
+    const cta = element();
+    cta.setAttribute = (name, value) => cta[name] = value;
+    const translated = element();
+    translated.href = '/en/qqsdan-aosga-otish.html';
+    translated.getAttribute = name => translated[name];
+    translated.setAttribute = (name, value) => translated[name] = value;
+    const estimate = { calcBtn: element(), employees: element('6'), invoices: element('30'), bankOps: element('50'),
+        taxType: element('vat'), importExport: element(), calcPrice: element(),
+        calcExplanation: element(), calcBasis: element(), calcBreakdown: element() };
+    const form = { consultForm: element(), formMessage: element(), consultFallback: element() };
+    form.consultForm.querySelector = () => ({});
+    form.consultForm.reset = () => {};
+    initialize({ ...estimate, ...form, campaignConsult: cta }, {
+      lang, links:[translated], search:'?utm_source=instagram&utm_campaign=qqs-aos-2026&private=ignored',
+      fetch: async () => ({ ok: true, json: async () => ({ ok: true, notified: false }) })
+    });
+    assert.equal(cta.href, prefix + '/index.html?utm_source=instagram&utm_campaign=qqs-aos-2026#consult');
+    assert.equal(translated.href, '/en/qqsdan-aosga-otish.html?utm_source=instagram&utm_campaign=qqs-aos-2026');
+    estimate.calcBtn.handlers.click();
+    assert.match(estimate.calcBasis.textContent, words[0]);
+    assert.match(estimate.calcBreakdown.textContent, words[1]);
+    assert.equal(estimate.calcPrice.textContent.replace(/[^0-9]/g,''),'3600000');
+    await form.consultForm.handlers.submit({preventDefault() {}});
+    assert.match(form.formMessage.textContent, words[2]);
+    assert.equal(form.consultFallback.hidden, false);
+  });
+}
