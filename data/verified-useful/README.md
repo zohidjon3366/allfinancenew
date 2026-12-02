@@ -1,27 +1,24 @@
 # Maintaining the Useful information pages
 
-The existing Render volume (including `useful-admin-data.json` and its
-admin UI) is independent of these source-checked, public annotations.
-The generated HTML sits before the existing dynamic calendar/rent component
-in the four locales. It does not reset the stored calendar or rent table.
+Review the public BuxgalterPRO calendar, rent and current-information pages
+for leads. Verify each relevant change with the current official law or notice,
+including the effective date and specific taxpayers to whom it applies.
+For rental rates verify local Kengash decisions; do not guess rates or copy
+whole third-party pages. If there is no verified change, do not publish.
 
-Daily review: use BuxgalterPRO's public calendar/rent/current-information
-pages to spot changes. Check the relevant official notice and current law
-first; check the effective date, special cases and, for local rental rates,
-the applicable Kengash decision. Do not transcribe whole third-party pages,
-infer a local rate, or move a special-date deadline based only on weekend rules.
-
-- Add/update only verified deadline entries in `calendar.json`. Keep older
-  entries unless explicitly archiving them, use YYYY-MM-DD local dates, a
-  primary-source HTTPS link and independently reviewed UZ, RU, EN, ZH text.
-- Update `rent.json` only for the verified statutory note. It does not set
-  numeric rates; if applicable rates change, review the official local
-  source and update the appropriate stored table separately.
-- Set `checked` to the review date when content changes, run
-  `node scripts/render-verified-useful.js --write`, `npm run build` and
-  `git diff --check`. Submit the data and the eight generated-page diffs
-  together; publish via the existing GitHub/Render service. No new service
-  or public write endpoint is needed.
-- Verify the four live calendar and rent pages and confirm the original
-  `/api/useful-custom/calendar` and `/api/useful-custom/rent` data still load.
-  If there are no supported changes, do not publish a new build.
+- Update `calendar.json` with ISO dates, stable unique IDs, categories
+  (`hisobot`, `hisobot_tolov`, `tolov`, `ariza`, or `boshqa`), official URLs,
+  and independently reviewed Uzbek, Russian, English and Chinese text.
+  Retain historic entries unless explicitly archiving them. Published dates
+  share the native calendar controls and are not written to the CMS.
+- Update `rent.json` only for sourced rent-law notes, not table data.
+  Any rate change requires evidence for the locality and a separate
+  update of the appropriate CMS table.
+- Set `checked` to the date reviewed when content changes. Run
+  `npm run build` (includes `node scripts/verify-useful-sources.js`)
+  and `git diff --check`. No HTML generation is needed for data updates.
+- Publish via existing GitHub/Render, then check the four locale calendar and
+  rent pages. Confirm that date/month/type/search controls and previously
+  stored July items (or other archived entries) still work.
+- The Render volume, CMS seed and admin API are independent and untouched.
+  There is no new service and no public write endpoint.

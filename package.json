@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "node scripts/verify-build.js && node scripts/render-verified-useful.js",
+    "build": "node scripts/verify-build.js && node scripts/verify-useful-sources.js",
     "start": "node server.js"
   },
   "engines": {

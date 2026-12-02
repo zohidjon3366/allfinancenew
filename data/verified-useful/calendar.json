@@ -15,7 +15,9 @@
         "ru": "Для налоговых агентов и плательщиков социального налога, обязанных отчитываться за месяц. Указан срок представления отчётности (ст. 389 и 407 НК).",
         "en": "For tax agents and social tax payers subject to monthly reporting. This is the filing deadline (Tax Code, Articles 389 and 407).",
         "zh": "适用于负有按月申报义务的扣缴义务人和社会税纳税人。此日期为申报截止日（《税法典》第389条和第407条）。"
-      }
+      },
+      "type": "hisobot",
+      "id": "payroll-report-2026-11"
     },
     {
       "date": "2026-12-15",
@@ -31,7 +33,9 @@
         "ru": "Для плательщиков налога с оборота с ежемесячной отчётностью. Срок представления отчёта и уплаты начисленного налога (ст. 470 НК).",
         "en": "For turnover taxpayers subject to monthly reporting. Deadline to file the return and pay the tax due (Tax Code, Article 470).",
         "zh": "适用于按月申报的营业额税纳税人。此日期为申报及缴纳应纳税款的截止日（《税法典》第470条）。"
-      }
+      },
+      "type": "hisobot_tolov",
+      "id": "turnover-report-payment-2026-11"
     },
     {
       "date": "2026-12-18",
@@ -47,7 +51,9 @@
         "ru": "Для перехода с 1 января 2027 года подайте заявление через my.soliq.uz. Это касается плательщиков НДС не менее 12 месяцев, которые не подпадают под обязательный режим по ч. 2 ст. 461 НК. Переход не автоматический.",
         "en": "Apply via my.soliq.uz to switch from 1 January 2027. This applies to taxpayers who have been VAT payers for at least 12 months and are not subject to mandatory VAT under Article 461(2). The switch is not automatic.",
         "zh": "有意自2027年1月1日起转换税制的纳税人，请通过 my.soliq.uz 申请。适用于已缴纳增值税至少12个月、且不符合《税法典》第461条第2款强制适用条件的纳税人。转换不会自动生效。"
-      }
+      },
+      "type": "ariza",
+      "id": "vat-to-turnover-2027"
     },
     {
       "date": "2026-12-21",
@@ -63,7 +69,9 @@
         "ru": "Для плательщиков НДС в общем порядке. 20 декабря — воскресенье; обычный срок переносится на 21 декабря. Специальные порядки исключены (ст. 5 и 273 НК).",
         "en": "For taxpayers under the standard VAT rules. As 20 December is a Sunday, the usual deadline moves to 21 December. Special regimes are excluded (Tax Code, Articles 5 and 273).",
         "zh": "适用于按一般规则申报的增值税纳税人。12月20日为星期日，通常期限顺延至12月21日。特殊规定除外（《税法典》第5条和第273条）。"
-      }
+      },
+      "type": "hisobot_tolov",
+      "id": "vat-report-payment-2026-11"
     },
     {
       "date": "2026-12-31",
@@ -79,7 +87,9 @@
         "ru": "Для малого и среднего бизнеса, п. 7 указа PF-175. Пени по прежней задолженности подлежат списанию при полной уплате соответствующего долга без пеней к 31 декабря и отсутствии налоговой задолженности без пеней на 1 января 2027 года. При самостоятельном уточнении отчёта пени на доплату не начисляются, если она полностью внесена к 31 декабря. Сам налоговый долг не списывается автоматически.",
         "en": "For small and medium-sized businesses under paragraph 7 of Decree PF-175. Late-payment interest on covered pre-amnesty tax debts may be written off if the debt excluding interest is paid in full by 31 December and no such tax debt remains as of 1 January 2027. Additional tax from self-corrected returns does not incur interest if fully paid by 31 December. This is not automatic forgiveness of tax principal.",
         "zh": "依据PF-175号总统令第7款，本措施适用于中小企业。对于符合条件的豁免前欠税，如在12月31日前付清不含滞纳金的欠税，且截至2027年1月1日无不含滞纳金的欠税，可免除相应滞纳金。主动更正申报后补缴的税款如在12月31日前付清，不计滞纳金。该措施不会自动免除税款本金。"
-      }
+      },
+      "type": "boshqa",
+      "id": "second-chance-2026"
     }
   ]
 }

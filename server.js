@@ -906,7 +906,11 @@ const server = http.createServer(async (req, res) => {
       const store = readUsefulCustom();
       const section = store.sections && store.sections[usefulCustomMatch[1]];
       if (!section) return sendJson(res, 404, { message: 'Foydali bo‘lim topilmadi' });
-      return sendJson(res, 200, publicUsefulSection(section, lang));
+      const localized = publicUsefulSection(section, lang);
+      if (['calendar', 'rent'].includes(usefulCustomMatch[1])) {
+        localized.verifiedUseful = require('./data/verified-useful/' + usefulCustomMatch[1] + '.json');
+      }
+      return sendJson(res, 200, localized);
     }
 
     const buxproToolMatch = pathname.match(/^\/buxpro\/(calendar|workdays|rent|laws|links)$/);

@@ -277,13 +277,37 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
         var map = {
             hisobot: { uz: 'Hisobot', ru: 'Отчёт', en: 'Report', zh: '报表' },
             tolov: { uz: 'To‘lov', ru: 'Платёж', en: 'Payment', zh: '付款' },
+            boshqa: { uz: 'Boşqa', ru: 'Другое', en: 'Other', zh: '其他' },
             hisobot_va_tolov: { uz: 'Hisobot / to‘lov', ru: 'Отчёт / платёж', en: 'Report / payment', zh: '报表/付款' },
             reestr_va_tolov: { uz: 'Reyestr / to‘lov', ru: 'Реестр / платёж', en: 'Register / payment', zh: '登记/付款' },
             ariza: { uz: 'Ariza', ru: 'Заявление', en: 'Application', zh: '申请' },
             tuzatish: { uz: 'Tuzatish', ru: 'Исправление', en: 'Correction', zh: '更正' },
             malumotnoma: { uz: 'Maʼlumotnoma', ru: 'Справка', en: 'Reference', zh: '证明' }
         };
-        return map[raw] || (raw ? langObj(raw.replaceAll('_', ' ')) : langObj('Boshqa'));
+        return map[raw === 'hisobot_tolov' ? 'hisobot_va_tolov' : raw] || (raw ? langObj(raw.replaceAll('_', ' ')) : langObj('Boshqa'));
+    }
+    var verifiedLabels = {
+        uz: ['Rasmiy manba', 'Taqvim töliq emas. Özingizga taalluqli muddatni soliq kabinetidan tekşiring.', 'Tekşirilgan sana'],
+        ru: ['Официальный источник', 'Календарь не является исчерпывающим. Проверьте применимые сроки в налоговом кабинете.', 'Дата проверки'],
+        en: ['Official source', 'This calendar is not exhaustive. Check the deadlines that apply to you in your taxpayer account.', 'Checked'],
+        zh: ['官方来源', '本日历不是完整清单。请在纳税人账户中核对适用期限。', '核实日期']
+    };
+    function verifiedSource(url) {
+        try {
+            var parsed = new URL(url);
+            if (parsed.protocol !== 'https:' || parsed.username || parsed.password || parsed.port || !['gov.uz', 'lex.uz', 'soliq.uz', 'cbu.uz', 'e-qaror.gov.uz'].includes(parsed.hostname)) return '';
+            return '<a href="' + esc(parsed.href) + '" target="_blank" rel="noopener noreferrer"><u>' + esc(verifiedLabels[lang][0]) + '</u></a>';
+        } catch (_) {
+            return '';
+        }
+    }
+    var weekdaysUz = ['Yakşanba', 'Duşanba', 'Seşanba', 'Çorşanba', 'Payşanba', 'Juma', 'Şanba'];
+    function checkedDate(value) {
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(value || '')) return '';
+        var date = new Date(value + 'T00:00:00Z');
+        var label = lang === 'uz' ? date.getUTCDate() + '-' + MONTH_NAMES.uz[date.getUTCMonth()].toLowerCase() + ' ' + date.getUTCFullYear() :
+            new Intl.DateTimeFormat(lang, { dateStyle: 'medium', timeZone: 'UTC' }).format(date);
+        return '<small>' + esc(verifiedLabels[lang][2]) + ': <time datetime="' + esc(value) + '">' + esc(label) + '</time></small>';
     }
     function normalizeCalendarData(data) {
         var d = normalizeSectionBase(data, 'calendar', 'calendar');
@@ -334,7 +358,18 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
                 return direct.map(function (x) { return (__assign(__assign({}, x), { month: mNum })); });
             });
         }
-        events = arr(events).map(function (e, idx) {
+        var verified = arr(d.verifiedUseful && d.verifiedUseful.entries);
+        var dailyCounts = {};
+        verified.forEach(function (entry) { dailyCounts[entry.date] = (dailyCounts[entry.date] || 0) + 1; });
+        var dateIndex = {};
+        var existingIds = new Set(events.map(function (entry) { return entry.id; }).filter(Boolean));
+        events = arr(events).concat(verified.filter(function (entry) { return !existingIds.has(entry.id); }).map(function (entry) {
+            var date = new Date(entry.date + 'T00:00:00Z');
+            var weekday = lang === 'uz' ? weekdaysUz[date.getUTCDay()] : new Intl.DateTimeFormat(lang, { weekday: 'long', timeZone: 'UTC' }).format(date);
+            dateIndex[entry.date] = (dateIndex[entry.date] || 0) + 1;
+            var count = dailyCounts[entry.date] > 1 ? dateIndex[entry.date] + '/' + dailyCounts[entry.date] : '1';
+            return { id: entry.id, date: entry.date, title: entry.title, description: entry.note, source: entry.source, type: entry.type, weekday: weekday, count: count };
+        })).map(function (e, idx) {
             var dp = dateParts(firstVal(e, ['date', 'sana', 'deadline', 'muddat', 'kun_sana'], ''));
             var month = Number(firstVal(e, ['month', 'oy'], dp.month || monthFromName(firstVal(e, ['monthName', 'oy_nomi', 'oyNomi'], '')) || d.oy || 1));
             var day = Number(firstVal(e, ['day', 'kun', 'sana_kuni'], dp.day || '')) || '';
@@ -357,7 +392,8 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
                 reportPeriod: reportPeriod,
                 note: note,
                 originalDeadline: originalDeadline,
-                moveReason: moveReason
+                moveReason: moveReason,
+                source: e.source
             };
         }).filter(function (e) { return e.day || t(e.title) || t(e.description); });
         if (!months.length && events.length) {
@@ -368,19 +404,32 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
     }
     function renderCalendar(data) {
         var d = normalizeCalendarData(data);
-        var months = d.months || [];
         var events = d.events || [];
-        var monthsWithEvents = __spreadArray([], __read(new Set(events.map(function (e) { return Number(e.month || dateParts(e.date).month); }).filter(Boolean))), false);
-        var monthButtons = months.filter(function (m) { return !monthsWithEvents.length || monthsWithEvents.includes(Number(m.month)); }).map(function (m) { return "<button class=\"bp-filter month-filter\" data-month=\"".concat(esc(m.month), "\">").concat(esc(t(m.name)), "</button>"); }).join('');
-        root.innerHTML = sectionHeader(d) + "<div class=\"bp-controls\"><input class=\"bp-search\" data-search placeholder=\"".concat(lang === 'ru' ? 'Поиск по срокам' : lang === 'en' ? 'Search deadlines' : lang === 'zh' ? '搜索期限' : 'Muddatlar bo‘yicha qidirish', "\"><div class=\"bp-filters\"><button class=\"bp-filter active\" data-type=\"all\">").concat(lang === 'ru' ? 'Все' : lang === 'en' ? 'All' : lang === 'zh' ? '全部' : 'Hammasi', "</button><button class=\"bp-filter\" data-type=\"hisobot\">").concat(lang === 'ru' ? 'Отчет' : lang === 'en' ? 'Report' : lang === 'zh' ? '报表' : 'Hisobot', "</button><button class=\"bp-filter\" data-type=\"tolov\">").concat(lang === 'ru' ? 'Платеж' : lang === 'en' ? 'Payment' : lang === 'zh' ? '付款' : 'To‘lov', "</button><button class=\"bp-filter\" data-type=\"boshqa\">").concat(lang === 'ru' ? 'Другое' : lang === 'en' ? 'Other' : lang === 'zh' ? '其他' : 'Boshqa', "</button></div></div><div class=\"bp-month-strip\">").concat(monthButtons, "</div><div class=\"bp-calendar-list\" data-calendar-list></div>");
+        var monthKey = function (event) {
+            return /^\d{4}-\d{2}-\d{2}$/.test(event.date) ? event.date.slice(0, 7) :
+                d.year + '-' + String(event.month).padStart(2, '0');
+        };
+        events.sort(function (a, b) { return monthKey(a).localeCompare(monthKey(b)) || (Number(a.day) || 0) - (Number(b.day) || 0); });
+        var monthsWithEvents = Array.from(new Set(events.map(monthKey)));
+        var today = new Intl.DateTimeFormat('en-CA', { year: 'numeric', month: '2-digit', day: '2-digit', timeZone: 'Asia/Tashkent' }).formatToParts(new Date());
+        var current = ['year', 'month'].map(function (key) { return today.find(function (part) { return part.type === key; }).value; }).join('-');
+        var month = monthsWithEvents.includes(current) ? current : monthsWithEvents.filter(function (key) { return key <= current; }).pop() || monthsWithEvents[0] || 'all';
+        var monthButtons = monthsWithEvents.map(function (key) {
+            var date = new Date(key + '-01T00:00:00Z');
+            var text = lang === 'uz' ? MONTH_NAMES.uz[date.getUTCMonth()] + ' ' + date.getUTCFullYear() :
+                new Intl.DateTimeFormat(lang, { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(date);
+            return '<button type="button" class="bp-filter month-filter' + (key === month ? ' active' : '') + '" data-month="' + esc(key) + '" aria-pressed="' + (key === month) + '">' + esc(text) + '</button>';
+        }).join('');
+        var notice = d.verifiedUseful ? '<p class="bp-calendar-verification"><small>' + esc(verifiedLabels[lang][1]) + '</small> ' + checkedDate(d.verifiedUseful.checked) + '</p>' : '';
+        root.innerHTML = sectionHeader(d) + notice + "<div class=\"bp-controls\"><input class=\"bp-search\" data-search placeholder=\"".concat(lang === 'ru' ? 'Поиск по срокам' : lang === 'en' ? 'Search deadlines' : lang === 'zh' ? '搜索期限' : 'Muddatlar bo‘yicha qidirish', "\"><div class=\"bp-filters\"><button class=\"bp-filter active\" data-type=\"all\">").concat(lang === 'ru' ? 'Все' : lang === 'en' ? 'All' : lang === 'zh' ? '全部' : 'Hammasi', "</button><button class=\"bp-filter\" data-type=\"hisobot\">").concat(lang === 'ru' ? 'Отчет' : lang === 'en' ? 'Report' : lang === 'zh' ? '报表' : 'Hisobot', "</button><button class=\"bp-filter\" data-type=\"tolov\">").concat(lang === 'ru' ? 'Платеж' : lang === 'en' ? 'Payment' : lang === 'zh' ? '付款' : 'To‘lov', "</button><button class=\"bp-filter\" data-type=\"boshqa\">").concat(lang === 'ru' ? 'Другое' : lang === 'en' ? 'Other' : lang === 'zh' ? '其他' : 'Boshqa', "</button></div></div><div class=\"bp-month-strip\">").concat(monthButtons, "</div><div class=\"bp-calendar-list\" data-calendar-list></div>");
         var list = root.querySelector('[data-calendar-list]');
-        var type = 'all', month = monthsWithEvents[0] || 'all';
+        var type = 'all';
         var render = function () {
             var q = (root.querySelector('[data-search]').value || '').toLowerCase();
             var rows = events.filter(function (e) {
-                var m = Number(e.month || dateParts(e.date).month);
+                var m = monthKey(e);
                 var hay = [t(e.title), t(e.description), t(e.weekday), e.type, e.count].join(' ').toLowerCase();
-                return (!month || month === 'all' || Number(month) === m) && (type === 'all' || String(e.type || '').includes(type)) && (!q || hay.includes(q));
+                return (month === 'all' || month === m) && (type === 'all' || (type === 'boshqa' ? !/hisobot|tolov/.test(e.type) : String(e.type || '').includes(type))) && (!q || hay.includes(q));
             });
             list.innerHTML = rows.length ? rows.map(function (e) {
                 var meta = [
@@ -389,12 +438,22 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
                     e.moveReason || '',
                     e.note || ''
                 ].filter(Boolean).map(function (x) { return "<span>".concat(esc(x), "</span>"); }).join('');
+                var source = verifiedSource(e.source);
+                if (source) meta += '<span>' + source + '</span>';
                 return "<article class=\"bp-deadline-card\" data-type=\"".concat(esc(e.type), "\"><div class=\"bp-deadline-date\"><strong>").concat(esc(e.day || dateParts(e.date).day), "</strong><span>").concat(esc(t(e.weekday)), "</span></div><div class=\"bp-deadline-body\"><div class=\"bp-deadline-top\"><span class=\"bp-tag\">").concat(esc(t(e.count) || '1'), "</span><span class=\"bp-soft\">").concat(esc(t(e.typeLabel) || e.type || ''), "</span></div><h3>").concat(esc(t(e.title)), "</h3>").concat(t(e.description) && t(e.description) !== t(e.title) ? "<p>".concat(esc(t(e.description)), "</p>") : '').concat(meta ? "<div class=\"bp-deadline-meta\">".concat(meta, "</div>") : '', "</div></article>");
             }).join('') : "<div class=\"bp-empty-note\">".concat(lang === 'ru' ? 'Ничего не найдено' : lang === 'en' ? 'Nothing found' : lang === 'zh' ? '未找到' : 'Maʼlumot topilmadi', "</div>");
         };
-        root.querySelectorAll('[data-type]').forEach(function (b) { return b.addEventListener('click', function () { root.querySelectorAll('[data-type]').forEach(function (x) { return x.classList.remove('active'); }); b.classList.add('active'); type = b.dataset.type; render(); }); });
-        root.querySelectorAll('[data-month]').forEach(function (b, i) { if (i === 0)
-            b.classList.add('active'); b.addEventListener('click', function () { root.querySelectorAll('[data-month]').forEach(function (x) { return x.classList.remove('active'); }); b.classList.add('active'); month = b.dataset.month; render(); }); });
+        root.querySelectorAll('button[data-type]').forEach(function (b) { return b.addEventListener('click', function () { root.querySelectorAll('button[data-type]').forEach(function (x) { return x.classList.remove('active'); }); b.classList.add('active'); type = b.dataset.type; render(); }); });
+        root.querySelectorAll('[data-month]').forEach(function (b) {
+            b.addEventListener('click', function () {
+                root.querySelectorAll('[data-month]').forEach(function (x) {
+                    x.classList.toggle('active', x === b);
+                    x.setAttribute('aria-pressed', String(x === b));
+                });
+                month = b.dataset.month;
+                render();
+            });
+        });
         root.querySelector('[data-search]').addEventListener('input', render);
         render();
     }
@@ -525,6 +584,12 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
         var stat = d.stats || {};
         var statBadges = [stat.hududlar_soni ? "".concat(stat.hududlar_soni, " ").concat(lang === 'ru' ? 'регионов' : lang === 'en' ? 'regions' : lang === 'zh' ? '个地区' : 'ta hudud') : '', stat.oddiy_shahar_tuman_qatorlari ? "".concat(stat.oddiy_shahar_tuman_qatorlari, " ").concat(lang === 'ru' ? 'строк' : lang === 'en' ? 'rows' : lang === 'zh' ? '行' : 'ta qator') : '', d.unit || ''].filter(Boolean).map(function (x) { return "<span class=\"bp-rent-stat\">".concat(esc(x), "</span>"); }).join('');
         root.innerHTML = sectionHeader(d) + "<div class=\"bp-rent-layout\"><aside class=\"bp-region-list\">".concat(regionButtons, "</aside><div><div class=\"bp-rent-banner\"><span>\uD83D\uDCCB ").concat(esc(d.yil || 2026), " yil</span><h3>").concat(esc(d.headline || t(d.title)), "</h3><p>").concat(esc(t(d.subtitle)), "</p><div class=\"bp-rent-stats\">").concat(statBadges, "</div></div><div class=\"bp-controls\"><input class=\"bp-search\" data-rent-search placeholder=\"").concat(lang === 'ru' ? 'Поиск по городу, району или виду деятельности' : lang === 'en' ? 'Search city, district or activity' : lang === 'zh' ? '搜索城市、区或业务类型' : 'Shahar, tuman yoki faoliyat turini qidirish', "\"></div><div class=\"bp-table-card\"><table class=\"bp-table\"><thead><tr><th>").concat(lang === 'ru' ? 'Регион / город / район' : lang === 'en' ? 'Region / city / district' : lang === 'zh' ? '地区/城市/区域' : 'Hudud / shahar / tuman', "</th><th>").concat(lang === 'ru' ? 'Жилое' : lang === 'en' ? 'Residential' : lang === 'zh' ? '住宅' : 'Turar joy', "</th><th>").concat(lang === 'ru' ? 'Нежилое' : lang === 'en' ? 'Non-residential' : lang === 'zh' ? '非住宅' : 'Noturar joy', "</th></tr></thead><tbody data-rent-body></tbody></table></div></div></div>");
+        if (d.verifiedUseful && verifiedSource(d.verifiedUseful.source)) {
+            var rentLaw = document.createElement('p');
+            rentLaw.className = 'bp-rent-legal-note';
+            rentLaw.innerHTML = '<small>' + esc(t(d.verifiedUseful.note)) + ' ' + verifiedSource(d.verifiedUseful.source) + '</small> ' + checkedDate(d.verifiedUseful.checked);
+            root.querySelector('.bp-rent-banner').appendChild(rentLaw);
+        }
         var body = root.querySelector('[data-rent-body]');
         var search = root.querySelector('[data-rent-search]');
         var activeRegion = '__all';
