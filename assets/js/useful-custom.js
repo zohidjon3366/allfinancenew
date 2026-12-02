@@ -640,7 +640,44 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
     }
     function renderLinks(data) {
         var d = normalizeLinksData(data);
-        root.innerHTML = sectionHeader(d) + "<div class=\"bp-subblock\"><h3>".concat(lang === 'ru' ? 'Быстрые сервисы' : lang === 'en' ? 'Quick services' : lang === 'zh' ? '快捷服务' : 'Tezkor xizmatlar', "</h3><div class=\"bp-link-grid\">").concat((d.links || []).map(function (x) { return "<a class=\"bp-link-item\" href=\"".concat(esc(x.url), "\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>").concat(esc(t(x.title)), "</strong><span>").concat(esc(t(x.note)), "</span></a>"); }).join('') || "<div class=\"bp-empty-note\">".concat(lang === 'ru' ? 'Данные не внесены' : lang === 'en' ? 'No data entered' : lang === 'zh' ? '未录入数据' : 'Maʼlumot kiritilmagan', "</div>"), "</div></div><div class=\"bp-subblock\"><h3>").concat(lang === 'ru' ? 'Полезные материалы' : lang === 'en' ? 'Useful materials' : lang === 'zh' ? '实用资料' : 'Foydali materiallar', "</h3><div class=\"bp-link-grid\">").concat((d.posts || []).map(function (x) { return "<a class=\"bp-link-item\" href=\"".concat(esc(x.url), "\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>").concat(esc(t(x.title)), "</strong><span>").concat(esc(t(x.note)), "</span></a>"); }).join(''), "</div></div>");
+        var words = {
+            uz: ['Tezkor xizmatlar', 'Foydali materiallar', 'Huquqiy manbalar'],
+            ru: ['Быстрые сервисы', 'Полезные материалы', 'Правовые источники'],
+            en: ['Quick services', 'Useful materials', 'Legal sources'],
+            zh: ['快捷服务', '实用资料', '法律来源']
+        }[lang];
+        var externalCard = function (x) {
+            return '<a class="bp-link-item" href="' + esc(x.url) + '" target="_blank" rel="noopener noreferrer"><strong>' +
+                esc(t(x.title)) + '</strong><span>' + esc(t(x.note)) + '</span></a>';
+        };
+        var guides = arr(d.guides).filter(function (guide) { return /^[a-z0-9-]+$/.test(guide.id || ''); });
+        var guideLinks = guides.map(function (guide) {
+            return '<a class="bp-link-item" href="#' + esc(guide.id) + '"><strong>' + esc(t(guide.title)) +
+                '</strong><span>' + esc(t(guide.preview)) + '</span></a>';
+        }).join('');
+        var articles = guides.map(function (guide) {
+            var paragraphs = arr(guide.paragraphs).map(function (p) { return '<p>' + esc(t(p)) + '</p>'; }).join('');
+            var sources = arr(guide.sources).map(function (reference) {
+                return '<li><a href="' + esc(reference.url) + '" target="_blank" rel="noopener noreferrer">' + esc(t(reference.label)) + '</a></li>';
+            }).join('');
+            return '<article class="bp-native-guide" id="' + esc(guide.id) + '" tabindex="-1"><h4>' + esc(t(guide.title)) +
+                '</h4>' + paragraphs + '<strong>' + esc(words[2]) + '</strong><ul>' + sources + '</ul></article>';
+        }).join('');
+        root.innerHTML = sectionHeader(d) +
+            '<section class="bp-subblock"><h3>' + esc(words[0]) + '</h3><div class="bp-link-grid">' + (d.links || []).map(externalCard).join('') + '</div></section>' +
+            '<section class="bp-subblock"><h3>' + esc(words[1]) + '</h3><div class="bp-link-grid">' +
+            guideLinks + (d.posts || []).map(externalCard).join('') + '</div>' + articles + '</section>';
+        function focusGuide() {
+            var selected = guides.find(function (guide) { return '#' + guide.id === window.location.hash; });
+            if (!selected) return;
+            var article = document.getElementById(selected.id);
+            if (article) {
+                article.focus({preventScroll: true});
+                article.scrollIntoView();
+            }
+        }
+        window.addEventListener('hashchange', focusGuide);
+        focusGuide();
     }
     function normalizedForHub(slug, data) {
         if (slug === 'calendar')

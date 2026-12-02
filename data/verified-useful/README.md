@@ -22,3 +22,9 @@ whole third-party pages. If there is no verified change, do not publish.
   stored July items (or other archived entries) still work.
 - The Render volume, CMS seed and admin API are independent and untouched.
   There is no new service and no public write endpoint.
+
+The public service directory and original guides are in `links.json`. Use exact
+official service or document URLs (an operator must be in the official directory),
+write original local text and cite the primary legal sources. The read-only overlay
+removes BuxgalterPRO navigation without rewriting saved CMS data. Run the same build
+checks, then click each local guide card and verify the sidebar and legislation tiles.

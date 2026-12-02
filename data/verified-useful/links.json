@@ -1,0 +1,409 @@
+{
+  "links": [
+    {
+      "id": "soliq",
+      "url": "https://my.soliq.uz/",
+      "title": {
+        "uz": "Soliq kabineti",
+        "ru": "Личный кабинет налогоплательщика",
+        "en": "Taxpayer account",
+        "zh": "纳税人账户"
+      },
+      "note": {
+        "uz": "Soliq hisoboti, şaxsiy kartochka va xizmatlar",
+        "ru": "Отчётность, лицевой счёт и услуги",
+        "en": "Returns, tax account and services",
+        "zh": "税务申报、账户与服务"
+      },
+      "replaceHosts": [
+        "my.soliq.uz",
+        "my3.soliq.uz"
+      ],
+      "match": [],
+      "sidebar": true
+    },
+    {
+      "id": "labour",
+      "url": "https://my.gov.uz/uz/service/1235",
+      "title": {
+        "uz": "Elektron mehnat şartnomasi",
+        "ru": "Электронный трудовой договор",
+        "en": "Electronic employment contract",
+        "zh": "电子劳动合同"
+      },
+      "note": {
+        "uz": "Xodim uçun tasdiqlaş va yuklab oliş",
+        "ru": "Подтверждение и скачивание для работника",
+        "en": "Confirmation and download for employees",
+        "zh": "员工确认与下载"
+      },
+      "replaceHosts": [
+        "my.mehnat.uz"
+      ],
+      "match": [],
+      "sidebar": true
+    },
+    {
+      "id": "labour-employer",
+      "url": "https://my.gov.uz/uz/service/1356",
+      "title": {
+        "uz": "YMMT: iş beruvçi xizmati",
+        "ru": "ЕНСТ: услуга для работодателей",
+        "en": "Employment system: employer service",
+        "zh": "劳动系统：雇主服务"
+      },
+      "note": {
+        "uz": "Mehnat şartnomasi ma’lumotlarini kiritiş böyiça pulli davlat xizmati",
+        "ru": "Платная госуслуга внесения сведений о трудовых договорах",
+        "en": "Paid government service for submitting employment contract information",
+        "zh": "录入劳动合同信息的收费政务服务"
+      },
+      "replaceHosts": [],
+      "match": [],
+      "sidebar": false
+    },
+    {
+      "id": "pension",
+      "url": "https://nps.xb.uz/nps/auth.fb",
+      "title": {
+        "uz": "ŞJBPH / INPS",
+        "ru": "ИНПС",
+        "en": "Pension registers (INPS)",
+        "zh": "个人养老金名册"
+      },
+      "note": {
+        "uz": "Xalq banki: iş beruvçilar reyestri",
+        "ru": "Xalq Bank: реестры работодателей",
+        "en": "Xalq Bank: employer registers",
+        "zh": "人民银行：雇主名册"
+      },
+      "replaceHosts": [
+        "nps.xb.uz"
+      ],
+      "match": [],
+      "sidebar": true
+    },
+    {
+      "id": "invoices",
+      "url": "https://gov.uz/oz/soliq/pages/elektron-hisobvaraq-fakturalar",
+      "title": {
+        "uz": "EHF operatorlari",
+        "ru": "Операторы электронных счетов-фактур",
+        "en": "E-invoice operators",
+        "zh": "电子发票运营商"
+      },
+      "note": {
+        "uz": "Soliq qömitasining amaldagi operatorlar röyxati",
+        "ru": "Актуальный список операторов Налогового комитета",
+        "en": "Tax Committee directory of e-invoice operators",
+        "zh": "税务委员会电子发票运营商名录"
+      },
+      "replaceHosts": [],
+      "match": [
+        "e-invoice",
+        "电子发票"
+      ],
+      "sidebar": true
+    },
+    {
+      "id": "faktura",
+      "url": "https://faktura.uz/",
+      "title": {
+        "uz": "Faktura.uz",
+        "ru": "Faktura.uz",
+        "en": "Faktura.uz",
+        "zh": "Faktura.uz"
+      },
+      "note": {
+        "uz": "Röyxatdagi EHF operatorlaridan biri",
+        "ru": "Один из операторов из официального перечня",
+        "en": "One operator in the official directory",
+        "zh": "官方名录中的运营商之一"
+      },
+      "replaceHosts": [
+        "faktura.uz"
+      ],
+      "match": [
+        "faktura",
+        "faktura.uz"
+      ],
+      "sidebar": false
+    },
+    {
+      "id": "invoice-registry",
+      "url": "https://oldmy.soliq.uz/faktura/ru",
+      "title": {
+        "uz": "EHF reyestri",
+        "ru": "Реестр ЭСФ",
+        "en": "E-invoice registry",
+        "zh": "电子发票登记簿"
+      },
+      "note": {
+        "uz": "Soliq xizmatining EHF kabineti; tizimga kiriş talab qilinadi",
+        "ru": "Налоговый кабинет ЭСФ; требуется вход",
+        "en": "Tax service invoice registry; sign-in required",
+        "zh": "税务机关电子发票登记系统，需登录"
+      },
+      "replaceHosts": [],
+      "match": [],
+      "sidebar": false
+    },
+    {
+      "id": "fx",
+      "url": "https://cbu.uz/uz/arkhiv-kursov-valyut/",
+      "title": {
+        "uz": "Markaziy bank: valyuta kurslari",
+        "ru": "ЦБ: курсы валют",
+        "en": "Central Bank: exchange rates",
+        "zh": "央行：汇率"
+      },
+      "note": {
+        "uz": "Rasmiy valyuta kurslari va arxiv",
+        "ru": "Официальные курсы и архив",
+        "en": "Official exchange rates and archive",
+        "zh": "官方汇率及历史档案"
+      },
+      "replaceHosts": [
+        "cbu.uz",
+        "www.cbu.uz"
+      ],
+      "match": [],
+      "sidebar": true
+    },
+    {
+      "id": "rate",
+      "url": "https://cbu.uz/uz/monetary-policy/refinancing-rate/",
+      "title": {
+        "uz": "Markaziy bank: asosiy stavka",
+        "ru": "ЦБ: основная ставка",
+        "en": "Central Bank: policy rate",
+        "zh": "央行：政策利率"
+      },
+      "note": {
+        "uz": "Asosiy stavka darajasi va tarixi",
+        "ru": "Текущая ставка и её история",
+        "en": "Current policy rate and history",
+        "zh": "现行政策利率及历史"
+      },
+      "replaceHosts": [],
+      "match": [],
+      "sidebar": false
+    },
+    {
+      "id": "lex",
+      "url": "https://lex.uz/uz/",
+      "title": {
+        "uz": "Lex.uz",
+        "ru": "Lex.uz",
+        "en": "Lex.uz",
+        "zh": "Lex.uz"
+      },
+      "note": {
+        "uz": "Qonun hujjatlarining milliy bazasi",
+        "ru": "Национальная база законодательства",
+        "en": "National legislation database",
+        "zh": "国家法律数据库"
+      },
+      "replaceHosts": [
+        "lex.uz",
+        "www.lex.uz"
+      ],
+      "match": [],
+      "sidebar": true
+    }
+  ],
+  "guides": [
+    {
+      "id": "qqs-6-12",
+      "title": {
+        "uz": "6% QQS bilan xarid, 12% QQS bilan sotuv",
+        "ru": "Покупка с НДС 6% и продажа с НДС 12%",
+        "en": "Buying at 6% VAT and selling at 12% VAT",
+        "zh": "按6%增值税采购，按12%销售"
+      },
+      "preview": {
+        "uz": "Namuna hisob-kitob va kirim QQSini hisobga oliş şartlari",
+        "ru": "Пример расчёта и условия зачёта входного НДС",
+        "en": "A worked example and the conditions for input VAT credit",
+        "zh": "计算示例与进项税额抵扣条件"
+      },
+      "paragraphs": [
+        {
+          "uz": "6% tartibidagi yetkazib beruvçidan 10 000 000 sömlik (QQSsiz) tovar olindi: EHFda QQS 600 000 söm. Umumiy tartibdagi xaridor uni 15 000 000 sömga (QQSsiz) sotsa, sotuv QQSi 1 800 000 söm. Hisobga oliş şartlari bajarilsa va boşqa operatsiyalar bölmasa, farq 1 200 000 söm. Kirim QQSini 12% bilan qayta hisoblamang.",
+          "ru": "У поставщика на упрощённом НДС куплен товар за 10 000 000 сумов без налога. В ЭСФ указан НДС 600 000 сумов. При продаже за 15 000 000 сумов без налога покупатель на общем режиме начислит 1 800 000 сумов. При праве на зачёт и отсутствии других операций разница составляет 1 200 000 сумов. Входной НДС по ставке 12% не пересчитывается.",
+          "en": "A supplier on the 6% scheme invoices goods at UZS 10,000,000 before VAT, with UZS 600,000 VAT. A standard-regime buyer resells them at UZS 15,000,000 before VAT and charges UZS 1,800,000 VAT. If credit is allowed and there are no other transactions, the difference is UZS 1,200,000. Do not recalculate input VAT at 12%.",
+          "zh": "适用6%简化制度的供应商按不含税价1,000万苏姆开具电子发票，增值税为60万苏姆。一般制度买方以不含税价1,500万苏姆转售，销项税为180万苏姆。符合抵扣条件且无其他交易时，差额为120万苏姆。不得按12%重新计算进项税额。"
+        },
+        {
+          "uz": "Tovar haqiqatda olinganini, soliqqa tortiladigan aylanmada işlatilişini, yetkazib beruvçinin QQS maqomini va QQS alohida körsatilgan EHFni tekşiring. Yuqori xavfli EHFda QQSni budjetga tölaş böyiça maxsus qoida bor. Bu umumiy tartibdagi xaridor misoli, 6% tartibidagi yetkazib beruvçinin öz xaridiga emas.",
+          "ru": "Проверьте получение товара, использование в облагаемом обороте, НДС-статус поставщика и правильность ЭСФ с выделенным НДС. Для ЭСФ высокого риска действует особое условие уплаты в бюджет. Пример касается покупателя на общем режиме, а не собственных закупок поставщика на ставке 6%.",
+          "en": "Check actual receipt, use in taxable activity, the supplier’s VAT status and a compliant invoice showing VAT separately. High-risk invoices have a special condition requiring payment to the budget. This example concerns the standard-regime buyer, not the 6% supplier’s own purchases.",
+          "zh": "核对是否实际收货、是否用于应税业务、供应商的增值税状态以及发票是否合规且单列税额。高风险发票另有缴入预算的条件。本例适用于一般制度买方，不适用于6%供应商自身的采购。"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://lex.uz/docs/8236831",
+          "label": {
+            "uz": "PF-100, 5–6-bandlar",
+            "ru": "Указ PF-100, п. 5–6",
+            "en": "Decree PF-100, paragraphs 5–6",
+            "zh": "PF-100号总统令第5—6款"
+          }
+        },
+        {
+          "url": "https://lex.uz/uz/docs/-4674902",
+          "label": {
+            "uz": "Soliq kodeksi: 258, 266, 266¹, 267, 272",
+            "ru": "Налоговый кодекс: ст. 258, 266, 266¹, 267, 272",
+            "en": "Tax Code: Articles 258, 266, 266¹, 267, 272",
+            "zh": "《税法典》第258、266、266¹、267及272条"
+          }
+        }
+      ]
+    },
+    {
+      "id": "transport-ijarasi",
+      "title": {
+        "uz": "Transport vositasini ijaraga beriş",
+        "ru": "Аренда транспортного средства",
+        "en": "Renting out a vehicle",
+        "zh": "车辆出租"
+      },
+      "preview": {
+        "uz": "Şartnoma, notarial talab va topshiriş hujjatlari",
+        "ru": "Договор, нотариальное удостоверение и передача",
+        "en": "Contract, notarisation and handover",
+        "zh": "合同、公证及交接"
+      },
+      "paragraphs": [
+        {
+          "uz": "Ijara muddatidan qat’i nazar, şartnoma yozma tuziladi. Davlat röyxatidan ötadigan avtomototransport ijarasi, qoida tariqasida, notarial tasdiqlanadi. Fuqarolik kodeksining 565-moddasida maxsus istisnolar, jumladan ijara xizmati körsatuvçi yuridik şaxs avtomototransportni jismoniy şaxsga 30 kungacha ijaraga beradigan holat va rasmiy onlayn-auksion hollari nazarda tutilgan. 30 kun har qanday ijara uçun imtiyoz emas.",
+          "ru": "Договор заключается письменно независимо от срока. Аренда регистрируемого автомототранспорта, как правило, требует нотариального удостоверения. В ст. 565 ГК предусмотрены исключения, в том числе аренда физлицом на срок до 30 дней у компании, оказывающей услуги проката, и официальный онлайн-аукцион. Правило о 30 днях не является общим исключением.",
+          "en": "Use a written contract regardless of duration. Hire of a registrable motor vehicle generally requires notarisation. Civil Code Article 565 provides limited exceptions, including hire to an individual for up to 30 days by a rental-service company and qualifying official online auctions. The 30-day exception does not apply to every hire.",
+          "zh": "租期长短不影响书面合同要求。出租须登记的机动车通常需要公证。《民法典》第565条规定有限例外，包括租赁服务公司向个人出租不超过30日以及适用的官方线上拍卖。30日例外并不适用于所有租赁。"
+        },
+        {
+          "uz": "Amaliyotda VIN va davlat raqamini, muddat va narxni, haydovçi bor-yo‘qligini, suğurta va ta’mirlash mas’uliyatini yozing. Topshiriş va qaytariş dalolatnomasida yurgan masofa, holat va jihozlarni qayd eting. Soliq uçun eng kam stavkalar şartnoma narxi emas; tegişli yil ilovasini tekşiring.",
+          "ru": "Укажите VIN и госномер, срок, цену, наличие водителя, ответственность за страхование и ремонт. В актах передачи и возврата зафиксируйте пробег, состояние и комплектацию. Налоговый минимум не является обязательной ценой договора; сверяйтесь с приложением за соответствующий год.",
+          "en": "Record the VIN, registration number, term and fee, whether a driver is included, and responsibility for insurance and repairs. Keep handover and return records noting mileage, condition and equipment. Tax minimums are not mandatory contract prices; check the annex for the applicable year.",
+          "zh": "记录车架号、车牌、租期、费用、是否配司机以及保险和维修责任。交接和归还时记录里程、车况和设备。计税最低标准并非合同必定采用的价格，须核对适用年度的附件。"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://lex.uz/uz/docs/-180552",
+          "label": {
+            "uz": "Fuqarolik kodeksi: 565-modda",
+            "ru": "Гражданский кодекс: ст. 565",
+            "en": "Civil Code: Article 565",
+            "zh": "《民法典》第565条"
+          }
+        },
+        {
+          "url": "https://lex.uz/uz/docs/-7949060",
+          "label": {
+            "uz": "2026-yil Budjet qonuni: 8-ilova",
+            "ru": "Закон о бюджете на 2026 год: приложение 8",
+            "en": "2026 Budget Law: Annex 8",
+            "zh": "2026年《预算法律》附件8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tekin-tmz",
+      "title": {
+        "uz": "TMZni tekin beriş yoki qabul qiliş",
+        "ru": "Безвозмездная передача или получение запасов",
+        "en": "Free transfer or receipt of inventory",
+        "zh": "库存的无偿转让或接收"
+      },
+      "preview": {
+        "uz": "Mulk huquqi, birlamçi hujjatlar va alohida soliq tekşiruvi",
+        "ru": "Право собственности, первичные документы и налоги",
+        "en": "Ownership, primary documents and separate tax checks",
+        "zh": "所有权、原始凭证及独立税务核对"
+      },
+      "paragraphs": [
+        {
+          "uz": "Tölov yöqligi har doim hadya degani emas. Mulk huquqi ötadimi yoki tovar faqat saqlaş, komissiya yoxud tekin foydalaniş uçun berilyaptimi, aniqlang. Hadya qiluvçi yuridik şaxs bölsa, köçar mol-mulk hadyasi yozma tuziladi. Nomi, miqdori, ölçov birligi, sana va tomonlar imzosi körsatilgan topshiriş-qabul qiliş hujjati, baholash dalili va talab etilsa EHFni saqlang.",
+          "ru": "Отсутствие оплаты само по себе не означает дарение. Отличайте переход права собственности от хранения, комиссии и безвозмездного пользования. Если даритель — юрлицо, дарение движимого имущества оформляют письменно. Сохраните подписанный документ передачи с датой, наименованием, количеством и единицей измерения, подтверждение оценки и ЭСФ, если она требуется.",
+          "en": "No payment alone does not make a transaction a gift. Distinguish an ownership transfer from custody, consignment or temporary free use. If the donor is a legal entity, a gift of movable property must be in writing. Keep a dated, signed transfer record showing description, quantity and units, valuation evidence, and an e-invoice where required.",
+          "zh": "没有付款并不当然构成赠与。区分所有权转移与保管、寄售或临时无偿使用。赠与人为法人时，动产赠与须采用书面形式。保留有日期和双方签名的交接凭证，注明品名、数量及单位，并保留估值证据和按规定需要的电子发票。"
+        },
+        {
+          "uz": "BHMS 4 qöllanadigan hisobda tekin olingan zaxira odatda tan oliş sanasidagi joriy qiymati va tegişli xarajatlar asosida baholanadi. Beruvçida QQS, oluvçida foyda soliği oqibatini alohida tekşiring; qonundagi istisno va operatsiya sanasidagi tahrir muhim.",
+          "ru": "При применении НСБУ № 4 безвозмездно полученные запасы оцениваются по текущей стоимости на дату признания с учётом относимых затрат. Проверьте НДС передающей стороны и налог на прибыль получателя отдельно с учётом исключений и редакции норм на дату операции.",
+          "en": "Under national accounting standard No. 4, free inventory is normally measured at current value on recognition plus eligible costs. Check the transferor’s VAT and the recipient’s profit-tax position separately, using the rules and exceptions applicable on the transaction date.",
+          "zh": "适用国家会计准则第4号时，无偿取得的存货通常按确认日的现行价值加符合条件的成本计量。应按交易日生效的规则和例外，分别核对转让方的增值税和接收方的利润税。"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://lex.uz/uz/docs/-180552",
+          "label": {
+            "uz": "Fuqarolik kodeksi: 504-modda",
+            "ru": "Гражданский кодекс: ст. 504",
+            "en": "Civil Code: Article 504",
+            "zh": "《民法典》第504条"
+          }
+        },
+        {
+          "url": "https://lex.uz/uz/acts/-2931253",
+          "label": {
+            "uz": "Buxgalteriya hisobi töğrisidagi qonun: 14-modda",
+            "ru": "Закон о бухучёте: ст. 14",
+            "en": "Accounting Act: Article 14",
+            "zh": "《会计法》第14条"
+          }
+        },
+        {
+          "url": "https://lex.uz/docs/-4890446",
+          "label": {
+            "uz": "BHMS 4: 15 va 27-bandlar",
+            "ru": "НСБУ № 4: п. 15 и 27",
+            "en": "National accounting standard No. 4: paragraphs 15 and 27",
+            "zh": "国家会计准则第4号第15及27款"
+          }
+        },
+        {
+          "url": "https://lex.uz/uz/docs/-4674902",
+          "label": {
+            "uz": "Soliq kodeksi: 239 va 299-moddalar",
+            "ru": "Налоговый кодекс: ст. 239 и 299",
+            "en": "Tax Code: Articles 239 and 299",
+            "zh": "《税法典》第239及299条"
+          }
+        }
+      ]
+    }
+  ],
+  "laws": [
+    {
+      "match": "soliq kodeksi|налоговый кодекс|tax code|税法典",
+      "urls": [
+        "https://lex.uz/uz/docs/-4674902"
+      ]
+    },
+    {
+      "match": "standartlar|стандарт|standards|准则",
+      "urls": [
+        "https://gov.uz/oz/imv/pages/ichki-idoraviy-hujjatlar"
+      ]
+    },
+    {
+      "match": "mehnat kodeksi|трудовой кодекс|labor code|labour code|劳动法典",
+      "urls": [
+        "https://lex.uz/uz/docs/-6257288"
+      ]
+    },
+    {
+      "match": "fuqarolik kodeksi|гражданский кодекс|civil code|民法典",
+      "urls": [
+        "https://lex.uz/uz/docs/-111189",
+        "https://lex.uz/uz/docs/-180552"
+      ]
+    }
+  ]
+}

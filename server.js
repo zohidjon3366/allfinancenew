@@ -820,8 +820,66 @@ function plainObject(value) {
 function hasKeys(value) {
   return plainObject(value) && Object.keys(value).length > 0;
 }
+// Verified URLs and local guide text are a public overlay, not edits to the CMS volume.
+const usefulLinkDirectory = require('./data/verified-useful/links.json');
+function usefulSafeLink(value) {
+  if (typeof value !== 'string' || !value.trim() || value.trim() === '#') return null;
+  try {
+    const target = new URL(value, 'https://allfinance.uz/');
+    if (target.protocol !== 'https:' || target.username || target.password ||
+        /(^|\.)buxgalterpro\.uz$/i.test(target.hostname) ||
+        (/(^|\.)allfinance\.uz$/i.test(target.hostname) && /^\/buxpro(?:\/|$)/i.test(target.pathname))) return null;
+    return target;
+  } catch { return null; }
+}
+function publicUsefulDirectory(data) {
+  const kind = data.kind || data.slug;
+  if (data.sourceUrl && !usefulSafeLink(data.sourceUrl)) data.sourceUrl = '';
+  const firstList = keys => keys.map(k => data[k]).find(Array.isArray) || [];
+  const openUrl = row => usefulSafeLink(row?.url || row?.href || row?.link);
+  const names = row => {
+    const title = row?.title || row?.nomi || row?.name || row?.label;
+    return typeof title === 'string' ? [title] : Object.values(title || {});
+  };
+  if (kind === 'laws') {
+    data.items = firstList(['items','hujjatlar','qonun_hujjatlar','laws','documents','lex','data','links']).flatMap(row => {
+      const url = openUrl(row);
+      if (!url) return [];
+      if (!['lex.uz','www.lex.uz'].includes(url.hostname) || !/^\/(uz\/?)?$/.test(url.pathname)) return [row];
+      const guide = usefulLinkDirectory.laws.find(item => names(row).some(title => new RegExp(item.match, 'i').test(title)));
+      if (!guide) return [row];
+      if (guide.urls.length === 1) return [{...row, url: guide.urls[0]}];
+      return guide.urls.map((target, i) => ({
+        ...row, url:target, title:{
+          uz: 'Fuqarolik kodeksi (' + (i + 1) + '-qism)', ru: 'Гражданский кодекс (часть ' + (i + 1) + ')',
+          en: 'Civil Code (Part ' + (i + 1) + ')', zh: '民法典（第' + (i + 1) + '部分）'
+        }
+      }));
+    });
+    return data;
+  }
+  if (!['links', 'info'].includes(kind)) return data;
+  const existing = firstList(['links','linklar','foydali_linklar','services','xizmatlar','quickLinks','tezkor_otish','tezkor']);
+  const selected = kind === 'info' ? usefulLinkDirectory.links.filter(row => row.sidebar) : usefulLinkDirectory.links;
+  const library = usefulLinkDirectory.links;
+  const curatedURLs = new Set(library.map(row => usefulSafeLink(row.url).href));
+  data.links = [...selected.map(({url, title, note}) => ({url,title,note})), ...existing.filter(row => {
+    const url = openUrl(row);
+    const displayNames = names(row);
+    return url && !curatedURLs.has(url.href) && !library.some(known =>
+      known.replaceHosts.includes(url.hostname) || displayNames.some(value => known.match.includes(String(value).toLowerCase())));
+  })];
+  if (kind === 'links') {
+    data.guides = usefulLinkDirectory.guides;
+    data.posts = firstList(['posts','maqolalar','materials','articles','items','data']).filter(row => openUrl(row));
+  }
+  return data;
+}
 function publicUsefulSection(section, lang) {
-  const display = data => lang === 'uz' ? uzUsefulView(data, { cyrillic: data.kind === 'calendar' && data.til === 'uz-Cyrl' }) : data;
+  const display = data => {
+    const prepared = publicUsefulDirectory(data);
+    return lang === 'uz' ? uzUsefulView(prepared, { cyrillic: prepared.kind === 'calendar' && prepared.til === 'uz-Cyrl' }) : prepared;
+  };
   const base = deepClone(section || {});
   const langData = plainObject(base.langData) ? base.langData : null;
   delete base.langData;

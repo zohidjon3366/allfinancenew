@@ -33,4 +33,29 @@ for (const section of ['calendar', 'rent']) {
     }
   }
 }
-console.log('Verified calendar and rental sources passed validation.');
+const directory = JSON.parse(fs.readFileSync(path.join(root, 'data', 'verified-useful', 'links.json'), 'utf8'));
+const approvedHosts = new Set(['lex.uz','gov.uz','my.soliq.uz','oldmy.soliq.uz','my.gov.uz','nps.xb.uz','faktura.uz','cbu.uz']);
+const seenIds = new Set();
+function verifyUsefulURL(raw) {
+  const url = new URL(raw);
+  if (url.protocol !== 'https:' || url.port || url.username || url.password || !approvedHosts.has(url.hostname)) throw new Error('Unverified Useful URL: ' + raw);
+}
+function verifyCopy(value) {
+  for (const lang of langs) if (typeof value?.[lang] !== 'string' || !value[lang].trim()) throw new Error('Missing Useful text in ' + lang);
+}
+for (const item of [...directory.links, ...directory.guides]) {
+  if (!/^[a-z0-9-]+$/.test(item.id) || seenIds.has(item.id)) throw new Error('Invalid/duplicate Useful item: ' + item.id);
+  seenIds.add(item.id);
+  verifyCopy(item.title);
+  if (item.url) {
+    verifyUsefulURL(item.url);
+    verifyCopy(item.note);
+  } else {
+    verifyCopy(item.preview);
+    if (!item.paragraphs?.length || !item.sources?.length) throw new Error('Missing article body or source for ' + item.id);
+    item.paragraphs.forEach(verifyCopy);
+    for (const source of item.sources) { verifyUsefulURL(source.url); verifyCopy(source.label); }
+  }
+}
+for (const item of directory.laws) item.urls.forEach(verifyUsefulURL);
+console.log('Verified calendar, rental and directory sources passed validation.');
