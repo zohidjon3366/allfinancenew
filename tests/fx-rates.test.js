@@ -54,3 +54,31 @@ test('server cache deduplicates in-flight requests, survives restart and retains
  assert.equal(other.getView().sources.commercial.data.banks[0].stale,true);
  assert.equal(other.getView().sources.poytaxt.data[0].buy,11970);
 });
+
+test('one daily refresh window at 10:00 Tashkent, including failed runs and restarts',async t=>{
+ const {nextRefreshAt}=require('../fx-rates');
+ const d=Date.parse('2026-12-02T05:00:00Z'), day=86400000;
+ assert.equal(nextRefreshAt(d-1,d-day),d);
+ assert.equal(nextRefreshAt(d,d-day),d);
+ assert.equal(nextRefreshAt(d+1,d),d+day);
+ assert.equal(nextRefreshAt(d+1,NaN),d+1);
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'fx-schedule-'));
+ t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
+ let clock=d+1,calls=0, queue=[];
+ const mk=()=>createRatesStore({dir,now:()=>clock,retrieve:async()=>{calls++;throw Error('offline');},
+   setTimer:(fn,ms)=>{queue.push({fn,ms});return {unref(){}};}});
+ const f=mk();f.schedule();f.schedule();
+ assert.equal(queue.length,1);
+ assert.equal(queue[0].ms,1);
+ await queue.shift().fn();
+ assert.equal(calls,4);
+ assert.equal(f.getView().attemptedAt,new Date(clock).toISOString());
+ assert.equal(queue[0].ms,day-1);
+ queue=[];
+ const restarted=mk();restarted.schedule();
+ assert.equal(queue[0].ms,day-1);
+ clock=d+day;
+ await queue.shift().fn();
+ assert.equal(calls,8);
+ assert.equal(queue[0].ms,day);
+});

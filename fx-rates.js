@@ -9,7 +9,15 @@ const SOURCE_CONFIG = {
   commercial: {url:'https://dollar-kurs.uz/rates/latest.json', site:'https://dollar-kurs.uz/about', name:'dollar-kurs.uz'}
 };
 const MAX_AGE = 36 * 3600 * 1000;
-const CHECK_INTERVAL = 6 * 3600 * 1000;
+// 10:00 Tashkent equals 05:00 UTC. Use a persisted window, not time since
+// the last success, so outages and deploys do not trigger extra daily fetches.
+const DAY = 86400000;
+const DAILY_START_UTC = 5 * 3600000;
+const dailyWindow = t => Math.floor((t - DAILY_START_UTC)/DAY)*DAY + DAILY_START_UTC;
+function nextRefreshAt(now, lastAttempt) {
+  const start=dailyWindow(now);
+  return Number.isFinite(lastAttempt) && lastAttempt>=start ? start+DAY : now;
+}
 const strDate = dt => {
   if (typeof dt !== 'string' || !/^\d{4}-\d\d-\d\d(?:T\d\d:\d\d:\d\d(?:\.\d{1,3})?(?:Z|\+05:00))?$/.test(dt)) return NaN;
   const date = new Date(dt.slice(0,10) + 'T00:00:00Z');
@@ -101,9 +109,11 @@ const safeStored = file => {
   try {const x=JSON.parse(fs.readFileSync(file,'utf8'));return x.version===1 && x.sources && typeof x.sources==='object'?x:{version:1,sources:{}};}
   catch {return {version:1,sources:{}};}
 };
-function createRatesStore({dir, retrieve=fetchPublic, now=Date.now, disabled=false}) {
+function createRatesStore({dir, retrieve=fetchPublic, now=Date.now, disabled=false, setTimer=setTimeout}) {
   const filename=path.join(dir,'fx-rates-cache.json');
-  let state=safeStored(filename), pending;
+  let state=safeStored(filename), pending, scheduled=false;
+  const attemptedAt = () => state.attemptedAt || Object.values(state.sources)
+    .map(x=>x.checkedAt).filter(x=>Number.isFinite(strDate(x))).sort().at(-1) || null;
   const sourceIDs=Object.keys(SOURCE_CONFIG);
   function getView() {
     const t=now();
@@ -119,11 +129,12 @@ function createRatesStore({dir, retrieve=fetchPublic, now=Date.now, disabled=fal
       // CBU does not quote a new reference rate on every calendar day.
       sources[id]={site,name,checkedAt:saved.checkedAt,status:stale?'last-known':'available',data:rows};
     }
-    return {currencies:CURRENCIES,channels:CHANNELS,sources};
+    return {currencies:CURRENCIES,channels:CHANNELS,attemptedAt:attemptedAt(),sources};
   }
   function refresh() {
     if (disabled) return Promise.resolve();
     if (pending) return pending;
+    const startedAt=new Date(now()).toISOString();
     pending=Promise.all(sourceIDs.map(async id => {
       try {
         const raw=await retrieve(SOURCE_CONFIG[id].url);
@@ -136,7 +147,7 @@ function createRatesStore({dir, retrieve=fetchPublic, now=Date.now, disabled=fal
         return [id,{data,checkedAt:new Date(at).toISOString(),error:false}];
       } catch { return [id,{...(state.sources[id]||{}),error:true}]; }
     })).then(entries=>{
-      const next={version:1,sources:Object.fromEntries(entries)};
+      const next={version:1,attemptedAt:startedAt,sources:Object.fromEntries(entries)};
       fs.mkdirSync(dir,{recursive:true});
       fs.writeFileSync(filename+'.tmp',JSON.stringify(next),'utf8');
       fs.renameSync(filename+'.tmp',filename);
@@ -146,12 +157,20 @@ function createRatesStore({dir, retrieve=fetchPublic, now=Date.now, disabled=fal
     return pending;
   }
   function schedule() {
-    if(disabled) return;
-    const run=()=>refresh().catch(err=>console.error('FX cache update:',err.message)).finally(()=>setTimeout(run,CHECK_INTERVAL).unref());
-    const dates=Object.values(state.sources).map(x=>strDate(x.checkedAt)).filter(Number.isFinite);
-    const age=dates.length===sourceIDs.length?now()-Math.min(...dates):CHECK_INTERVAL;
-    setTimeout(run,Math.max(1000, CHECK_INTERVAL-age)).unref();
+    if(disabled || scheduled) return;
+    scheduled=true;
+    const arm = due => setTimer(run,Math.max(1,due-now())).unref();
+    async function run(){
+      const t=now(), due=nextRefreshAt(t,strDate(attemptedAt()));
+      if(due>t){arm(due);return;}
+      try { await refresh(); }
+      catch(err){console.error('FX cache update:',err.message);}
+      finally {arm(dailyWindow(now())+DAY);}
+    }
+    const t=now();
+    arm(nextRefreshAt(t,strDate(attemptedAt())));
+
   }
   return {getView,refresh,schedule};
 }
-module.exports={createRatesStore,parseSource,SOURCE_CONFIG};
+module.exports={createRatesStore,parseSource,SOURCE_CONFIG,nextRefreshAt};

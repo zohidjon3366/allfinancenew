@@ -16,8 +16,18 @@ It never contacts a provider for an individual page view.
 - Sources are attributed in the UI. No scraping or reuse from valyutalarkursi.uz;
   no promise that a branch will accept these indicative quotes.
 
-The process checks its persistent `fx-rates-cache.json` and attempts refresh
-every six hours on the existing server, with limited response sizes/timeouts.
+The four homepages display a USD/UZS table after the hero and key figures.
+It groups confirmed exchange-office quotes separately from channel-unspecified
+quotes. Bank logos are size-optimized local assets from the [Central Bank
+directory](https://cbu.uz/en/credit-organizations/banks/head-offices/), mapped
+by bank ID; see `data/bank-logo-sources.json`. Bank names stay visible if an
+asset is missing. Original currencies and filters remain on the detail page.
+
+The existing server attempts a refresh once per daily window, opening at
+10:00 Asia/Tashkent (05:00 UTC). After a restart it catches up only if no
+attempt is recorded in the current window. The persistent `fx-rates-cache.json`
+keeps the attempt timestamp even when providers fail. Incoming response sizes
+and timeouts remain limited.
 Failed updates keep the last good snapshot explicitly labeled last-known;
 without any good snapshot, return unavailable. `FX_RATES_DISABLED=1` is for
 offline tests. Run `npm run build` and verify live JSON source statuses;
