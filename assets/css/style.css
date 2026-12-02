@@ -325,3 +325,21 @@ body[data-lang="ru"] .site-header .nav-actions .btn { white-space: nowrap; paddi
 .bp-native-guide p,.bp-native-guide ul{margin:.65em 0;line-height:1.55}
 .bp-native-guide ul{padding-inline-start:1.2em}
 .bp-native-guide a{text-decoration:underline;text-underline-offset:.15em}
+
+/* Use one square brand mark in the header, including the Russian layout. */
+.site-header .logo.af-brand-icon,
+body[data-lang] .site-header .logo.af-brand-icon {
+  display:block; flex:0 0 53px; width:53px; max-width:53px; line-height:0;
+}
+.site-header .logo.af-brand-icon img,
+body[data-lang] .site-header .logo.af-brand-icon img {
+  display:block; width:53px; height:53px; max-width:none; object-fit:contain;
+}
+@media (max-width:560px) {
+  .site-header .logo.af-brand-icon, body[data-lang] .site-header .logo.af-brand-icon {
+    flex-basis:45px; width:45px; max-width:45px;
+  }
+  .site-header .logo.af-brand-icon img, body[data-lang] .site-header .logo.af-brand-icon img {
+    width:45px; height:45px;
+  }
+}

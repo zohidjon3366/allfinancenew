@@ -4,6 +4,7 @@ const path = require('path');
 const crypto = require('crypto');
 const consultSecurity = require('./consult-security');
 const editorial = require('./editorial-releases');
+const { publicBrandHtml } = require('./site-brand');
 const {createRatesStore} = require('./fx-rates');
 const { uzDisplay, uzArticleHtml, uzUsefulView } = require('./uz-copy');
 
@@ -149,7 +150,7 @@ function serveArticleHtml(req, res, filePath, url, lang) {
     html = replaceHtmlMeta(html, 'twitterDescription', article.excerpt);
     html = replaceHtmlMeta(html, 'twitterImage', image);
   }
-  return send(res, 200, html, 'text/html; charset=utf-8', { 'Cache-Control': 'no-cache' });
+  return send(res, 200, publicBrandHtml(html), 'text/html; charset=utf-8', { 'Cache-Control': 'no-cache' });
 }
 
 function serveFile(res, filePath, status = 200) {
@@ -159,6 +160,7 @@ function serveFile(res, filePath, status = 200) {
     return send(res, 404, 'Not found', 'text/plain; charset=utf-8');
   }
   const ext = path.extname(filePath).toLowerCase();
+  if(ext === '.html') return send(res, status, publicBrandHtml(fs.readFileSync(filePath,'utf8')), MIME[ext], {'Cache-Control':'no-cache'});
   const cache = ['.css', '.js', '.png', '.jpg', '.jpeg', '.webp', '.svg'].includes(ext)
     ? 'public, max-age=3600'
     : 'no-cache';
