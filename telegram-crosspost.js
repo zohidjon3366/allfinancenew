@@ -2,6 +2,7 @@
 
 const fs = require('node:fs/promises');
 const path = require('node:path');
+const {publishEditorial} = require('./telegram-editorial');
 const CHANNEL = '@allfinanceuz';
 const BOT = 'allfinance_posts_bot';
 const QUEUE = 'https://raw.githubusercontent.com/zohidjon3366/allfinancenew/refs/heads/telegram-published/telegram-published.json';
@@ -79,7 +80,7 @@ async function deliver({job, verifiedChat, dir, api, log}) {
   return entry.state;
 }
 
-function start({dataDir, env = process.env, log = console.log} = {}) {
+function start({dataDir, readPublishedEditorial, env = process.env, log = console.log} = {}) {
   const token = env.ALLFINANCE_TELEGRAM_BOT_TOKEN;
   if (!token) { if (env.RENDER === 'true') log('[telegram-crosspost] token_missing'); return; }
   if (!/^\d{5,16}:[A-Za-z0-9_-]{20,100}$/.test(token) || typeof dataDir !== 'string' || !dataDir.startsWith('/var/data/')) {
@@ -100,7 +101,11 @@ function start({dataDir, env = process.env, log = console.log} = {}) {
       let verifiedChat;
       try { verifiedChat = await verify(api); }
       catch (error) { status(['bot_mismatch','channel_mismatch','posting_permission_missing','telegram_400','telegram_401','telegram_403'].includes(error.message) ? error.message : 'telegram_check_unavailable'); return; }
-      const res = await fetch(QUEUE, {signal:AbortSignal.timeout(8000),redirect:'error',cache:'no-store'});
+      if (typeof readPublishedEditorial === 'function') {
+        try { await publishEditorial({items:readPublishedEditorial(),dir,api,deliver,verifiedChat,log}); }
+        catch { status('editorial_check_unavailable'); }
+      }
+      const res = await fetch(QUEUE + '?slot=' + Math.floor(Date.now()/90000), {signal:AbortSignal.timeout(8000),redirect:'error',cache:'no-store'});
       if (!res.ok) { status('queue_unavailable'); return; }
       const body = await res.text();
       if (body.length > 80000) { status('queue_invalid'); return; }

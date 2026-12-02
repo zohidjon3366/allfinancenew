@@ -1,0 +1,91 @@
+'use strict';
+
+const fs = require('node:fs/promises');
+const path = require('node:path');
+const dayFormat = new Intl.DateTimeFormat('sv-SE', {timeZone:'Asia/Tashkent', dateStyle:'short'});
+const validId = id => typeof id === 'string' && /^[a-z0-9](?:[a-z0-9-]{0,159})$/.test(id);
+const validDay = date => typeof date === 'string' && /^\d{4}-\d\d-\d\d$/.test(date) &&
+  Number.isFinite(Date.parse(date)) && new Date(date).toISOString().slice(0,10) === date;
+const localDay = time => dayFormat.format(new Date(time));
+
+function plain(value) {
+  return typeof value === 'string' ? value.replace(/<[^>]*>/g,' ')
+    .replace(/https?:\/\/[^\s]+/gi,' ').replace(/[\u0000-\u001f\u007f\u202a-\u202e\u2066-\u2069]/g,' ')
+    .replace(/\s+/gu,' ').trim() : '';
+}
+
+function editorialCommand(article, {startedDay, now = Date.now()} = {}) {
+  if (!article || article.status !== 'published' || !validId(article.id) || !validDay(article.date) ||
+      !validDay(startedDay) || article.date < startedDay || article.date > localDay(now) ||
+      article.date < localDay(now - 48*3600*1000)) return null;
+  const title = plain(article.title), excerpt = plain(article.excerpt), category = plain(article.category);
+  if (title.length < 5 || title.length > 180 || excerpt.length < 15 || excerpt.length > 500 || !category) return null;
+  const tags = Array.isArray(article.editorialTopics) ? article.editorialTopics : [];
+  const label = tags.includes('briefing') || /\bkunlik\b|kun yangilik|kun şarhi|kun sharhi|\byangilik/i.test(category) ? '📰 Kun yangiliklari' :
+    tags.includes('expert') || /ekspert|expert|tahlil/i.test(category) ? '📊 Ekspert maqolasi' : '📄 Maqola · ' + category;
+  const url = 'https://allfinance.uz/maqola.html?id=' + article.id;
+  return {id:'site.'+article.id,method:'sendMessage',payload:{
+    text: label + '\n\n' + title + '\n\n' + excerpt + '\n\nTo‘liq o‘qish: ' + url,
+    link_preview_options:{url},
+    reply_markup:{inline_keyboard:[[{text:'Saytda o‘qish',url}]]}
+  }};
+}
+
+// The first successful snapshot is written once on the persistent disk.
+// It excludes all previously visible articles, including those from today.
+async function loadBaseline(file, items, now) {
+  try {
+    const saved = JSON.parse(await fs.readFile(file,'utf8'));
+    if (!validDay(saved.startedDay) || !Array.isArray(saved.ids) || saved.ids.some(id=>!validId(id))) throw new Error('baseline_invalid');
+    return saved;
+  } catch (err) { if (err.code !== 'ENOENT') throw err; }
+  const ids = [...new Set(items.filter(x=>x?.status==='published' && validId(x.id)).map(x=>x.id))];
+  if (!ids.length) throw new Error('baseline_empty');
+  const state = {startedDay:localDay(now),ids};
+  try {
+    const f = await fs.open(file,'wx',0o600);
+    try { await f.writeFile(JSON.stringify(state)); await f.sync(); }
+    finally { await f.close(); }
+    return {...state,created:true};
+  } catch (err) {
+    if (err.code !== 'EEXIST') throw err;
+    // An overlapping startup must not assume an empty or partial baseline.
+    return loadBaseline(file, [], now);
+  }
+}
+
+async function verifiedPublicArticle(job,{request=fetch}={}) {
+  const url = job.payload.link_preview_options.url;
+  try {
+    const res=await request(url,{redirect:'error',signal:AbortSignal.timeout(6500),headers:{accept:'text/html'}});
+    if (!res.ok || !res.headers.get('content-type')?.includes('text/html')) return false;
+    const html=await res.text();
+    const exactCanonical = (html.match(/<link\b[^>]*>/gi)||[]).some(tag=>
+      /\brel=(["'])canonical\1/i.test(tag) && (tag.match(/\bhref=(["'])([^"']+)\1/i)?.[2]===url));
+    const metas = html.match(/<meta\b[^>]*>/gi)||[];
+    function property(name) {
+      return metas.find(tag=>tag.match(/\bproperty=(["'])([^"']+)\1/i)?.[2]===name)
+        ?.match(/\bcontent=(["'])([^"']+)\1/i)?.[2];
+    }
+    return exactCanonical || (property('og:type') === 'article' && property('og:url') === url);
+  } catch {return false;}
+}
+
+async function publishEditorial({items,dir,api,deliver,verifiedChat,log,request,now=Date.now()}) {
+  if (!Array.isArray(items) || !items.length) return;
+  const baseline = await loadBaseline(path.join(dir,'site-baseline.json'),items,now);
+  if (baseline.created) { log('[telegram-crosspost] editorial ready: baseline '+baseline.ids.length); return; }
+  const previous = new Set(baseline.ids);
+  const jobs = items.filter(x=>!previous.has(x?.id))
+    .map(x=>editorialCommand(x,{startedDay:baseline.startedDay,now})).filter(Boolean);
+  let attempts = 0;
+  for (const job of jobs) {
+    try { await fs.access(path.join(dir,job.id+'.json')); continue; }
+    catch (e) { if (e.code!=='ENOENT') throw e; }
+    if (!(await verifiedPublicArticle(job,{request}))) continue;
+    await deliver({job,verifiedChat,dir,api,log});
+    if (++attempts>=3) break;
+  }
+}
+
+module.exports = {editorialCommand,loadBaseline,verifiedPublicArticle,publishEditorial};

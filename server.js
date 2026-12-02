@@ -1308,4 +1308,7 @@ const server = http.createServer(async (req, res) => {
   }
 });
 
-server.listen(PORT, '0.0.0.0', () => { console.log(`ALL FINANCE running on port ${PORT}`); scheduleBackups(); fxRates.schedule(); telegramCrosspost.start({dataDir: DATA_DIR}); });
+server.listen(PORT, '0.0.0.0', () => { console.log(`ALL FINANCE running on port ${PORT}`); scheduleBackups(); fxRates.schedule(); telegramCrosspost.start({dataDir: DATA_DIR, readPublishedEditorial: () => readNews()
+  .filter(item => item?.status === 'published' && hasLangTranslation(item,'uz'))
+  .map(item => localizedNewsItem(item,'uz'))
+}); });
