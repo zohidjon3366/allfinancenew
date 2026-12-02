@@ -34,9 +34,10 @@ function telegram(token, request = fetch) {
   return async (method, body = {}) => {
     let response, json;
     try {
+      const multipart = body instanceof FormData;
       response = await request('https://api.telegram.org/bot' + token + '/' + method, {
-        method: 'POST', redirect: 'error', headers: {'content-type':'application/json'},
-        signal: AbortSignal.timeout(method.startsWith('send') ? 30000 : 8000), body: JSON.stringify(body)
+        method: 'POST', redirect: 'error', headers: multipart ? undefined : {'content-type':'application/json'},
+        signal: AbortSignal.timeout(method.startsWith('send') ? 30000 : 8000), body: multipart ? body : JSON.stringify(body)
       });
       json = await response.json();
     } catch { throw new Error('transport_or_response'); }
@@ -67,7 +68,16 @@ async function deliver({job, verifiedChat, dir, api, log}) {
   finally { await claim.close(); }
   let entry;
   try {
-    const result = await api(job.method, {...job.payload, chat_id:verifiedChat});
+    let payload = {...job.payload, chat_id:verifiedChat};
+    if (job.photoBytes) {
+      const form = new FormData();
+      form.set('chat_id',String(verifiedChat));
+      form.set('caption',payload.caption);
+      form.set('reply_markup',JSON.stringify(payload.reply_markup));
+      form.set('photo',new Blob([job.photoBytes],{type:'image/jpeg'}),'all-finance.jpg');
+      payload = form;
+    }
+    const result = await api(job.method,payload);
     const ids = (Array.isArray(result) ? result : [result]).map(x => x?.message_id);
     const expected = job.method === 'sendMediaGroup' ? job.payload.media.length : 1;
     if (ids.length !== expected || ids.some(x => !Number.isSafeInteger(x) || x <= 0)) throw new Error('invalid_receipt');

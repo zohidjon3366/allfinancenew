@@ -15,12 +15,12 @@ test('Uzbek title, exact native article link, mobile-friendly reading button',()
   const job=editorialCommand(fresh,options);
   const url='https://allfinance.uz/maqola.html?id=daily-new';
   assert.equal(job.id,'site.daily-new');
-  assert.equal(job.method,'sendMessage');
-  assert.match(job.payload.text,/📰 Kun yangiliklari\n\nSoliqdagi yangi o‘zgarishlar/);
-  assert.match(job.payload.text,/O‘zgarish kimga tegishli/);
-  assert.ok(job.payload.text.endsWith(url));
+  assert.equal(job.method,'sendPhoto');
+  assert.match(job.payload.caption,/📰 Kun yangiliklari\n\nSoliqdagi yangi o‘zgarishlar/);
+  assert.match(job.payload.caption,/O‘zgarish kimga tegishli/);
+  assert.ok(job.payload.caption.endsWith(url));
   assert.equal(job.payload.reply_markup.inline_keyboard[0][0].url,url);
-  assert.match(editorialCommand({...fresh,category:'Ekspert tahlili'},options).payload.text,/Ekspert maqolasi/);
+  assert.match(editorialCommand({...fresh,category:'Ekspert tahlili'},options).payload.caption,/Ekspert maqolasi/);
 });
 test('exclude drafts, missing publication, invalid slugs, backdated and future articles',()=>{
   for (const delta of [{status:'draft'},{status:undefined},{date:'2026-12-02'},{date:'2026-12-04'},{date:'2026-11-31'},{id:'..%2Fforeign'},{excerpt:''}])
@@ -30,11 +30,11 @@ test('require the live canonical article and do not accept redirected or placeho
   const job=editorialCommand(fresh,options);
   const reply = (link,status=200)=>new Response('<html><link href="'+link+'" rel="canonical"></html>',{status,headers:{'content-type':'text/html'}});
   assert.equal(await verifiedPublicArticle(job,{request:async()=>reply('https://allfinance.uz/maqola.html')}),false);
-  assert.equal(await verifiedPublicArticle(job,{request:async()=>reply(job.payload.link_preview_options.url,404)}),false);
-  assert.equal(await verifiedPublicArticle(job,{request:async()=>reply(job.payload.link_preview_options.url)}),true);
+  assert.equal(await verifiedPublicArticle(job,{request:async()=>reply(job.articleUrl,404)}),false);
+  assert.equal(await verifiedPublicArticle(job,{request:async()=>reply(job.articleUrl)}),true);
   const social=(url,type)=>new Response('<meta property="og:type" content="'+type+'"><meta property="og:url" content="'+url+'">',{headers:{'content-type':'text/html'}});
-  assert.equal(await verifiedPublicArticle(job,{request:async()=>social(job.payload.link_preview_options.url,'article')}),true);
-  assert.equal(await verifiedPublicArticle(job,{request:async()=>social(job.payload.link_preview_options.url,'website')}),false);
+  assert.equal(await verifiedPublicArticle(job,{request:async()=>social(job.articleUrl,'article')}),true);
+  assert.equal(await verifiedPublicArticle(job,{request:async()=>social(job.articleUrl,'website')}),false);
 });
 test('persistent baseline ignores existing content; first live article is delivered only once across scans',async()=>{
   const dir=await fs.mkdtemp(path.join(os.tmpdir(),'af-edtg-'));
@@ -53,8 +53,23 @@ test('persistent baseline ignores existing content; first live article is delive
     await publishEditorial({...shared,items:[old,fresh,{...fresh,id:'draft',status:'draft'}]});
     await publishEditorial({...shared,items:[{...old,title:'Yangilangan eski maqola'},{...fresh,title:'Tahrirlangan sarlavha'}]});
     assert.equal(sent.length,1);
-    assert.equal(sent[0].method,'sendMessage');
-    assert.equal(sent[0].payload.chat_id,-101);
+    assert.equal(sent[0].method,'sendPhoto');
+    assert.equal(sent[0].payload.get('chat_id'),'-101');
+    assert.ok(sent[0].payload.get('photo').size > 3000);
+    assert.equal(sent[0].payload.get('photo').type, 'image/jpeg');
+    assert.equal(JSON.parse(sent[0].payload.get('reply_markup')).inline_keyboard[0][0].url,'https://allfinance.uz/maqola.html?id=daily-new');
     assert.match(log.join('\n'),/published site\.daily-new messages=27/);
   } finally { await fs.rm(dir,{recursive:true,force:true}); }
+});
+
+test('the two specifically requested replacements get topic covers and separate receipts only today',()=>{
+ const at=Date.parse('2026-12-02T14:00:00Z');
+ const article={...fresh,id:'2026-12-02-valyuta-va-mxik',date:'2026-12-02'};
+ const job=editorialCommand(article,{now:at,startedDay:article.date});
+ assert.equal(job.id,'site-cover-v2.2026-12-02-valyuta-va-mxik');
+ assert.equal(job.coverFile,'mxik.jpg');
+ const expert=editorialCommand({...article,id:'ikkinchi-imkon-2026-soliq-qarzi-penya',category:'Soliq'}, {now:at,startedDay:article.date});
+ assert.equal(expert.coverFile,'ikkinchi.jpg');
+ assert.match(expert.payload.caption,/Ekspert maqolasi/);
+ assert.equal(editorialCommand(article,{now:at+24*3600*1000,startedDay:article.date}).id,'site.2026-12-02-valyuta-va-mxik');
 });

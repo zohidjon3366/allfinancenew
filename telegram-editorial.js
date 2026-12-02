@@ -15,6 +15,10 @@ const SAME_DAY_SEND = new Map([['2026-12-02',new Set([
 ])]]);
 const forceForToday = (article, now) => article?.date === localDay(now) &&
   SAME_DAY_SEND.get(article.date)?.has(article.id) === true;
+const COVERS = new Map([
+  ['2026-12-02-valyuta-va-mxik','mxik.jpg'],
+  ['ikkinchi-imkon-2026-soliq-qarzi-penya','ikkinchi.jpg']
+]);
 
 function plain(value) {
   return typeof value === 'string' ? value.replace(/<[^>]*>/g,' ')
@@ -30,13 +34,15 @@ function editorialCommand(article, {startedDay, now = Date.now()} = {}) {
   if (title.length < 5 || title.length > 180 || excerpt.length < 15 || excerpt.length > 500 || !category) return null;
   const tags = Array.isArray(article.editorialTopics) ? article.editorialTopics : [];
   const label = tags.includes('briefing') || /\bkunlik\b|kun yangilik|kun şarhi|kun sharhi|\byangilik/i.test(category) ? '📰 Kun yangiliklari' :
-    tags.includes('expert') || /ekspert|expert|tahlil/i.test(category) ? '📊 Ekspert maqolasi' : '📄 Maqola · ' + category;
+    tags.includes('expert') || article.id === 'ikkinchi-imkon-2026-soliq-qarzi-penya' || /ekspert|expert|tahlil/i.test(category) ? '📊 Ekspert maqolasi' : '📄 Maqola · ' + category;
   const url = 'https://allfinance.uz/maqola.html?id=' + article.id;
-  return {id:'site.'+article.id,method:'sendMessage',payload:{
-    text: label + '\n\n' + title + '\n\n' + excerpt + '\n\nTo‘liq o‘qish: ' + url,
-    link_preview_options:{url},
-    reply_markup:{inline_keyboard:[[{text:'Saytda o‘qish',url}]]}
-  }};
+  const replacement = forceForToday(article, now);
+  return {id:(replacement ? 'site-cover-v2.' : 'site.')+article.id,method:'sendPhoto',articleUrl:url,
+    coverFile:COVERS.get(article.id)||'maqola.jpg',payload:{
+      caption:label + '\n\n' + title + '\n\n' + excerpt + '\n\nTo‘liq o‘qish: ' + url,
+      reply_markup:{inline_keyboard:[[{text:'Saytda o‘qish',url}]]}
+    }
+  };
 }
 
 // The first successful snapshot is written once on the persistent disk.
@@ -63,7 +69,7 @@ async function loadBaseline(file, items, now) {
 }
 
 async function verifiedPublicArticle(job,{request=fetch}={}) {
-  const url = job.payload.link_preview_options.url;
+  const url = job.articleUrl;
   try {
     const res=await request(url,{redirect:'error',signal:AbortSignal.timeout(6500),headers:{accept:'text/html'}});
     if (!res.ok || !res.headers.get('content-type')?.includes('text/html')) return false;
@@ -91,7 +97,8 @@ async function publishEditorial({items,dir,api,deliver,verifiedChat,log,request,
     try { await fs.access(path.join(dir,job.id+'.json')); continue; }
     catch (e) { if (e.code!=='ENOENT') throw e; }
     if (!(await verifiedPublicArticle(job,{request}))) continue;
-    await deliver({job,verifiedChat,dir,api,log});
+    const photoBytes = await fs.readFile(path.join(__dirname,'assets','img','telegram',job.coverFile));
+    await deliver({job:{...job,photoBytes},verifiedChat,dir,api,log});
     if (++attempts>=3) break;
   }
 }
