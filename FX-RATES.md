@@ -18,7 +18,7 @@ It never contacts a provider for an individual page view.
 
 The four homepages display a compact USD/UZS sidebar to the right of the services on wide screens, or above the services on narrow screens. Extra rows can be expanded in place.
 It groups confirmed exchange-office quotes separately from channel-unspecified
-quotes. Bank logos are size-optimized local assets from the [Central Bank
+quotes. The highest and lowest fresh numbers are marked separately in each group and column, not across unverified channels; ties share the mark unless every value is equal. Bank logos are size-optimized local assets from the [Central Bank
 directory](https://cbu.uz/en/credit-organizations/banks/head-offices/), mapped
 by bank ID; see `data/bank-logo-sources.json`. Bank names stay visible if an
 asset is missing. Original currencies and filters remain on the detail page.
