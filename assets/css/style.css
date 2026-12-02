@@ -311,3 +311,10 @@ body[data-lang="ru"] .site-header .nav-actions .btn { white-space: nowrap; paddi
   body[data-lang="ru"] .site-header .nav-actions .btn { display: none; }
   body[data-lang="ru"] .site-header .menu-btn { display: block; }
 }
+
+/* Keep wide rate tables scrollable inside the rent panel on phones. */
+@media (max-width: 760px) {
+  [data-useful-custom-page="rent"] .bp-rent-layout { grid-template-columns: minmax(0, 1fr); }
+  [data-useful-custom-page="rent"] .bp-rent-layout > * { min-width: 0; }
+  [data-useful-custom-page="rent"] .bp-region-list button { max-width: 100%; overflow-wrap: anywhere; }
+}
