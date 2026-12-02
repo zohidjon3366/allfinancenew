@@ -51,6 +51,23 @@ function ensureDataFiles() {
 }
 ensureDataFiles();
 
+// Apply this approved editorial release to the existing CMS once. Keep
+// any newer edits, drafts, and removals in the persistent CMS authoritative.
+function installIkkinchiImkonArticle() {
+  const marker = path.join(DATA_DIR, '.editorial-ikkinchi-imkon-2026-installed');
+  if (fs.existsSync(marker)) return;
+  try {
+    const current = JSON.parse(fs.readFileSync(NEWS_FILE, 'utf8'));
+    if (!Array.isArray(current)) throw new Error('News data is not an array');
+    const article = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'editorial', 'ikkinchi-imkon-2026.json'), 'utf8'));
+    if (!current.some(item => item?.id === article.id)) writeNews([article, ...current]);
+    fs.writeFileSync(marker, '');
+  } catch (error) {
+    console.error('Could not install the Ikkinchi imkon editorial article:', error.message);
+  }
+}
+installIkkinchiImkonArticle();
+
 function send(res, status, body, type = 'application/json; charset=utf-8', extraHeaders = {}) {
   res.writeHead(status, { 'Content-Type': type, 'Cache-Control': 'no-store', ...extraHeaders });
   res.end(body);
