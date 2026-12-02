@@ -1,5 +1,6 @@
 const fs = require('node:fs');
 const path = require('node:path');
+const {createHash} = require('node:crypto');
 
 const LANGS = ['uz','ru','en','zh'];
 const TOPICS = new Set(['tax','finance','banking','accounting','audit','economy','briefing']);
@@ -100,5 +101,18 @@ function installReleases({items, newsFile, receiptDir, writeNews, today}) {
   }
   return inserted;
 }
-module.exports = {loadReleases, buildRelease, installReleases};
+function reviseRelease({items, updated, writeNews, previousDigest}) {
+  if (!updated) return false;
+  const index = items.findIndex(item=>item?.id===updated.id);
+  if (index<0) return false;
+  const old = items[index];
+  const tuples = LANGS.map(lang=>['title','category','excerpt','content'].map(field=>old.translations?.[lang]?.[field]));
+  const digest = createHash('sha256').update(JSON.stringify(tuples)).digest('hex');
+  if (digest!==previousDigest) return false;
+  const revised = items.slice();
+  revised[index] = {...old, translations:updated.translations, editorialTopics:updated.editorialTopics};
+  writeNews(revised);
+  return true;
+}
+module.exports = {loadReleases, buildRelease, installReleases, reviseRelease};
 if (require.main === module) console.log('Validated editorial releases:', loadReleases(__dirname).length);

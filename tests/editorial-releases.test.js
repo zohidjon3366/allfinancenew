@@ -74,3 +74,20 @@ test('future releases are not installed early; invalid CMS cannot be overwritten
   assert.throws(() => installReleases(args));
   assert.equal(fs.readFileSync(newsFile,'utf8'),'not valid JSON');
 });
+
+test('scoped correction changes only the known old edition and preserves draft and later edits', () => {
+  const {createHash}=require('node:crypto');
+  const {reviseRelease}=require('../editorial-releases');
+  const old=loadReleases(root).find(x=>x.id==='2026-12-02-valyuta-va-mxik');
+  const copy=structuredClone(old);
+  copy.translations.en.excerpt='A new amended copy.';
+  const previousDigest=createHash('sha256').update(JSON.stringify(Object.values(old.translations).map(t=>[t.title,t.category,t.excerpt,t.content]))).digest('hex');
+  const other={id:'unrelated',status:'published',content:'Keep intact'};
+  const adminOld={...old,status:'draft',custom:'keep'};
+  let saved;
+  const args={updated:copy,writeNews:x=>{saved=x;},previousDigest};
+  assert.equal(reviseRelease({...args,items:[other,adminOld]}),true);
+  assert.deepEqual(saved,[other,{...adminOld,translations:copy.translations}]);
+  assert.equal(reviseRelease({...args,items:saved}),false);
+  assert.equal(reviseRelease({...args,items:[other]}),false);
+});

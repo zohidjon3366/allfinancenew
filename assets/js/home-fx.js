@@ -3,11 +3,11 @@
   const root=document.querySelector('[data-home-fx]');
   if(!root) return;
   const lang=root.dataset.homeFx;
-  const [logo,bank,buy,sell,checked,desk,other,more,less,last,missing,higher,lower,within]={
-    uz:['Logotip','Bank nomi','Sotib oliş','Sotiş','Oxirgi tekşiruv · Taşkent','Ayirbaşlaş şoxobçalari','Kanal körsatilmagan bank kurslari','Barça banklarni köriş','Qisqartiriş','Oxirgi ma’lum kurs','Bank kurslari hozirça mavjud emas.','Eng yuqori','Eng past','Har bir guruh içida'],
-    ru:['Логотип','Банк','Покупка','Продажа','Последняя проверка · Ташкент','Обменные пункты','Курсы банков без указания канала','Показать все банки','Свернуть','Последний известный курс','Курсы банков пока недоступны.','Самый высокий','Самый низкий','Внутри каждой группы'],
-    en:['Logo','Bank','Bank buys','Bank sells','Last checked · Tashkent','Exchange offices','Bank rates without a stated channel','Show all banks','Show fewer','Last known rate','Bank rates are currently unavailable.','Highest','Lowest','Within each group'],
-    zh:['标志','银行名称','银行买入','银行卖出','最后检查 · 塔什干','兑换网点','未注明渠道的银行汇率','查看所有银行','收起','最近已知汇率','银行汇率暂不可用。','最高','最低','按组比较']
+  const [bank,buy,sell,checked,desk,other,more,less,last,missing,higher,lower,within,official,unavailable]={
+    uz:['Bank nomi','Sotib oliş','Sotiş','Oxirgi tekşiruv · Taşkent','Ayirbaşlaş şoxobçalari','Kanal körsatilmagan bank kurslari','Barça banklarni köriş','Qisqartiriş','Oxirgi ma’lum kurs','Bank kurslari hozirça mavjud emas.','Eng yuqori','Eng past','Har bir guruh içida','Markaziy bank rasmiy kursi','Kurs mavjud emas'],
+    ru:['Название банка','Покупка','Продажа','Последняя проверка · Ташкент','Обменные пункты','Курсы банков без указания канала','Показать все банки','Свернуть','Последний известный курс','Курсы банков пока недоступны.','Самый высокий','Самый низкий','Внутри каждой группы','Официальный курс ЦБ','Курс недоступен'],
+    en:['Bank name','Bank buys','Bank sells','Last checked · Tashkent','Exchange offices','Bank rates without a stated channel','Show all banks','Show fewer','Last known rate','Bank rates are currently unavailable.','Highest','Lowest','Within each group','Central Bank official rate','Rate unavailable'],
+    zh:['银行名称','银行买入','银行卖出','最后检查 · 塔什干','兑换网点','未注明渠道的银行汇率','查看所有银行','收起','最近已知汇率','银行汇率暂不可用。','最高','最低','按组比较','央行官方汇率','汇率暂不可用']
   }[lang];
   const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const fmt=new Intl.NumberFormat(lang,{maximumFractionDigits:2});
@@ -35,7 +35,9 @@
     return '<td'+(mark?' class="home-fx-'+mark+'" title="'+esc(caption)+'"':'')+'>'+esc(rate(b[k]))+
       (mark?'<span class="home-fx-sr"> ('+esc(caption)+')</span>':'')+'</td>';
   };
-  const row=(b,extra,ext)=>'<tr'+(extra?' hidden data-home-fx-extra':'')+'><td class="home-fx-logo">'+(logoIds.has(b.id)?'<img src="/assets/img/banks/'+b.id+'.webp" alt="" loading="lazy" width="104" height="32">':'<span aria-hidden="true">—</span>')+'</td><th scope="row">'+esc(b.name)+(b.stale?'<small>'+esc(last)+'</small>':'')+'</th>'+keys.map(k=>cell(b,k,ext)).join('')+'</tr>';
+  const row=(b,extra,ext)=>'<tr'+(extra?' hidden data-home-fx-extra':'')+'><th scope="row"><span class="home-fx-bank">'+
+    (logoIds.has(b.id)?'<img src="/assets/img/banks/'+b.id+'.webp" alt="" loading="lazy" width="72" height="24">':'')+
+    '<span>'+esc(b.name)+(b.stale?'<small>'+esc(last)+'</small>':'')+'</span></span></th>'+keys.map(k=>cell(b,k,ext)).join('')+'</tr>';
   function group(title,rows,limit,id){
     if(!rows.length)return '';
     const ext=extrema(rows);
@@ -46,7 +48,7 @@
       if(i>=0)preview.add(i);
     }
     for(let i=0;preview.size<limit&&i<rows.length;i++)preview.add(i);
-    return '<tbody'+(id?' id="'+id+'"':'')+'><tr class="home-fx-group"><th scope="rowgroup" colspan="4">'+esc(title)+'</th></tr>'+rows.map((b,i)=>row(b,!preview.has(i),ext)).join('')+'</tbody>';
+    return '<tbody'+(id?' id="'+id+'"':'')+'><tr class="home-fx-group"><th scope="rowgroup" colspan="3">'+esc(title)+'</th></tr>'+rows.map((b,i)=>row(b,!preview.has(i),ext)).join('')+'</tbody>';
   }
   const sort=(a,b)=>a.name.localeCompare(b.name,lang);
   const out=root.querySelector('[data-home-fx-result]');
@@ -66,13 +68,20 @@
       const r=b.rates.find(x=>x.currency==='USD');
       return r?[{...r,id:b.id,name:b.name,stale:b.stale}]:[];
     }).sort(sort);
-    if(!direct.length&&!external.length){out.textContent=missing;return;}
+    const cbu=data.sources.cbu;
+    const reference=cbu?.data?.find(r=>r.currency==='USD');
+    const effective=reference?.asOf;
+    const officialDate=typeof effective==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(effective)?'<time datetime="'+esc(effective)+'">'+esc(effective.split('-').reverse().join('.'))+'</time>':'';
+    const officialRow='<tbody class="home-fx-official"><tr><th scope="row"><a href="https://cbu.uz/uz/arkhiv-kursov-valyut/" rel="noopener noreferrer" target="_blank">'+esc(official)+'</a>'+
+      officialDate+(cbu?.status==='last-known'?'<small>'+esc(last)+'</small>':'')+'</th><td colspan="2">'+
+      (reference?'<strong>'+esc(rate(reference.rate))+'</strong><small>UZS / '+esc(reference.units)+' USD</small>':esc(unavailable))+'</td></tr></tbody>';
     const limit=Math.max(4,6-direct.length);
     const total=direct.length+external.length;
     const hasExtrema=[direct,external].some(rs=>Object.values(extrema(rs)).some(Boolean));
     const legend=hasExtrema?'<p class="home-fx-legend"><span>'+esc(within)+':</span><span class="home-fx-high">'+esc(higher)+'</span><span class="home-fx-low">'+esc(lower)+'</span></p>':'';
-    out.innerHTML=legend+'<table class="home-fx-table"><thead><tr>'+[logo,bank,buy,sell].map(x=>'<th scope="col">'+esc(x)+'</th>').join('')+'</tr></thead>'+
+    out.innerHTML=legend+'<table class="home-fx-table"><thead><tr>'+[bank,buy,sell].map(x=>'<th scope="col">'+esc(x)+'</th>').join('')+'</tr></thead>'+officialRow+
       group(desk,direct,Infinity)+group(other,external,limit,'home-fx-other')+'</table>'+
+      (!direct.length&&!external.length?'<p class="home-fx-empty">'+esc(missing)+'</p>':'')+
       (external.length>limit?'<button class="home-fx-more" type="button" aria-expanded="false" aria-controls="home-fx-other">'+esc(more)+' ('+total+')</button>':'');
     const toggle=out.querySelector('button');
     if(toggle) toggle.addEventListener('click',()=>{

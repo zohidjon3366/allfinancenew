@@ -1,25 +1,6 @@
 {
   "links": [
     {
-      "id": "bank-fx",
-      "url": "/foydali-valyuta.html",
-      "title": {
-        "uz": "Bank valyuta kurslari",
-        "ru": "Курсы валют банков",
-        "en": "Bank exchange rates",
-        "zh": "银行外汇报价"
-      },
-      "note": {
-        "uz": "Sotib oliş va sotiş kurslari: USD, EUR, RUB",
-        "ru": "Покупка и продажа USD, EUR и RUB",
-        "en": "Indicative buy and sell rates for USD, EUR and RUB",
-        "zh": "美元、欧元及卢布参考买卖价"
-      },
-      "replaceHosts": [],
-      "match": [],
-      "sidebar": true
-    },
-    {
       "id": "soliq",
       "url": "https://my.soliq.uz/",
       "title": {
@@ -168,28 +149,6 @@
       "sidebar": false
     },
     {
-      "id": "fx",
-      "url": "https://cbu.uz/uz/arkhiv-kursov-valyut/",
-      "title": {
-        "uz": "Markaziy bank: valyuta kurslari",
-        "ru": "ЦБ: курсы валют",
-        "en": "Central Bank: exchange rates",
-        "zh": "央行：汇率"
-      },
-      "note": {
-        "uz": "Rasmiy valyuta kurslari va arxiv",
-        "ru": "Официальные курсы и архив",
-        "en": "Official exchange rates and archive",
-        "zh": "官方汇率及历史档案"
-      },
-      "replaceHosts": [
-        "cbu.uz",
-        "www.cbu.uz"
-      ],
-      "match": [],
-      "sidebar": true
-    },
-    {
       "id": "rate",
       "url": "https://cbu.uz/uz/monetary-policy/refinancing-rate/",
       "title": {
@@ -204,7 +163,10 @@
         "en": "Current policy rate and history",
         "zh": "现行政策利率及历史"
       },
-      "replaceHosts": [],
+      "replaceHosts": [
+        "cbu.uz",
+        "www.cbu.uz"
+      ],
       "match": [],
       "sidebar": false
     },

@@ -76,11 +76,20 @@ installIkkinchiImkonArticle();
 // Release validation runs before any new disk writes. Refuse a partial startup
 // on receipt/storage failure so editorial deletion cannot silently be undone.
 const editorialDay = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Tashkent', dateStyle: 'short' }).format(new Date());
+const editorialItems = editorial.loadReleases(ROOT);
 const editorialCount = editorial.installReleases({
-  items: editorial.loadReleases(ROOT), newsFile: NEWS_FILE,
+  items: editorialItems, newsFile: NEWS_FILE,
   receiptDir: EDITORIAL_RECEIPTS, writeNews, today: editorialDay
 });
 if (editorialCount) console.log('Published verified editorial releases:', editorialCount);
+// Keep the MXIK reporting and its URL; amend only the exact prior generated
+// edition. A matching draft keeps its status, and later CMS edits are untouched.
+const mxikOnlyId = '2026-12-02-valyuta-va-mxik';
+if (editorial.reviseRelease({
+  items:readNews(), updated:editorialItems.find(item=>item.id===mxikOnlyId), writeNews,
+  previousDigest:'0330f9f4cca61c18e0de7dee54511424845a59010f88c235a128dee6c0e7ee7a'
+})) console.log('Removed rates from the 2 December editorial briefing.');
+
 
 function send(res, status, body, type = 'application/json; charset=utf-8', extraHeaders = {}) {
   res.writeHead(status, { 'Content-Type': type, 'Cache-Control': 'no-store', ...extraHeaders });
@@ -846,7 +855,11 @@ function usefulSafeLink(value) {
     return target;
   } catch { return null; }
 }
-function publicUsefulDirectory(data, lang) {
+function isDirectoryFxLink(url) {
+  return (/(^|\.)allfinance\.uz$/i.test(url.hostname) && /^\/(?:[a-z]{2}\/)?(?:foydali-)?valyuta\.html$/i.test(url.pathname)) ||
+    (/(^|\.)cbu\.uz$/i.test(url.hostname) && /\/(?:arkhiv-kursov-valyut|currency-rates)(?:\/|$)/i.test(url.pathname));
+}
+function publicUsefulDirectory(data) {
   const kind = data.kind || data.slug;
   if (data.sourceUrl && !usefulSafeLink(data.sourceUrl)) data.sourceUrl = '';
   const firstList = keys => keys.map(k => data[k]).find(Array.isArray) || [];
@@ -877,21 +890,21 @@ function publicUsefulDirectory(data, lang) {
   const selected = kind === 'info' ? usefulLinkDirectory.links.filter(row => row.sidebar) : usefulLinkDirectory.links;
   const library = usefulLinkDirectory.links;
   const curatedURLs = new Set(library.map(row => usefulSafeLink(row.url).href));
-  data.links = [...selected.map(({url, title, note}) => ({url:url === '/foydali-valyuta.html' && lang !== 'uz' ? '/' + lang + url : url,title,note})), ...existing.filter(row => {
+  data.links = [...selected.map(({url, title, note}) => ({url,title,note})), ...existing.filter(row => {
     const url = openUrl(row);
     const displayNames = names(row);
-    return url && !curatedURLs.has(url.href) && !library.some(known =>
+    return url && !isDirectoryFxLink(url) && !curatedURLs.has(url.href) && !library.some(known =>
       known.replaceHosts.includes(url.hostname) || displayNames.some(value => known.match.includes(String(value).toLowerCase())));
   })];
   if (kind === 'links') {
     data.guides = usefulLinkDirectory.guides;
-    data.posts = firstList(['posts','maqolalar','materials','articles','items','data']).filter(row => openUrl(row));
+    data.posts = firstList(['posts','maqolalar','materials','articles','items','data']).filter(row => { const url = openUrl(row); return url && !isDirectoryFxLink(url); });
   }
   return data;
 }
 function publicUsefulSection(section, lang) {
   const display = data => {
-    const prepared = publicUsefulDirectory(data, lang);
+    const prepared = publicUsefulDirectory(data);
     return lang === 'uz' ? uzUsefulView(prepared, { cyrillic: prepared.kind === 'calendar' && prepared.til === 'uz-Cyrl' }) : prepared;
   };
   const base = deepClone(section || {});
