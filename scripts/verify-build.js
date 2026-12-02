@@ -25,7 +25,7 @@ const services = [
 ];
 const required = [
   'server.js','package.json','index.html','xizmatlar.html','team.html','narxlar.html',
-  'yangiliklar.html','maqola.html','foydali.html','assets/css/style.css','assets/js/site.js',
+  'yangiliklar.html','maqola.html','foydali.html','qqsdan-aosga-otish.html','maxfiylik.html','assets/css/guide.css','assets/css/style.css','assets/js/site.js',
   'assets/js/news-client.js','assets/js/admin-news.js','assets/js/admin-team.js','assets/js/admin-useful.js','assets/js/team-client.js','assets/js/useful-client.js','assets/js/useful-pages.js','assets/js/useful-live.js','assets/js/useful-custom.js','assets/css/admin.css','admin/yangiliklar.html','admin/jamoa.html','admin/foydali.html','data/team.json','data/useful-admin-data.json','assets/img/logo-horizontal.png','assets/img/office-section-bg.jpg',
   'assets/img/header-finance.jpg','data/news.json',
   'assets/img/process-4-step-uz.png','assets/img/process-4-step-ru.png','assets/img/process-4-step-en.png','assets/img/process-4-step-zh.png',
@@ -71,6 +71,7 @@ for (const slug of services) {
   }
 }
 if (failed) process.exit(1);
+execFileSync(process.execPath, ['--test', path.join(root, 'site-update.test.js')], { stdio: 'inherit' });
 console.log('Build verification completed successfully.');
 
 const serverSource=fs.readFileSync(path.join(root,'server.js'),'utf8');

@@ -98,7 +98,12 @@ function validate(payload) {
   if (phoneDigits === '5556660606' || [name, phone, company, service, comment].some(isAttackPayload)) {
     throw new Error('SUSPICIOUS_SUBMISSION');
   }
-  return { name, phone, company, service, comment };
+  const result = { name, phone, company, service, comment };
+  if (payload.source === 'instagram') {
+    result.source = 'instagram';
+    if (payload.campaign === 'qqs-aos-2026') result.campaign = 'qqs-aos-2026';
+  }
+  return result;
 }
 
 function normalized(value) {

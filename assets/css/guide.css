@@ -1,0 +1,18 @@
+.guide-wrap{width:min(68rem,calc(100% - 2.5rem));margin-inline:auto}
+.guide-header{background:#fff;border-bottom:1px solid #dce5ee}
+.guide-nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4.25rem}
+.guide-brand{font-weight:900;letter-spacing:.06em;color:#112952}
+.guide-hero{background:#edf4fb;padding:clamp(2.5rem,7vw,5.5rem) 0}
+.guide-hero h1{font-size:clamp(2rem,6vw,3.75rem);line-height:1.08;max-width:19ch;margin:.55em 0 .4em;color:#12294f}
+.guide-hero p:not(.guide-kicker){font-size:clamp(1.05rem,2.5vw,1.28rem);max-width:43rem}
+.guide-kicker{font-size:.9rem;letter-spacing:.1em;font-weight:800;color:#075f48}
+.guide-actions{display:flex;align-items:center;gap:.9rem 1.35rem;flex-wrap:wrap;margin-top:1.7rem}
+.guide-secondary,.guide-body a,.guide-footer a{text-decoration:underline;text-underline-offset:.18em;color:#164f87}
+.guide-body{padding-block:2.5rem 3.5rem;line-height:1.65}
+.guide-body p,.guide-body li{max-width:58rem}
+.guide-body h2{font-size:clamp(1.35rem,3vw,2rem);margin-block:1rem .45rem;color:#12294f}
+.guide-list{padding-inline-start:1.5rem}
+.guide-list li{padding-inline-start:.4rem;margin-block:.45rem}
+.guide-source{margin-top:2rem;padding-top:1rem;border-top:1px solid #dce5ee}
+.guide-footer{background:#f2f5f9;padding-block:1.3rem}
+#calcExplanation[hidden],#consultFallback[hidden]{display:none}

@@ -842,17 +842,20 @@ function sanitizeUsefulSection(input, existingSlug){
 async function sendTelegram(data) {
   const token = process.env.TELEGRAM_BOT_TOKEN;
   const chatId = process.env.TELEGRAM_CHAT_ID;
-  if (!token || !chatId) return true;
+  if (!token || !chatId) return false;
   const text = [
     '📩 Yangi murojaat', '',
     `👤 Ism: ${data.name || '-'}`,
     `📞 Telefon: ${data.phone || '-'}`,
     `🏢 Korxona: ${data.company || '-'}`,
     `🧾 Xizmat: ${data.service || '-'}`,
-    `💬 Izoh: ${data.comment || '-'}`
+    `💬 Izoh: ${data.comment || '-'}`,
+    ...(data.source === 'instagram' ? ['Manba: Instagram'] : []),
+    ...(data.campaign === 'qqs-aos-2026' ? ['Kampaniya: QQS → AOS (2026)'] : [])
   ].join('\n');
   const response = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
     method: 'POST', headers: { 'Content-Type': 'application/json' },
+    signal: AbortSignal.timeout(5000),
     body: JSON.stringify({ chat_id: chatId, text })
   });
   return response.ok;
@@ -962,9 +965,10 @@ const server = http.createServer(async (req, res) => {
       data.createdAt = new Date().toISOString();
       requests.push(data);
       fs.writeFileSync(REQUESTS_FILE, JSON.stringify(requests, null, 2), 'utf8');
-      const sent = await sendTelegram(data);
-      if (!sent) return sendJson(res, 502, { message: 'Telegramga yuborilmadi' });
-      return sendJson(res, 200, { ok: true });
+      let notified = false;
+      try { notified = await sendTelegram(data); } catch {}
+      if (!notified) console.warn('Consultation saved; notification not delivered');
+      return sendJson(res, 200, { ok: true, notified });
     }
 
     if (pathname === '/api/admin/login' && req.method === 'POST') {

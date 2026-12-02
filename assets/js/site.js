@@ -114,44 +114,57 @@ document.addEventListener('keydown', function (event) {
 });
 var currentLang = document.body.dataset.lang || document.documentElement.lang || 'uz';
 var uiMessages = { uz: { sent: "Sörovingiz yuborildi. Tez orada siz bilan boğlanamiz.", error: "Yuborişda muammo yuz berdi. Iltimos, telefon orqali boğlaning.", currency: "söm / oy" }, ru: { sent: "Заявка отправлена. Мы скоро свяжемся с вами.", error: "Не удалось отправить заявку. Пожалуйста, свяжитесь с нами по телефону.", currency: "сум / месяц" }, en: { sent: "Your request has been sent. We will contact you shortly.", error: "The request could not be sent. Please contact us by phone.", currency: "UZS / month" }, zh: { sent: "您的申请已提交，我们将尽快与您联系。", error: "申请提交失败，请通过电话联系我们。", currency: "乌兹别克斯坦苏姆/月" } };
+function consultationAttribution(search) {
+    const query = new URLSearchParams(search);
+    if (query.get('utm_source') !== 'instagram') return {};
+    return query.get('utm_campaign') === 'qqs-aos-2026'
+        ? { source: 'instagram', campaign: 'qqs-aos-2026' } : { source: 'instagram' };
+}
+var campaignConsult = document.getElementById('campaignConsult');
+if (campaignConsult) {
+    const attribution = consultationAttribution(location.search);
+    if (attribution.source) {
+        campaignConsult.setAttribute('href', '/index.html?utm_source=instagram' +
+            (attribution.campaign ? '&utm_campaign=qqs-aos-2026' : '') + '#consult');
+    }
+}
 var consultForm = document.getElementById('consultForm');
 if (consultForm) {
-    consultForm.addEventListener('submit', function (event) { return __awaiter(void 0, void 0, void 0, function () {
-        var data, message, response, result, error_1;
-        return __generator(this, function (_a) {
-            switch (_a.label) {
-                case 0:
-                    event.preventDefault();
-                    data = Object.fromEntries(new FormData(consultForm).entries());
-                    message = document.getElementById('formMessage');
-                    _a.label = 1;
-                case 1:
-                    _a.trys.push([1, 4, , 5]);
-                    return [4 /*yield*/, fetch('/api/consult', {
-                            method: 'POST',
-                            headers: { 'Content-Type': 'application/json' },
-                            body: JSON.stringify(data)
-                        })];
-                case 2:
-                    response = _a.sent();
-                    return [4 /*yield*/, response.json()];
-                case 3:
-                    result = _a.sent();
-                    if (!response.ok)
-                        throw new Error(result.message || 'Yuborilmadi');
-                    if (message)
-                        message.textContent = (uiMessages[currentLang] || uiMessages.uz).sent;
-                    consultForm.reset();
-                    return [3 /*break*/, 5];
-                case 4:
-                    error_1 = _a.sent();
-                    if (message)
-                        message.textContent = (uiMessages[currentLang] || uiMessages.uz).error;
-                    return [3 /*break*/, 5];
-                case 5: return [2 /*return*/];
-            }
-        });
-    }); });
+    let pending = false;
+    consultForm.addEventListener('submit', async function (event) {
+        event.preventDefault();
+        if (pending) return;
+        const data = Object.fromEntries(new FormData(consultForm).entries());
+        const message = document.getElementById('formMessage');
+        const fallback = document.getElementById('consultFallback');
+        const submit = consultForm.querySelector('[type=submit]');
+        Object.assign(data, consultationAttribution(location.search));
+        const ui = uiMessages[currentLang] || uiMessages.uz;
+        pending = true;
+        if (submit) submit.disabled = true;
+        if (fallback) fallback.hidden = true;
+        if (message) message.textContent = '';
+        try {
+            const response = await fetch('/api/consult', {
+                method: 'POST', headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(data)
+            });
+            const result = await response.json();
+            if (!response.ok || !result.ok) throw new Error('Could not save request');
+            if (message) message.textContent = result.notified === false && fallback
+                ? 'Murojaat saqlandi. Şoşilinç masala bölsa, biz bilan bevosita boğlaning.'
+                : ui.sent;
+            if (fallback) fallback.hidden = result.notified !== false;
+            consultForm.reset();
+        } catch {
+            if (message) message.textContent = ui.error;
+            if (fallback) fallback.hidden = false;
+        } finally {
+            pending = false;
+            if (submit) submit.disabled = false;
+            if (message && message.hasAttribute('tabindex')) message.focus();
+        }
+    });
 }
 // Section and card animations. Content stays visible when JavaScript is disabled.
 (function () {
@@ -190,9 +203,47 @@ if (consultForm) {
 })();
 var calcBtn = document.getElementById('calcBtn');
 if (calcBtn) {
-    calcBtn.addEventListener('click', function () { var _a, _b, _c, _d, _e; var type = ((_a = document.getElementById('taxType')) === null || _a === void 0 ? void 0 : _a.value) || 'turnover'; var employees = Number(((_b = document.getElementById('employees')) === null || _b === void 0 ? void 0 : _b.value) || 0); var invoices = Number(((_c = document.getElementById('invoices')) === null || _c === void 0 ? void 0 : _c.value) || 0); var bankOps = Number(((_d = document.getElementById('bankOps')) === null || _d === void 0 ? void 0 : _d.value) || 0); var ie = (_e = document.getElementById('importExport')) === null || _e === void 0 ? void 0 : _e.checked; var price = type === 'vat' || type === 'profit' ? 3500000 : 1500000; price += Math.max(0, employees - 5) * 90000 + Math.max(0, invoices - 30) * 18000 + Math.max(0, bankOps - 50) * 9000; if (ie)
-        price += 1200000; price = Math.ceil(price / 100000) * 100000; var locale = currentLang === 'ru' ? 'ru-RU' : currentLang === 'en' ? 'en-US' : currentLang === 'zh' ? 'zh-CN' : 'uz-UZ'; var label = currentLang === 'en' ? "UZS ".concat(price.toLocaleString(locale), " / month") : currentLang === 'zh' ? "".concat(price.toLocaleString(locale), " \u4E4C\u5179\u522B\u514B\u65AF\u5766\u82CF\u59C6/\u6708") : "".concat(price.toLocaleString(locale), " ").concat((uiMessages[currentLang] || uiMessages.uz).currency); var el = document.getElementById('calcPrice'); if (el)
-        el.textContent = label; });
+    const inputs = ['employees', 'invoices', 'bankOps'].map(id => document.getElementById(id));
+    const priceNode = document.getElementById('calcPrice');
+    const details = document.getElementById('calcExplanation');
+    function clearEstimate() {
+        if (priceNode) priceNode.textContent = '—';
+        if (details) details.hidden = true;
+    }
+    [...inputs, document.getElementById('taxType'), document.getElementById('importExport')]
+        .filter(Boolean).forEach(input => input.addEventListener('input', clearEstimate));
+    calcBtn.addEventListener('click', function () {
+        if (inputs.some(input => input && !input.reportValidity())) { clearEstimate(); return; }
+        const [employees, invoices, bankOps] = inputs.map(input => Number(input && input.value || 0));
+        if (![employees, invoices, bankOps].every(n => Number.isSafeInteger(n) && n >= 0 && n <= 1000000)) {
+            clearEstimate();
+            return;
+        }
+        const taxInput = document.getElementById('taxType');
+        const type = taxInput && taxInput.value || 'turnover';
+        const isVat = type === 'vat' || type === 'profit';
+        const base = isVat ? 3500000 : 1500000;
+        const employeeExtra = Math.max(0, employees - 5) * 90000;
+        const invoiceExtra = Math.max(0, invoices - 30) * 18000;
+        const bankExtra = Math.max(0, bankOps - 50) * 9000;
+        const importInput = document.getElementById('importExport');
+        const importExtra = importInput && importInput.checked ? 1200000 : 0;
+        const subtotal = base + employeeExtra + invoiceExtra + bankExtra + importExtra;
+        const price = Math.ceil(subtotal / 100000) * 100000;
+        const locale = { ru: 'ru-RU', en: 'en-US', zh: 'zh-CN', uz: 'uz-UZ' }[currentLang] || 'uz-UZ';
+        const money = amount => amount.toLocaleString(locale);
+        if (priceNode) priceNode.textContent = currentLang === 'en' ? 'UZS ' + money(price) + ' / month'
+            : money(price) + ' ' + (uiMessages[currentLang] || uiMessages.uz).currency;
+        if (!details) return;
+        document.getElementById('calcBasis').textContent = 'Hisoblaş asosi: Basic (' +
+            (isVat ? 'QQS guruhi' : 'aylanma soliği guruhi') + ') · ' + money(base) + ' söm/oy';
+        const parts = Object.entries({ 'Xodimlar': employeeExtra, 'Hisob-fakturalar': invoiceExtra,
+            'Bank operatsiyalari': bankExtra, 'Import-eksport': importExtra, 'Yaxlitlaş': price - subtotal })
+            .filter(([, value]) => value > 0).map(([label, value]) => label + ': +' + money(value) + ' söm');
+        document.getElementById('calcBreakdown').textContent = parts.length ? parts.join(' · ')
+            : 'Bazaviy hisob: 5 xodimgacha, oyiga 30 ta fakturagacha va 50 ta bank operatsiyasigacha.';
+        details.hidden = false;
+    });
 }
 // Preserve article/query context while changing language.
 document.querySelectorAll('[data-lang-link]').forEach(function (link) {
