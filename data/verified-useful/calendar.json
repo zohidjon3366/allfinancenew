@@ -2,22 +2,1534 @@
   "checked": "2026-12-02",
   "entries": [
     {
-      "date": "2026-12-15",
-      "source": "https://lex.uz/uz/docs/-4674902",
+      "date": "2026-08-05",
+      "source": "https://gov.uz/oz/soliq/news/view/204145",
       "title": {
-        "uz": "Noyabr uçun JŞDS va ijtimoiy soliq hisobotlari",
-        "ru": "Отчётность по НДФЛ и социальному налогу за ноябрь",
-        "en": "November personal income and social tax returns",
-        "zh": "11月个人所得税和社会税申报"
+        "uz": "Banklar: norezident daromadidan soliq",
+        "ru": "Банки: налог с доходов нерезидентов",
+        "en": "Banks: non-resident withholding payment",
+        "zh": "银行：缴纳非居民所得预扣税"
       },
       "note": {
-        "uz": "Hisobot topshirişi majburiy bölgan soliq agentlari va ijtimoiy soliq tölovçilari uçun. Bu hisobot topshiriş muddati (Soliq kodeksi, 389- va 407-moddalar).",
-        "ru": "Для налоговых агентов и плательщиков социального налога, обязанных отчитываться за месяц. Указан срок представления отчётности (ст. 389 и 407 НК).",
-        "en": "For tax agents and social tax payers subject to monthly reporting. This is the filing deadline (Tax Code, Articles 389 and 407).",
-        "zh": "适用于负有按月申报义务的扣缴义务人和社会税纳税人。此日期为申报截止日（《税法典》第389条和第407条）。"
+        "uz": "Ötgan oyda bank tölab bergan norezident daromadidan uşlab qolingan soliq. Dividend va foizlar mustasno. Soliq kodeksi: 355(2).",
+        "ru": "Уплата налога, удержанного банком с доходов нерезидентов, выплаченных за предыдущий месяц, кроме дивидендов и процентов. НК: 355(2).",
+        "en": "Banks remit tax withheld on non-resident income paid in the previous month, excluding dividends and interest. Tax Code: 355(2).",
+        "zh": "缴纳银行上月向非居民支付所得时扣缴的税款，不含股息及利息。 《税法典》：355(2)。"
+      },
+      "type": "tolov",
+      "id": "bank-2026-08-05"
+    },
+    {
+      "date": "2026-08-07",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Natura şaklidagi daromaddan JŞDS",
+        "ru": "НДФЛ с дохода в натуральной форме",
+        "en": "Income tax on payments in kind",
+        "zh": "实物收入个人所得税"
+      },
+      "note": {
+        "uz": "Ötgan oyda natura şaklida daromad bergan soliq agentlari uçun. Tegişli jamğarib boriladigan pensiya badalini ham tekşiring. Soliq kodeksi: 390(2).",
+        "ru": "Для налоговых агентов, выплачивавших доход в натуральной форме в предыдущем месяце. Проверьте применимый взнос на накопительную пенсию. НК: 390(2).",
+        "en": "For agents who provided income in kind in the previous month. Check any applicable individual pension contribution. Tax Code: 390(2).",
+        "zh": "适用于上月以实物形式支付收入的扣缴义务人。另请核对适用的个人养老金缴费。 《税法典》：390(2)。"
+      },
+      "type": "tolov",
+      "id": "in-kind-2026-08-07"
+    },
+    {
+      "date": "2026-08-10",
+      "source": "https://gov.uz/oz/soliq/news/view/204298",
+      "title": {
+        "uz": "Alkogol va ayrim mahsulotlar savdosi yiğimi",
+        "ru": "Сбор за право продажи алкоголя и отдельных товаров",
+        "en": "Alcohol and selected products: sales levy",
+        "zh": "酒类及特定商品销售费"
+      },
+      "note": {
+        "uz": "Alkogol savdosi yoki pivo, pivo içimliklari va tamaki mahsulotlari çakana savdosi uçun tegişli oylik yiğim. 9-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 460(6).",
+        "ru": "Ежемесячный сбор за продажу алкоголя либо розничную продажу пива, пивных напитков и табачных изделий при наличии обязанности. Срок перенесён с нерабочего 9-го числа. НК: 460(6).",
+        "en": "Monthly levy where applicable for alcohol sales or retail sales of beer, beer-based beverages and tobacco products. Moved because the 9th falls on a non-working day. Tax Code: 460(6).",
+        "zh": "适用的经营者缴纳酒类销售或啤酒、啤酒饮料及烟草制品零售的月度费用。 因原定9日为非工作日，期限已顺延。 《税法典》：460(6)。"
+      },
+      "type": "tolov",
+      "id": "licensed-2026-08-10"
+    },
+    {
+      "date": "2026-08-10",
+      "source": "https://gov.uz/oz/soliq/news/view/204298",
+      "title": {
+        "uz": "Aksiz soliği: hisobot va tölov",
+        "ru": "Акциз: отчётность и уплата",
+        "en": "Excise tax: filing and payment",
+        "zh": "消费税：申报与缴纳"
+      },
+      "note": {
+        "uz": "Oylik tartibdagi aksiz tölovçilari ötgan oy hisob-kitobini taqdim etadi va soliqni tölaydi. Soliq kodeksi: 292, 293.",
+        "ru": "Плательщики с ежемесячной отчётностью представляют расчёт за предыдущий месяц и уплачивают налог. НК: 292, 293.",
+        "en": "Monthly excise taxpayers file the calculation and pay the tax for the previous month. Tax Code: 292, 293.",
+        "zh": "按月申报的纳税人提交上月消费税计算表并缴纳税款。 《税法典》：292, 293。"
+      },
+      "type": "hisobot_tolov",
+      "id": "excise-2026-08-10"
+    },
+    {
+      "date": "2026-08-10",
+      "source": "https://gov.uz/oz/soliq/news/view/204298",
+      "title": {
+        "uz": "Mol-mulk va yer soliqlari: oylik tölov",
+        "ru": "Налог на имущество и землю: ежемесячный платёж",
+        "en": "Property and land taxes: monthly payment",
+        "zh": "财产税和土地税：月度缴款"
+      },
+      "note": {
+        "uz": "AOS tölovçileri bölmagan, tegişli mol-mulk yoki qişloq xöjaligiga möljallanmagan yer soliğini tölovçi korxonalar uçun, har biri yillik summaning 1/12 qismi. Soliq kodeksi: 417(6), 432(1).",
+        "ru": "Для организаций не на налоге с оборота при наличии соответствующего объекта: по 1/12 годовой суммы налога на имущество или земли несельскохозяйственного назначения. НК: 417(6), 432(1).",
+        "en": "Where applicable, businesses outside the turnover-tax regime pay 1/12 of their annual property or non-agricultural land tax. Tax Code: 417(6), 432(1).",
+        "zh": "不适用营业额税的相关企业，缴纳年度财产税或非农业用地税的十二分之一。 《税法典》：417(6), 432(1)。"
+      },
+      "type": "tolov",
+      "id": "property-land-2026-08-10"
+    },
+    {
+      "date": "2026-08-17",
+      "source": "https://gov.uz/oz/soliq/news/view/209246",
+      "title": {
+        "uz": "JŞDS va ijtimoiy soliq: oylik muddat",
+        "ru": "НДФЛ и социальный налог: ежемесячный срок",
+        "en": "Payroll income and social tax: monthly deadline",
+        "zh": "工资个人所得税及社会税：月度期限"
+      },
+      "note": {
+        "uz": "Ötgan oy uçun JŞDS ma’lumotlari hamda ijtimoiy soliq hisoboti va tölovi. JŞDSni tölaş daromad tölashga bağliq va hisobot muddatidan keçikmasligi kerak. 15-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 389, 390, 407.",
+        "ru": "Сведения по НДФЛ и отчёт с уплатой социального налога за предыдущий месяц. НДФЛ перечисляют при выплате дохода, не позднее срока отчёта. Срок перенесён с нерабочего 15-го числа. НК: 389, 390, 407.",
+        "en": "Submit personal income tax information and file and pay social tax for the previous month. Withheld income tax is remitted on payment of income, no later than the filing deadline. Moved because the 15th falls on a non-working day. Tax Code: 389, 390, 407.",
+        "zh": "提交上月个人所得税资料，并申报缴纳社会税。预扣个人所得税应在支付收入时缴纳，不晚于申报期限。 因原定15日为非工作日，期限已顺延。 《税法典》：389, 390, 407。"
+      },
+      "type": "hisobot_tolov",
+      "id": "payroll-2026-08-17"
+    },
+    {
+      "date": "2026-08-17",
+      "source": "https://gov.uz/oz/soliq/news/view/209246",
+      "title": {
+        "uz": "AOS: hisobot va tölov",
+        "ru": "Налог с оборота: отчётность и уплата",
+        "en": "Turnover tax: filing and payment",
+        "zh": "营业额税：申报与缴纳"
+      },
+      "note": {
+        "uz": "Oylik tartibdagi aylanmadan olinadigan soliq tölovçilari ötgan oy hisobotini taqdim etadi va soliqni tölaydi. 15-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 470.",
+        "ru": "Плательщики с ежемесячной отчётностью сдают отчёт и уплачивают налог за предыдущий месяц. Срок перенесён с нерабочего 15-го числа. НК: 470.",
+        "en": "Taxpayers on monthly reporting file and pay the previous month’s turnover tax. Moved because the 15th falls on a non-working day. Tax Code: 470.",
+        "zh": "按月申报的纳税人申报并缴纳上月营业额税。 因原定15日为非工作日，期限已顺延。 《税法典》：470。"
+      },
+      "type": "hisobot_tolov",
+      "id": "turnover-2026-08-17"
+    },
+    {
+      "date": "2026-08-17",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Soliq agentlari: YaTT va özini özi band qilganlar AOSi",
+        "ru": "Налоговые агенты: налог с оборота ИП и самозанятых",
+        "en": "Tax agents: turnover tax for entrepreneurs and the self-employed",
+        "zh": "扣缴义务人：个体经营者及自雇人员的营业额税"
+      },
+      "note": {
+        "uz": "Faqat agent deb e’tirof etilgan şaxslar: qonunda belgilangan daromadlar böyiça ötgan oy hisobotini taqdim etiş va AOSni tölaş. 15-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 465, 470.",
+        "ru": "Только для признанных налоговых агентов: отчёт и уплата за предыдущий месяц по доходам, указанным в законе. Срок перенесён с нерабочего 15-го числа. НК: 465, 470.",
+        "en": "Designated tax agents file and pay for previous-month income covered by the statutory withholding rules. Moved because the 15th falls on a non-working day. Tax Code: 465, 470.",
+        "zh": "仅适用于依法认定的扣缴义务人，申报并缴纳法定范围内上月所得对应的营业额税。 因原定15日为非工作日，期限已顺延。 《税法典》：465, 470。"
+      },
+      "type": "hisobot_tolov",
+      "id": "turnover-agent-2026-08-17"
+    },
+    {
+      "date": "2026-08-17",
+      "source": "https://lex.uz/uz/acts/-7231786",
+      "title": {
+        "uz": "ŞJBPH: xodimlar reyestri va badallar",
+        "ru": "ИНПС: реестр работников и взносы",
+        "en": "Individual pension accounts: employee registers and contributions",
+        "zh": "个人养老金账户：员工名册及缴费"
+      },
+      "note": {
+        "uz": "Oylik tartibdagi iş beruvçi xodimlar reyestrini Xalq bankiga yuboradi va tegişli majburiy badallarni ötkazadi. Badalni tölaşning 3577-son nizomdagi tartibi saqlanadi.",
+        "ru": "Работодатели с ежемесячной отчётностью передают реестр работников в Xalq Bank и перечисляют применимые обязательные взносы. Порядок уплаты установлен Положением № 3577.",
+        "en": "Employers subject to monthly reporting send employee registers to Xalq Bank and remit applicable mandatory contributions. Regulation No. 3577 sets the payment rules.",
+        "zh": "负有月度申报义务的雇主向人民银行提交员工名册并划缴适用的强制供款；缴款规则参见第3577号条例。"
+      },
+      "type": "hisobot_tolov",
+      "id": "pension-register-2026-08-17"
+    },
+    {
+      "date": "2026-08-17",
+      "source": "https://lex.uz/uz/acts/-4603329",
+      "title": {
+        "uz": "AOS: fiskal çekdagi texnik xatoni tuzatiş",
+        "ru": "Налог с оборота: исправление технической ошибки чека",
+        "en": "Turnover tax: correcting technical receipt errors",
+        "zh": "营业额税：更正财政收据技术错误"
+      },
+      "note": {
+        "uz": "Shu soliq rejimidagi korxonalar teg ishli fiskal çek tafovutlarini xato aniqlangan davr hisoboti muddatigaça tuzatişi mumkin. Soliq kodeksining 257-moddasidagi istisnolarni tekşiring.",
+        "ru": "Для плательщиков в этом режиме: исправление допустимых расхождений до срока отчёта за период их обнаружения. Учитывайте исключения ст. 257 НК.",
+        "en": "Taxpayers in this regime may correct eligible discrepancies by the filing deadline for the period when discovered. Check Tax Code Article 257 exceptions.",
+        "zh": "该税制纳税人可在发现差异所属期间的申报期限前，更正符合条件的差异。请核对《税法典》第257条的例外。"
+      },
+      "type": "boshqa",
+      "id": "fiscal-aos-2026-08-17"
+    },
+    {
+      "date": "2026-08-20",
+      "source": "https://gov.uz/oz/soliq/news/view/204221",
+      "title": {
+        "uz": "QQS: hisobot va tölov",
+        "ru": "НДС: отчётность и уплата",
+        "en": "VAT: filing and payment",
+        "zh": "增值税：申报与缴纳"
+      },
+      "note": {
+        "uz": "Umumiy tartibdagi QQS tölovçilari ötgan oy uçun hisobot va tölovni bajaradi. Maxsus tartiblarning muddatini alohida tekşiring. Soliq kodeksi: 273.",
+        "ru": "Отчёт и уплата за предыдущий месяц по общим правилам. Для специальных режимов проверьте отдельные сроки. НК: 273.",
+        "en": "Standard VAT taxpayers file and pay for the previous month. Check separate rules for special regimes. Tax Code: 273.",
+        "zh": "按一般规定申报并缴纳上月增值税。特殊制度期限请另行核对。 《税法典》：273。"
+      },
+      "type": "hisobot_tolov",
+      "id": "vat-2026-08-20"
+    },
+    {
+      "date": "2026-08-20",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "QQS tölovçi soliq agentlari: hisobot va tölov",
+        "ru": "Налоговые агенты — плательщики НДС: отчёт и уплата",
+        "en": "VAT-registered tax agents: filing and payment",
+        "zh": "已登记增值税的扣缴义务人：申报与缴纳"
+      },
+      "note": {
+        "uz": "Çet ellik şaxsdan tegişli xarid yoki davlat mulkiga oid ayrim operatsiyalar böyiça. QQS tölovçisi bölmagan agentlar uçun alohida tartib bor. Soliq kodeksi: 255, 256, 273.",
+        "ru": "По соответствующим покупкам у иностранных лиц или отдельным операциям с госимуществом. Для агентов, не являющихся плательщиками НДС, действуют отдельные правила. НК: 255, 256, 273.",
+        "en": "For qualifying purchases from foreign persons or certain state-property transactions. Separate rules apply to agents not registered for VAT. Tax Code: 255, 256, 273.",
+        "zh": "适用于向境外主体进行的相关采购或某些国有财产交易。未登记增值税的扣缴义务人另有规定。 《税法典》：255, 256, 273。"
+      },
+      "type": "hisobot_tolov",
+      "id": "vat-agent-2026-08-20"
+    },
+    {
+      "date": "2026-08-20",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Dividend, foiz va norezident daromadi: hisobot",
+        "ru": "Дивиденды, проценты и доходы нерезидентов: отчётность",
+        "en": "Dividends, interest and non-resident income: filing",
+        "zh": "股息、利息及非居民所得：申报"
+      },
+      "note": {
+        "uz": "Ötgan oyda dividend yoki foiz hisoblangan, yoxud norezidentga tegişli daromad tölangan bölsa, soliq agenti tegişli hisobotni taqdim etadi. Soliq kodeksi: 345(5), 355(1).",
+        "ru": "Налоговый агент отчитывается, если за предыдущий месяц начислены дивиденды или проценты либо выплачены соответствующие доходы нерезидентам. НК: 345(5), 355(1).",
+        "en": "Tax agents file if dividends or interest were accrued or relevant non-resident income was paid in the previous month. Tax Code: 345(5), 355(1).",
+        "zh": "上月如计提股息或利息，或向非居民支付相关所得，扣缴义务人须提交相应申报。 《税法典》：345(5), 355(1)。"
       },
       "type": "hisobot",
-      "id": "payroll-report-2026-11"
+      "id": "withholding-2026-08-20"
+    },
+    {
+      "date": "2026-08-20",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Yer qa’ridan foydalanganlik soliği",
+        "ru": "Налог за пользование недрами",
+        "en": "Subsoil-use tax: filing and payment",
+        "zh": "地下资源使用税：申报与缴纳"
+      },
+      "note": {
+        "uz": "Teg işli oylik hisobot topshiruvçi qazib oluvchilar ötgan oy hisob-kitobini taqdim etadi va soliqni tölaydi. Soliq kodeksi: 454.",
+        "ru": "Обязанные отчитываться ежемесячно добывающие организации представляют расчёт и платят налог за предыдущий месяц. НК: 454.",
+        "en": "Extractive businesses subject to monthly reporting file and pay for the previous month. Tax Code: 454.",
+        "zh": "负有按月申报义务的采掘企业提交上月税款计算表并缴纳税款。 《税法典》：454。"
+      },
+      "type": "hisobot_tolov",
+      "id": "subsoil-2026-08-20"
+    },
+    {
+      "date": "2026-08-20",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Suv soliği: oylik bönak",
+        "ru": "Водный налог: ежемесячный аванс",
+        "en": "Water-use tax: monthly advance",
+        "zh": "水资源使用税：月度预缴"
+      },
+      "note": {
+        "uz": "AOSdan taşqari, yillik suv soliği 200 BHMdan ortiq bölgan va bönak töloviga majbur yuridik şaxslar uçun yillik summaning 1/12 qismi. Soliq kodeksi: 448.",
+        "ru": "1/12 годовой суммы для организаций вне налога с оборота, которые обязаны платить авансы и чей годовой водный налог превышает 200 БРВ. НК: 448.",
+        "en": "1/12 of the annual amount for legal entities outside the turnover-tax regime that owe advances and whose annual water-use tax exceeds 200 BCU. Tax Code: 448.",
+        "zh": "不适用营业额税、依法应预缴且年度水资源税超过200个基本计算单位的法人，缴纳年度税额的十二分之一。 《税法典》：448。"
+      },
+      "type": "tolov",
+      "id": "water-month-2026-08-20"
+    },
+    {
+      "date": "2026-08-20",
+      "source": "https://lex.uz/uz/acts/-4603329",
+      "title": {
+        "uz": "QQS: fiskal çekdagi texnik xatoni tuzatiş",
+        "ru": "НДС: исправление технической ошибки чека",
+        "en": "VAT: correcting technical receipt errors",
+        "zh": "增值税：更正财政收据技术错误"
+      },
+      "note": {
+        "uz": "Shu soliq rejimidagi korxonalar teg ishli fiskal çek tafovutlarini xato aniqlangan davr hisoboti muddatigaça tuzatişi mumkin. Soliq kodeksining 257-moddasidagi istisnolarni tekşiring.",
+        "ru": "Для плательщиков в этом режиме: исправление допустимых расхождений до срока отчёта за период их обнаружения. Учитывайте исключения ст. 257 НК.",
+        "en": "Taxpayers in this regime may correct eligible discrepancies by the filing deadline for the period when discovered. Check Tax Code Article 257 exceptions.",
+        "zh": "该税制纳税人可在发现差异所属期间的申报期限前，更正符合条件的差异。请核对《税法典》第257条的例外。"
+      },
+      "type": "boshqa",
+      "id": "fiscal-qqs-2026-08-20"
+    },
+    {
+      "date": "2026-08-24",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Foyda soliği: oylik bönak",
+        "ru": "Налог на прибыль: ежемесячный аванс",
+        "en": "Corporate profit tax: monthly advance",
+        "zh": "企业利润税：月度预缴"
+      },
+      "note": {
+        "uz": "Oldingi soliq davridagi tuzatilgan jami daromadi 20 mlrd sömdan ortiq tölovçilar uçun. Joriy davrda chegaradan ötganlar uçun 340-moddaning alohida tartibini tekşiring. 23-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 340.",
+        "ru": "Для плательщиков со скорректированным совокупным доходом за прошлый налоговый период свыше 20 млрд сумов. Для превысивших порог в текущем периоде действуют отдельные правила ст. 340. Срок перенесён с нерабочего 23-го числа. НК: 340.",
+        "en": "For taxpayers with adjusted aggregate income above UZS 20 billion in the previous tax period. See Article 340 for taxpayers that cross the threshold in the current period. Moved because the 23th falls on a non-working day. Tax Code: 340.",
+        "zh": "适用于上一纳税期经调整的总收入超过200亿苏姆的纳税人。本期超过门槛的，另行核对第340条。 因原定23日为非工作日，期限已顺延。 《税法典》：340。"
+      },
+      "type": "tolov",
+      "id": "profit-month-2026-08-24"
+    },
+    {
+      "date": "2026-09-02",
+      "source": "https://gov.uz/oz/soliq/news/view/211799",
+      "title": {
+        "uz": "Qişloq xöjaligi yerlari: 30 foiz tölov",
+        "ru": "Сельхозземли: уплата 30% налога",
+        "en": "Agricultural land: 30% tax instalment",
+        "zh": "农业用地：缴纳年度税额的30%"
+      },
+      "note": {
+        "uz": "Qişloq xöjaligiga möljallangan yerlar uçun yillik soliqning 30 foizi. 31-avgust dam oliş kuni va 1-sentabr bayrami sabab 2-sentabrga köçirilgan. Soliq kodeksi: 432(3).",
+        "ru": "30% годового налога на сельскохозяйственные земли. Срок перенесён на 2 сентября из-за выходного 31 августа и праздника 1 сентября. НК: 432(3).",
+        "en": "Pay 30% of the annual agricultural land tax. The deadline moved to 2 September because 31 August and 1 September are non-working days. Tax Code: 432(3).",
+        "zh": "缴纳年度农业用地税额的30%。因8月31日和9月1日为非工作日，期限移至9月2日。 《税法典》：432(3)。"
+      },
+      "type": "tolov",
+      "id": "agri-land-part-2026-09-02"
+    },
+    {
+      "date": "2026-09-07",
+      "source": "https://gov.uz/oz/soliq/news/view/211809",
+      "title": {
+        "uz": "Banklar: norezident daromadidan soliq",
+        "ru": "Банки: налог с доходов нерезидентов",
+        "en": "Banks: non-resident withholding payment",
+        "zh": "银行：缴纳非居民所得预扣税"
+      },
+      "note": {
+        "uz": "Ötgan oyda bank tölab bergan norezident daromadidan uşlab qolingan soliq. Dividend va foizlar mustasno. 5-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 355(2).",
+        "ru": "Уплата налога, удержанного банком с доходов нерезидентов, выплаченных за предыдущий месяц, кроме дивидендов и процентов. Срок перенесён с нерабочего 5-го числа. НК: 355(2).",
+        "en": "Banks remit tax withheld on non-resident income paid in the previous month, excluding dividends and interest. Moved because the 5th falls on a non-working day. Tax Code: 355(2).",
+        "zh": "缴纳银行上月向非居民支付所得时扣缴的税款，不含股息及利息。 因原定5日为非工作日，期限已顺延。 《税法典》：355(2)。"
+      },
+      "type": "tolov",
+      "id": "bank-2026-09-07"
+    },
+    {
+      "date": "2026-09-08",
+      "source": "https://gov.uz/oz/soliq/news/view/211810",
+      "title": {
+        "uz": "Natura şaklidagi daromaddan JŞDS",
+        "ru": "НДФЛ с дохода в натуральной форме",
+        "en": "Income tax on payments in kind",
+        "zh": "实物收入个人所得税"
+      },
+      "note": {
+        "uz": "Ötgan oyda natura şaklida daromad bergan soliq agentlari uçun. Tegişli jamğarib boriladigan pensiya badalini ham tekşiring. Soliq kodeksi: 390(2).",
+        "ru": "Для налоговых агентов, выплачивавших доход в натуральной форме в предыдущем месяце. Проверьте применимый взнос на накопительную пенсию. НК: 390(2).",
+        "en": "For agents who provided income in kind in the previous month. Check any applicable individual pension contribution. Tax Code: 390(2).",
+        "zh": "适用于上月以实物形式支付收入的扣缴义务人。另请核对适用的个人养老金缴费。 《税法典》：390(2)。"
+      },
+      "type": "tolov",
+      "id": "in-kind-2026-09-08"
+    },
+    {
+      "date": "2026-09-09",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Alkogol va ayrim mahsulotlar savdosi yiğimi",
+        "ru": "Сбор за право продажи алкоголя и отдельных товаров",
+        "en": "Alcohol and selected products: sales levy",
+        "zh": "酒类及特定商品销售费"
+      },
+      "note": {
+        "uz": "Alkogol savdosi yoki pivo, pivo içimliklari va tamaki mahsulotlari çakana savdosi uçun tegişli oylik yiğim. Soliq kodeksi: 460(6).",
+        "ru": "Ежемесячный сбор за продажу алкоголя либо розничную продажу пива, пивных напитков и табачных изделий при наличии обязанности. НК: 460(6).",
+        "en": "Monthly levy where applicable for alcohol sales or retail sales of beer, beer-based beverages and tobacco products. Tax Code: 460(6).",
+        "zh": "适用的经营者缴纳酒类销售或啤酒、啤酒饮料及烟草制品零售的月度费用。 《税法典》：460(6)。"
+      },
+      "type": "tolov",
+      "id": "licensed-2026-09-09"
+    },
+    {
+      "date": "2026-09-10",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Aksiz soliği: hisobot va tölov",
+        "ru": "Акциз: отчётность и уплата",
+        "en": "Excise tax: filing and payment",
+        "zh": "消费税：申报与缴纳"
+      },
+      "note": {
+        "uz": "Oylik tartibdagi aksiz tölovçilari ötgan oy hisob-kitobini taqdim etadi va soliqni tölaydi. Soliq kodeksi: 292, 293.",
+        "ru": "Плательщики с ежемесячной отчётностью представляют расчёт за предыдущий месяц и уплачивают налог. НК: 292, 293.",
+        "en": "Monthly excise taxpayers file the calculation and pay the tax for the previous month. Tax Code: 292, 293.",
+        "zh": "按月申报的纳税人提交上月消费税计算表并缴纳税款。 《税法典》：292, 293。"
+      },
+      "type": "hisobot_tolov",
+      "id": "excise-2026-09-10"
+    },
+    {
+      "date": "2026-09-10",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Mol-mulk va yer soliqlari: oylik tölov",
+        "ru": "Налог на имущество и землю: ежемесячный платёж",
+        "en": "Property and land taxes: monthly payment",
+        "zh": "财产税和土地税：月度缴款"
+      },
+      "note": {
+        "uz": "AOS tölovçileri bölmagan, tegişli mol-mulk yoki qişloq xöjaligiga möljallanmagan yer soliğini tölovçi korxonalar uçun, har biri yillik summaning 1/12 qismi. Soliq kodeksi: 417(6), 432(1).",
+        "ru": "Для организаций не на налоге с оборота при наличии соответствующего объекта: по 1/12 годовой суммы налога на имущество или земли несельскохозяйственного назначения. НК: 417(6), 432(1).",
+        "en": "Where applicable, businesses outside the turnover-tax regime pay 1/12 of their annual property or non-agricultural land tax. Tax Code: 417(6), 432(1).",
+        "zh": "不适用营业额税的相关企业，缴纳年度财产税或非农业用地税的十二分之一。 《税法典》：417(6), 432(1)。"
+      },
+      "type": "tolov",
+      "id": "property-land-2026-09-10"
+    },
+    {
+      "date": "2026-09-15",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "JŞDS va ijtimoiy soliq: oylik muddat",
+        "ru": "НДФЛ и социальный налог: ежемесячный срок",
+        "en": "Payroll income and social tax: monthly deadline",
+        "zh": "工资个人所得税及社会税：月度期限"
+      },
+      "note": {
+        "uz": "Ötgan oy uçun JŞDS ma’lumotlari hamda ijtimoiy soliq hisoboti va tölovi. JŞDSni tölaş daromad tölashga bağliq va hisobot muddatidan keçikmasligi kerak. Soliq kodeksi: 389, 390, 407.",
+        "ru": "Сведения по НДФЛ и отчёт с уплатой социального налога за предыдущий месяц. НДФЛ перечисляют при выплате дохода, не позднее срока отчёта. НК: 389, 390, 407.",
+        "en": "Submit personal income tax information and file and pay social tax for the previous month. Withheld income tax is remitted on payment of income, no later than the filing deadline. Tax Code: 389, 390, 407.",
+        "zh": "提交上月个人所得税资料，并申报缴纳社会税。预扣个人所得税应在支付收入时缴纳，不晚于申报期限。 《税法典》：389, 390, 407。"
+      },
+      "type": "hisobot_tolov",
+      "id": "payroll-2026-09-15"
+    },
+    {
+      "date": "2026-09-15",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "AOS: hisobot va tölov",
+        "ru": "Налог с оборота: отчётность и уплата",
+        "en": "Turnover tax: filing and payment",
+        "zh": "营业额税：申报与缴纳"
+      },
+      "note": {
+        "uz": "Oylik tartibdagi aylanmadan olinadigan soliq tölovçilari ötgan oy hisobotini taqdim etadi va soliqni tölaydi. Soliq kodeksi: 470.",
+        "ru": "Плательщики с ежемесячной отчётностью сдают отчёт и уплачивают налог за предыдущий месяц. НК: 470.",
+        "en": "Taxpayers on monthly reporting file and pay the previous month’s turnover tax. Tax Code: 470.",
+        "zh": "按月申报的纳税人申报并缴纳上月营业额税。 《税法典》：470。"
+      },
+      "type": "hisobot_tolov",
+      "id": "turnover-2026-09-15"
+    },
+    {
+      "date": "2026-09-15",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Soliq agentlari: YaTT va özini özi band qilganlar AOSi",
+        "ru": "Налоговые агенты: налог с оборота ИП и самозанятых",
+        "en": "Tax agents: turnover tax for entrepreneurs and the self-employed",
+        "zh": "扣缴义务人：个体经营者及自雇人员的营业额税"
+      },
+      "note": {
+        "uz": "Faqat agent deb e’tirof etilgan şaxslar: qonunda belgilangan daromadlar böyiça ötgan oy hisobotini taqdim etiş va AOSni tölaş. Soliq kodeksi: 465, 470.",
+        "ru": "Только для признанных налоговых агентов: отчёт и уплата за предыдущий месяц по доходам, указанным в законе. НК: 465, 470.",
+        "en": "Designated tax agents file and pay for previous-month income covered by the statutory withholding rules. Tax Code: 465, 470.",
+        "zh": "仅适用于依法认定的扣缴义务人，申报并缴纳法定范围内上月所得对应的营业额税。 《税法典》：465, 470。"
+      },
+      "type": "hisobot_tolov",
+      "id": "turnover-agent-2026-09-15"
+    },
+    {
+      "date": "2026-09-15",
+      "source": "https://lex.uz/uz/acts/-7231786",
+      "title": {
+        "uz": "ŞJBPH: xodimlar reyestri va badallar",
+        "ru": "ИНПС: реестр работников и взносы",
+        "en": "Individual pension accounts: employee registers and contributions",
+        "zh": "个人养老金账户：员工名册及缴费"
+      },
+      "note": {
+        "uz": "Oylik tartibdagi iş beruvçi xodimlar reyestrini Xalq bankiga yuboradi va tegişli majburiy badallarni ötkazadi. Badalni tölaşning 3577-son nizomdagi tartibi saqlanadi.",
+        "ru": "Работодатели с ежемесячной отчётностью передают реестр работников в Xalq Bank и перечисляют применимые обязательные взносы. Порядок уплаты установлен Положением № 3577.",
+        "en": "Employers subject to monthly reporting send employee registers to Xalq Bank and remit applicable mandatory contributions. Regulation No. 3577 sets the payment rules.",
+        "zh": "负有月度申报义务的雇主向人民银行提交员工名册并划缴适用的强制供款；缴款规则参见第3577号条例。"
+      },
+      "type": "hisobot_tolov",
+      "id": "pension-register-2026-09-15"
+    },
+    {
+      "date": "2026-09-15",
+      "source": "https://lex.uz/uz/acts/-4603329",
+      "title": {
+        "uz": "AOS: fiskal çekdagi texnik xatoni tuzatiş",
+        "ru": "Налог с оборота: исправление технической ошибки чека",
+        "en": "Turnover tax: correcting technical receipt errors",
+        "zh": "营业额税：更正财政收据技术错误"
+      },
+      "note": {
+        "uz": "Shu soliq rejimidagi korxonalar teg ishli fiskal çek tafovutlarini xato aniqlangan davr hisoboti muddatigaça tuzatişi mumkin. Soliq kodeksining 257-moddasidagi istisnolarni tekşiring.",
+        "ru": "Для плательщиков в этом режиме: исправление допустимых расхождений до срока отчёта за период их обнаружения. Учитывайте исключения ст. 257 НК.",
+        "en": "Taxpayers in this regime may correct eligible discrepancies by the filing deadline for the period when discovered. Check Tax Code Article 257 exceptions.",
+        "zh": "该税制纳税人可在发现差异所属期间的申报期限前，更正符合条件的差异。请核对《税法典》第257条的例外。"
+      },
+      "type": "boshqa",
+      "id": "fiscal-aos-2026-09-15"
+    },
+    {
+      "date": "2026-09-21",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "QQS: hisobot va tölov",
+        "ru": "НДС: отчётность и уплата",
+        "en": "VAT: filing and payment",
+        "zh": "增值税：申报与缴纳"
+      },
+      "note": {
+        "uz": "Umumiy tartibdagi QQS tölovçilari ötgan oy uçun hisobot va tölovni bajaradi. Maxsus tartiblarning muddatini alohida tekşiring. 20-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 273.",
+        "ru": "Отчёт и уплата за предыдущий месяц по общим правилам. Для специальных режимов проверьте отдельные сроки. Срок перенесён с нерабочего 20-го числа. НК: 273.",
+        "en": "Standard VAT taxpayers file and pay for the previous month. Check separate rules for special regimes. Moved because the 20th falls on a non-working day. Tax Code: 273.",
+        "zh": "按一般规定申报并缴纳上月增值税。特殊制度期限请另行核对。 因原定20日为非工作日，期限已顺延。 《税法典》：273。"
+      },
+      "type": "hisobot_tolov",
+      "id": "vat-2026-09-21"
+    },
+    {
+      "date": "2026-09-21",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "QQS tölovçi soliq agentlari: hisobot va tölov",
+        "ru": "Налоговые агенты — плательщики НДС: отчёт и уплата",
+        "en": "VAT-registered tax agents: filing and payment",
+        "zh": "已登记增值税的扣缴义务人：申报与缴纳"
+      },
+      "note": {
+        "uz": "Çet ellik şaxsdan tegişli xarid yoki davlat mulkiga oid ayrim operatsiyalar böyiça. QQS tölovçisi bölmagan agentlar uçun alohida tartib bor. 20-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 255, 256, 273.",
+        "ru": "По соответствующим покупкам у иностранных лиц или отдельным операциям с госимуществом. Для агентов, не являющихся плательщиками НДС, действуют отдельные правила. Срок перенесён с нерабочего 20-го числа. НК: 255, 256, 273.",
+        "en": "For qualifying purchases from foreign persons or certain state-property transactions. Separate rules apply to agents not registered for VAT. Moved because the 20th falls on a non-working day. Tax Code: 255, 256, 273.",
+        "zh": "适用于向境外主体进行的相关采购或某些国有财产交易。未登记增值税的扣缴义务人另有规定。 因原定20日为非工作日，期限已顺延。 《税法典》：255, 256, 273。"
+      },
+      "type": "hisobot_tolov",
+      "id": "vat-agent-2026-09-21"
+    },
+    {
+      "date": "2026-09-21",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Dividend, foiz va norezident daromadi: hisobot",
+        "ru": "Дивиденды, проценты и доходы нерезидентов: отчётность",
+        "en": "Dividends, interest and non-resident income: filing",
+        "zh": "股息、利息及非居民所得：申报"
+      },
+      "note": {
+        "uz": "Ötgan oyda dividend yoki foiz hisoblangan, yoxud norezidentga tegişli daromad tölangan bölsa, soliq agenti tegişli hisobotni taqdim etadi. 20-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 345(5), 355(1).",
+        "ru": "Налоговый агент отчитывается, если за предыдущий месяц начислены дивиденды или проценты либо выплачены соответствующие доходы нерезидентам. Срок перенесён с нерабочего 20-го числа. НК: 345(5), 355(1).",
+        "en": "Tax agents file if dividends or interest were accrued or relevant non-resident income was paid in the previous month. Moved because the 20th falls on a non-working day. Tax Code: 345(5), 355(1).",
+        "zh": "上月如计提股息或利息，或向非居民支付相关所得，扣缴义务人须提交相应申报。 因原定20日为非工作日，期限已顺延。 《税法典》：345(5), 355(1)。"
+      },
+      "type": "hisobot",
+      "id": "withholding-2026-09-21"
+    },
+    {
+      "date": "2026-09-21",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Yer qa’ridan foydalanganlik soliği",
+        "ru": "Налог за пользование недрами",
+        "en": "Subsoil-use tax: filing and payment",
+        "zh": "地下资源使用税：申报与缴纳"
+      },
+      "note": {
+        "uz": "Teg işli oylik hisobot topshiruvçi qazib oluvchilar ötgan oy hisob-kitobini taqdim etadi va soliqni tölaydi. 20-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 454.",
+        "ru": "Обязанные отчитываться ежемесячно добывающие организации представляют расчёт и платят налог за предыдущий месяц. Срок перенесён с нерабочего 20-го числа. НК: 454.",
+        "en": "Extractive businesses subject to monthly reporting file and pay for the previous month. Moved because the 20th falls on a non-working day. Tax Code: 454.",
+        "zh": "负有按月申报义务的采掘企业提交上月税款计算表并缴纳税款。 因原定20日为非工作日，期限已顺延。 《税法典》：454。"
+      },
+      "type": "hisobot_tolov",
+      "id": "subsoil-2026-09-21"
+    },
+    {
+      "date": "2026-09-21",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Suv soliği: oylik bönak",
+        "ru": "Водный налог: ежемесячный аванс",
+        "en": "Water-use tax: monthly advance",
+        "zh": "水资源使用税：月度预缴"
+      },
+      "note": {
+        "uz": "AOSdan taşqari, yillik suv soliği 200 BHMdan ortiq bölgan va bönak töloviga majbur yuridik şaxslar uçun yillik summaning 1/12 qismi. 20-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 448.",
+        "ru": "1/12 годовой суммы для организаций вне налога с оборота, которые обязаны платить авансы и чей годовой водный налог превышает 200 БРВ. Срок перенесён с нерабочего 20-го числа. НК: 448.",
+        "en": "1/12 of the annual amount for legal entities outside the turnover-tax regime that owe advances and whose annual water-use tax exceeds 200 BCU. Moved because the 20th falls on a non-working day. Tax Code: 448.",
+        "zh": "不适用营业额税、依法应预缴且年度水资源税超过200个基本计算单位的法人，缴纳年度税额的十二分之一。 因原定20日为非工作日，期限已顺延。 《税法典》：448。"
+      },
+      "type": "tolov",
+      "id": "water-month-2026-09-21"
+    },
+    {
+      "date": "2026-09-21",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "AOS tölovçilari: mol-mulk va yer soliqlari",
+        "ru": "Плательщики налога с оборота: имущественный и земельный налоги",
+        "en": "Turnover taxpayers: quarterly property and land taxes",
+        "zh": "营业额税纳税人：季度财产税和土地税"
+      },
+      "note": {
+        "uz": "Teg işli soliq majburiyati bor AOS tölovçilari uçun. Mol-mulk yoki qişloq xöjaligiga möljallanmagan yer soliği yillik summasining 1/4 qismi. 20-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 417(6), 432(1).",
+        "ru": "При наличии соответствующей обязанности платится 1/4 годового налога на имущество или земли несельскохозяйственного назначения. Срок перенесён с нерабочего 20-го числа. НК: 417(6), 432(1).",
+        "en": "When applicable, pay 1/4 of annual property or non-agricultural land tax. Moved because the 20th falls on a non-working day. Tax Code: 417(6), 432(1).",
+        "zh": "如适用，缴纳年度财产税或非农业用地税的四分之一。 因原定20日为非工作日，期限已顺延。 《税法典》：417(6), 432(1)。"
+      },
+      "type": "tolov",
+      "id": "property-land-quarter-2026-09-21"
+    },
+    {
+      "date": "2026-09-21",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Suv soliği: çoraklik bönak",
+        "ru": "Водный налог: квартальный аванс",
+        "en": "Water-use tax: quarterly advance",
+        "zh": "水资源使用税：季度预缴"
+      },
+      "note": {
+        "uz": "Bönak töloviga majbur AOS tölovçilari, YaTT va yillik suv soliği 200 BHMdan kam tegişli yuridik şaxslar uçun yillik summaning 1/4 qismi. 20-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 448.",
+        "ru": "1/4 годовой суммы для обязанных платить авансы плательщиков налога с оборота и ИП, а также соответствующих организаций с годовым налогом менее 200 БРВ. Срок перенесён с нерабочего 20-го числа. НК: 448.",
+        "en": "1/4 of the annual amount for turnover taxpayers and individual entrepreneurs liable for advances, and qualifying legal entities with annual water-use tax below 200 BCU. Moved because the 20th falls on a non-working day. Tax Code: 448.",
+        "zh": "应预缴的营业额税纳税人及个体经营者，以及年度水资源税低于200个基本计算单位的适用法人，缴纳年度税额四分之一。 因原定20日为非工作日，期限已顺延。 《税法典》：448。"
+      },
+      "type": "tolov",
+      "id": "water-quarter-2026-09-21"
+    },
+    {
+      "date": "2026-09-21",
+      "source": "https://lex.uz/uz/acts/-4603329",
+      "title": {
+        "uz": "QQS: fiskal çekdagi texnik xatoni tuzatiş",
+        "ru": "НДС: исправление технической ошибки чека",
+        "en": "VAT: correcting technical receipt errors",
+        "zh": "增值税：更正财政收据技术错误"
+      },
+      "note": {
+        "uz": "Shu soliq rejimidagi korxonalar teg ishli fiskal çek tafovutlarini xato aniqlangan davr hisoboti muddatigaça tuzatişi mumkin. Soliq kodeksining 257-moddasidagi istisnolarni tekşiring.",
+        "ru": "Для плательщиков в этом режиме: исправление допустимых расхождений до срока отчёта за период их обнаружения. Учитывайте исключения ст. 257 НК.",
+        "en": "Taxpayers in this regime may correct eligible discrepancies by the filing deadline for the period when discovered. Check Tax Code Article 257 exceptions.",
+        "zh": "该税制纳税人可在发现差异所属期间的申报期限前，更正符合条件的差异。请核对《税法典》第257条的例外。"
+      },
+      "type": "boshqa",
+      "id": "fiscal-qqs-2026-09-21"
+    },
+    {
+      "date": "2026-09-23",
+      "source": "https://gov.uz/oz/soliq/news/view/223938",
+      "title": {
+        "uz": "Foyda soliği: oylik bönak",
+        "ru": "Налог на прибыль: ежемесячный аванс",
+        "en": "Corporate profit tax: monthly advance",
+        "zh": "企业利润税：月度预缴"
+      },
+      "note": {
+        "uz": "Oldingi soliq davridagi tuzatilgan jami daromadi 20 mlrd sömdan ortiq tölovçilar uçun. Joriy davrda chegaradan ötganlar uçun 340-moddaning alohida tartibini tekşiring. Soliq kodeksi: 340.",
+        "ru": "Для плательщиков со скорректированным совокупным доходом за прошлый налоговый период свыше 20 млрд сумов. Для превысивших порог в текущем периоде действуют отдельные правила ст. 340. НК: 340.",
+        "en": "For taxpayers with adjusted aggregate income above UZS 20 billion in the previous tax period. See Article 340 for taxpayers that cross the threshold in the current period. Tax Code: 340.",
+        "zh": "适用于上一纳税期经调整的总收入超过200亿苏姆的纳税人。本期超过门槛的，另行核对第340条。 《税法典》：340。"
+      },
+      "type": "tolov",
+      "id": "profit-month-2026-09-23"
+    },
+    {
+      "date": "2026-09-30",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Qişloq xöjaligida suv soliği: 70 foiz",
+        "ru": "Водный налог в сельском хозяйстве: 70%",
+        "en": "Agricultural water tax: 70% instalment",
+        "zh": "农业用水税：缴纳70%"
+      },
+      "note": {
+        "uz": "Qişloq xöjaligi korxonalari soliq organi hisoblagan yillik suv soliği summasining 70 foizini tölaydi. Soliq kodeksi: 448.",
+        "ru": "Сельхозпредприятия уплачивают 70% годового налога, рассчитанного налоговым органом. НК: 448.",
+        "en": "Agricultural enterprises pay 70% of the annual water-use tax assessed by the tax authority. Tax Code: 448.",
+        "zh": "农业企业缴纳税务机关计算的年度水资源税的70%。 《税法典》：448。"
+      },
+      "type": "tolov",
+      "id": "agri-water-part-2026-09-30"
+    },
+    {
+      "date": "2026-10-05",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Banklar: norezident daromadidan soliq",
+        "ru": "Банки: налог с доходов нерезидентов",
+        "en": "Banks: non-resident withholding payment",
+        "zh": "银行：缴纳非居民所得预扣税"
+      },
+      "note": {
+        "uz": "Ötgan oyda bank tölab bergan norezident daromadidan uşlab qolingan soliq. Dividend va foizlar mustasno. Soliq kodeksi: 355(2).",
+        "ru": "Уплата налога, удержанного банком с доходов нерезидентов, выплаченных за предыдущий месяц, кроме дивидендов и процентов. НК: 355(2).",
+        "en": "Banks remit tax withheld on non-resident income paid in the previous month, excluding dividends and interest. Tax Code: 355(2).",
+        "zh": "缴纳银行上月向非居民支付所得时扣缴的税款，不含股息及利息。 《税法典》：355(2)。"
+      },
+      "type": "tolov",
+      "id": "bank-2026-10-05"
+    },
+    {
+      "date": "2026-10-08",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Natura şaklidagi daromaddan JŞDS",
+        "ru": "НДФЛ с дохода в натуральной форме",
+        "en": "Income tax on payments in kind",
+        "zh": "实物收入个人所得税"
+      },
+      "note": {
+        "uz": "Ötgan oyda natura şaklida daromad bergan soliq agentlari uçun. Tegişli jamğarib boriladigan pensiya badalini ham tekşiring. Soliq kodeksi: 390(2).",
+        "ru": "Для налоговых агентов, выплачивавших доход в натуральной форме в предыдущем месяце. Проверьте применимый взнос на накопительную пенсию. НК: 390(2).",
+        "en": "For agents who provided income in kind in the previous month. Check any applicable individual pension contribution. Tax Code: 390(2).",
+        "zh": "适用于上月以实物形式支付收入的扣缴义务人。另请核对适用的个人养老金缴费。 《税法典》：390(2)。"
+      },
+      "type": "tolov",
+      "id": "in-kind-2026-10-08"
+    },
+    {
+      "date": "2026-10-09",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Alkogol va ayrim mahsulotlar savdosi yiğimi",
+        "ru": "Сбор за право продажи алкоголя и отдельных товаров",
+        "en": "Alcohol and selected products: sales levy",
+        "zh": "酒类及特定商品销售费"
+      },
+      "note": {
+        "uz": "Alkogol savdosi yoki pivo, pivo içimliklari va tamaki mahsulotlari çakana savdosi uçun tegişli oylik yiğim. Soliq kodeksi: 460(6).",
+        "ru": "Ежемесячный сбор за продажу алкоголя либо розничную продажу пива, пивных напитков и табачных изделий при наличии обязанности. НК: 460(6).",
+        "en": "Monthly levy where applicable for alcohol sales or retail sales of beer, beer-based beverages and tobacco products. Tax Code: 460(6).",
+        "zh": "适用的经营者缴纳酒类销售或啤酒、啤酒饮料及烟草制品零售的月度费用。 《税法典》：460(6)。"
+      },
+      "type": "tolov",
+      "id": "licensed-2026-10-09"
+    },
+    {
+      "date": "2026-10-12",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Aksiz soliği: hisobot va tölov",
+        "ru": "Акциз: отчётность и уплата",
+        "en": "Excise tax: filing and payment",
+        "zh": "消费税：申报与缴纳"
+      },
+      "note": {
+        "uz": "Oylik tartibdagi aksiz tölovçilari ötgan oy hisob-kitobini taqdim etadi va soliqni tölaydi. 10-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 292, 293.",
+        "ru": "Плательщики с ежемесячной отчётностью представляют расчёт за предыдущий месяц и уплачивают налог. Срок перенесён с нерабочего 10-го числа. НК: 292, 293.",
+        "en": "Monthly excise taxpayers file the calculation and pay the tax for the previous month. Moved because the 10th falls on a non-working day. Tax Code: 292, 293.",
+        "zh": "按月申报的纳税人提交上月消费税计算表并缴纳税款。 因原定10日为非工作日，期限已顺延。 《税法典》：292, 293。"
+      },
+      "type": "hisobot_tolov",
+      "id": "excise-2026-10-12"
+    },
+    {
+      "date": "2026-10-12",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Mol-mulk va yer soliqlari: oylik tölov",
+        "ru": "Налог на имущество и землю: ежемесячный платёж",
+        "en": "Property and land taxes: monthly payment",
+        "zh": "财产税和土地税：月度缴款"
+      },
+      "note": {
+        "uz": "AOS tölovçileri bölmagan, tegişli mol-mulk yoki qişloq xöjaligiga möljallanmagan yer soliğini tölovçi korxonalar uçun, har biri yillik summaning 1/12 qismi. 10-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 417(6), 432(1).",
+        "ru": "Для организаций не на налоге с оборота при наличии соответствующего объекта: по 1/12 годовой суммы налога на имущество или земли несельскохозяйственного назначения. Срок перенесён с нерабочего 10-го числа. НК: 417(6), 432(1).",
+        "en": "Where applicable, businesses outside the turnover-tax regime pay 1/12 of their annual property or non-agricultural land tax. Moved because the 10th falls on a non-working day. Tax Code: 417(6), 432(1).",
+        "zh": "不适用营业额税的相关企业，缴纳年度财产税或非农业用地税的十二分之一。 因原定10日为非工作日，期限已顺延。 《税法典》：417(6), 432(1)。"
+      },
+      "type": "tolov",
+      "id": "property-land-2026-10-12"
+    },
+    {
+      "date": "2026-10-15",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "JŞDS va ijtimoiy soliq: oylik muddat",
+        "ru": "НДФЛ и социальный налог: ежемесячный срок",
+        "en": "Payroll income and social tax: monthly deadline",
+        "zh": "工资个人所得税及社会税：月度期限"
+      },
+      "note": {
+        "uz": "Ötgan oy uçun JŞDS ma’lumotlari hamda ijtimoiy soliq hisoboti va tölovi. JŞDSni tölaş daromad tölashga bağliq va hisobot muddatidan keçikmasligi kerak. Soliq kodeksi: 389, 390, 407.",
+        "ru": "Сведения по НДФЛ и отчёт с уплатой социального налога за предыдущий месяц. НДФЛ перечисляют при выплате дохода, не позднее срока отчёта. НК: 389, 390, 407.",
+        "en": "Submit personal income tax information and file and pay social tax for the previous month. Withheld income tax is remitted on payment of income, no later than the filing deadline. Tax Code: 389, 390, 407.",
+        "zh": "提交上月个人所得税资料，并申报缴纳社会税。预扣个人所得税应在支付收入时缴纳，不晚于申报期限。 《税法典》：389, 390, 407。"
+      },
+      "type": "hisobot_tolov",
+      "id": "payroll-2026-10-15"
+    },
+    {
+      "date": "2026-10-15",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "AOS: hisobot va tölov",
+        "ru": "Налог с оборота: отчётность и уплата",
+        "en": "Turnover tax: filing and payment",
+        "zh": "营业额税：申报与缴纳"
+      },
+      "note": {
+        "uz": "Oylik tartibdagi aylanmadan olinadigan soliq tölovçilari ötgan oy hisobotini taqdim etadi va soliqni tölaydi. Soliq kodeksi: 470.",
+        "ru": "Плательщики с ежемесячной отчётностью сдают отчёт и уплачивают налог за предыдущий месяц. НК: 470.",
+        "en": "Taxpayers on monthly reporting file and pay the previous month’s turnover tax. Tax Code: 470.",
+        "zh": "按月申报的纳税人申报并缴纳上月营业额税。 《税法典》：470。"
+      },
+      "type": "hisobot_tolov",
+      "id": "turnover-2026-10-15"
+    },
+    {
+      "date": "2026-10-15",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Soliq agentlari: YaTT va özini özi band qilganlar AOSi",
+        "ru": "Налоговые агенты: налог с оборота ИП и самозанятых",
+        "en": "Tax agents: turnover tax for entrepreneurs and the self-employed",
+        "zh": "扣缴义务人：个体经营者及自雇人员的营业额税"
+      },
+      "note": {
+        "uz": "Faqat agent deb e’tirof etilgan şaxslar: qonunda belgilangan daromadlar böyiça ötgan oy hisobotini taqdim etiş va AOSni tölaş. Soliq kodeksi: 465, 470.",
+        "ru": "Только для признанных налоговых агентов: отчёт и уплата за предыдущий месяц по доходам, указанным в законе. НК: 465, 470.",
+        "en": "Designated tax agents file and pay for previous-month income covered by the statutory withholding rules. Tax Code: 465, 470.",
+        "zh": "仅适用于依法认定的扣缴义务人，申报并缴纳法定范围内上月所得对应的营业额税。 《税法典》：465, 470。"
+      },
+      "type": "hisobot_tolov",
+      "id": "turnover-agent-2026-10-15"
+    },
+    {
+      "date": "2026-10-15",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Foyda soliği bönagi böyiça ma’lumotnoma",
+        "ru": "Справка об авансах по налогу на прибыль",
+        "en": "Corporate profit tax: advance estimate",
+        "zh": "企业利润税：预缴税额说明"
+      },
+      "note": {
+        "uz": "Tegişli tölovçi IV çorakda kutilayotgan foyda asosida oylik bönak summasi böyiça ma’lumotnoma taqdim etişi mumkin. Bu huquq, majburiyat emas. Soliq kodeksi: 340.",
+        "ru": "Соответствующие плательщики вправе подать справку о ежемесячных авансах исходя из ожидаемой прибыли IV квартала. Это не обязанность. НК: 340.",
+        "en": "Eligible taxpayers may submit an estimate of monthly advances based on expected fourth-quarter profit. This is optional. Tax Code: 340.",
+        "zh": "适用纳税人可按第四季度预计利润提交月度预缴额说明，并非强制义务。 《税法典》：340。"
+      },
+      "type": "ariza",
+      "id": "profit-cert-2026-10-15"
+    },
+    {
+      "date": "2026-10-15",
+      "source": "https://lex.uz/uz/acts/-7231786",
+      "title": {
+        "uz": "ŞJBPH: xodimlar reyestri va badallar",
+        "ru": "ИНПС: реестр работников и взносы",
+        "en": "Individual pension accounts: employee registers and contributions",
+        "zh": "个人养老金账户：员工名册及缴费"
+      },
+      "note": {
+        "uz": "Oylik tartibdagi iş beruvçi xodimlar reyestrini Xalq bankiga yuboradi va tegişli majburiy badallarni ötkazadi. Badalni tölaşning 3577-son nizomdagi tartibi saqlanadi.",
+        "ru": "Работодатели с ежемесячной отчётностью передают реестр работников в Xalq Bank и перечисляют применимые обязательные взносы. Порядок уплаты установлен Положением № 3577.",
+        "en": "Employers subject to monthly reporting send employee registers to Xalq Bank and remit applicable mandatory contributions. Regulation No. 3577 sets the payment rules.",
+        "zh": "负有月度申报义务的雇主向人民银行提交员工名册并划缴适用的强制供款；缴款规则参见第3577号条例。"
+      },
+      "type": "hisobot_tolov",
+      "id": "pension-register-2026-10-15"
+    },
+    {
+      "date": "2026-10-15",
+      "source": "https://lex.uz/uz/acts/-4603329",
+      "title": {
+        "uz": "AOS: fiskal çekdagi texnik xatoni tuzatiş",
+        "ru": "Налог с оборота: исправление технической ошибки чека",
+        "en": "Turnover tax: correcting technical receipt errors",
+        "zh": "营业额税：更正财政收据技术错误"
+      },
+      "note": {
+        "uz": "Shu soliq rejimidagi korxonalar teg ishli fiskal çek tafovutlarini xato aniqlangan davr hisoboti muddatigaça tuzatişi mumkin. Soliq kodeksining 257-moddasidagi istisnolarni tekşiring.",
+        "ru": "Для плательщиков в этом режиме: исправление допустимых расхождений до срока отчёта за период их обнаружения. Учитывайте исключения ст. 257 НК.",
+        "en": "Taxpayers in this regime may correct eligible discrepancies by the filing deadline for the period when discovered. Check Tax Code Article 257 exceptions.",
+        "zh": "该税制纳税人可在发现差异所属期间的申报期限前，更正符合条件的差异。请核对《税法典》第257条的例外。"
+      },
+      "type": "boshqa",
+      "id": "fiscal-aos-2026-10-15"
+    },
+    {
+      "date": "2026-10-15",
+      "source": "https://gov.uz/oz/soliq/news/view/232809",
+      "title": {
+        "uz": "Jismoniy şaxslar: mol-mulk va yer soliqlari",
+        "ru": "Физлица: налог на имущество и землю",
+        "en": "Individuals: property and land taxes",
+        "zh": "个人：财产税和土地税"
+      },
+      "note": {
+        "uz": "Jismoniy şaxslar uçun yillik mol-mulk va yer soliğining ikkinçi teng qismi. Miqdorni soliq xabarnomasidan tekşiring.",
+        "ru": "Вторая половина годового налога на имущество и землю физлиц. Сверьте сумму с налоговым уведомлением.",
+        "en": "Second half of annual property and land tax for individuals. Check the amount in your tax notice.",
+        "zh": "个人年度财产税和土地税的第二期等额付款。税额请以税务通知为准。"
+      },
+      "type": "tolov",
+      "id": "personal-property-land-2026-10-15"
+    },
+    {
+      "date": "2026-10-20",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "QQS: hisobot va tölov",
+        "ru": "НДС: отчётность и уплата",
+        "en": "VAT: filing and payment",
+        "zh": "增值税：申报与缴纳"
+      },
+      "note": {
+        "uz": "Umumiy tartibdagi QQS tölovçilari ötgan oy uçun hisobot va tölovni bajaradi. Maxsus tartiblarning muddatini alohida tekşiring. Soliq kodeksi: 273.",
+        "ru": "Отчёт и уплата за предыдущий месяц по общим правилам. Для специальных режимов проверьте отдельные сроки. НК: 273.",
+        "en": "Standard VAT taxpayers file and pay for the previous month. Check separate rules for special regimes. Tax Code: 273.",
+        "zh": "按一般规定申报并缴纳上月增值税。特殊制度期限请另行核对。 《税法典》：273。"
+      },
+      "type": "hisobot_tolov",
+      "id": "vat-2026-10-20"
+    },
+    {
+      "date": "2026-10-20",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "QQS tölovçi soliq agentlari: hisobot va tölov",
+        "ru": "Налоговые агенты — плательщики НДС: отчёт и уплата",
+        "en": "VAT-registered tax agents: filing and payment",
+        "zh": "已登记增值税的扣缴义务人：申报与缴纳"
+      },
+      "note": {
+        "uz": "Çet ellik şaxsdan tegişli xarid yoki davlat mulkiga oid ayrim operatsiyalar böyiça. QQS tölovçisi bölmagan agentlar uçun alohida tartib bor. Soliq kodeksi: 255, 256, 273.",
+        "ru": "По соответствующим покупкам у иностранных лиц или отдельным операциям с госимуществом. Для агентов, не являющихся плательщиками НДС, действуют отдельные правила. НК: 255, 256, 273.",
+        "en": "For qualifying purchases from foreign persons or certain state-property transactions. Separate rules apply to agents not registered for VAT. Tax Code: 255, 256, 273.",
+        "zh": "适用于向境外主体进行的相关采购或某些国有财产交易。未登记增值税的扣缴义务人另有规定。 《税法典》：255, 256, 273。"
+      },
+      "type": "hisobot_tolov",
+      "id": "vat-agent-2026-10-20"
+    },
+    {
+      "date": "2026-10-20",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Dividend, foiz va norezident daromadi: hisobot",
+        "ru": "Дивиденды, проценты и доходы нерезидентов: отчётность",
+        "en": "Dividends, interest and non-resident income: filing",
+        "zh": "股息、利息及非居民所得：申报"
+      },
+      "note": {
+        "uz": "Ötgan oyda dividend yoki foiz hisoblangan, yoxud norezidentga tegişli daromad tölangan bölsa, soliq agenti tegişli hisobotni taqdim etadi. Soliq kodeksi: 345(5), 355(1).",
+        "ru": "Налоговый агент отчитывается, если за предыдущий месяц начислены дивиденды или проценты либо выплачены соответствующие доходы нерезидентам. НК: 345(5), 355(1).",
+        "en": "Tax agents file if dividends or interest were accrued or relevant non-resident income was paid in the previous month. Tax Code: 345(5), 355(1).",
+        "zh": "上月如计提股息或利息，或向非居民支付相关所得，扣缴义务人须提交相应申报。 《税法典》：345(5), 355(1)。"
+      },
+      "type": "hisobot",
+      "id": "withholding-2026-10-20"
+    },
+    {
+      "date": "2026-10-20",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Yer qa’ridan foydalanganlik soliği",
+        "ru": "Налог за пользование недрами",
+        "en": "Subsoil-use tax: filing and payment",
+        "zh": "地下资源使用税：申报与缴纳"
+      },
+      "note": {
+        "uz": "Teg işli oylik hisobot topshiruvçi qazib oluvchilar ötgan oy hisob-kitobini taqdim etadi va soliqni tölaydi. Soliq kodeksi: 454.",
+        "ru": "Обязанные отчитываться ежемесячно добывающие организации представляют расчёт и платят налог за предыдущий месяц. НК: 454.",
+        "en": "Extractive businesses subject to monthly reporting file and pay for the previous month. Tax Code: 454.",
+        "zh": "负有按月申报义务的采掘企业提交上月税款计算表并缴纳税款。 《税法典》：454。"
+      },
+      "type": "hisobot_tolov",
+      "id": "subsoil-2026-10-20"
+    },
+    {
+      "date": "2026-10-20",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Suv soliği: oylik bönak",
+        "ru": "Водный налог: ежемесячный аванс",
+        "en": "Water-use tax: monthly advance",
+        "zh": "水资源使用税：月度预缴"
+      },
+      "note": {
+        "uz": "AOSdan taşqari, yillik suv soliği 200 BHMdan ortiq bölgan va bönak töloviga majbur yuridik şaxslar uçun yillik summaning 1/12 qismi. Soliq kodeksi: 448.",
+        "ru": "1/12 годовой суммы для организаций вне налога с оборота, которые обязаны платить авансы и чей годовой водный налог превышает 200 БРВ. НК: 448.",
+        "en": "1/12 of the annual amount for legal entities outside the turnover-tax regime that owe advances and whose annual water-use tax exceeds 200 BCU. Tax Code: 448.",
+        "zh": "不适用营业额税、依法应预缴且年度水资源税超过200个基本计算单位的法人，缴纳年度税额的十二分之一。 《税法典》：448。"
+      },
+      "type": "tolov",
+      "id": "water-month-2026-10-20"
+    },
+    {
+      "date": "2026-10-20",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Foyda soliği: çorak hisoboti va tölovi",
+        "ru": "Налог на прибыль: квартальный отчёт и платёж",
+        "en": "Corporate profit tax: quarterly filing and payment",
+        "zh": "企业利润税：季度申报与缴纳"
+      },
+      "note": {
+        "uz": "Tegişli foyda soliği tölovçilari 2026-yilning III çoragi yakuni böyiça hisobot va tölovni bajaradi. Soliq kodeksi: 339, 340.",
+        "ru": "Соответствующие плательщики отчитываются и платят по итогам III квартала 2026 года. НК: 339, 340.",
+        "en": "Applicable taxpayers file and pay for the third-quarter reporting period of 2026. Tax Code: 339, 340.",
+        "zh": "适用纳税人就2026年第三季度报告期进行申报和缴纳。 《税法典》：339, 340。"
+      },
+      "type": "hisobot_tolov",
+      "id": "profit-quarter-2026-10-20"
+    },
+    {
+      "date": "2026-10-20",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Çet el kompaniyalari: elektron xizmatlar QQS",
+        "ru": "Иностранные компании: НДС на электронные услуги",
+        "en": "Foreign companies: VAT on digital services",
+        "zh": "外国企业：电子服务增值税"
+      },
+      "note": {
+        "uz": "Özbekiston jismoniy şaxslariga elektron xizmat körsatadigan tegişli çet el yuridik şaxslari III çorak QQS hisobotini topshiradi va tölaydi. Soliq kodeksi: 281.",
+        "ru": "Соответствующие иностранные организации, оказывающие электронные услуги физлицам в Узбекистане, отчитываются и уплачивают НДС за III квартал. НК: 281.",
+        "en": "Applicable foreign legal entities supplying electronic services to individuals in Uzbekistan file and pay third-quarter VAT. Tax Code: 281.",
+        "zh": "向乌兹别克斯坦个人提供电子服务的适用境外法人，申报并缴纳第三季度增值税。 《税法典》：281。"
+      },
+      "type": "hisobot_tolov",
+      "id": "foreign-digital-vat-2026-10-20"
+    },
+    {
+      "date": "2026-10-20",
+      "source": "https://lex.uz/uz/acts/-4603329",
+      "title": {
+        "uz": "QQS: fiskal çekdagi texnik xatoni tuzatiş",
+        "ru": "НДС: исправление технической ошибки чека",
+        "en": "VAT: correcting technical receipt errors",
+        "zh": "增值税：更正财政收据技术错误"
+      },
+      "note": {
+        "uz": "Shu soliq rejimidagi korxonalar teg ishli fiskal çek tafovutlarini xato aniqlangan davr hisoboti muddatigaça tuzatişi mumkin. Soliq kodeksining 257-moddasidagi istisnolarni tekşiring.",
+        "ru": "Для плательщиков в этом режиме: исправление допустимых расхождений до срока отчёта за период их обнаружения. Учитывайте исключения ст. 257 НК.",
+        "en": "Taxpayers in this regime may correct eligible discrepancies by the filing deadline for the period when discovered. Check Tax Code Article 257 exceptions.",
+        "zh": "该税制纳税人可在发现差异所属期间的申报期限前，更正符合条件的差异。请核对《税法典》第257条的例外。"
+      },
+      "type": "boshqa",
+      "id": "fiscal-qqs-2026-10-20"
+    },
+    {
+      "date": "2026-10-20",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Maxsus renta soliği: III çorak",
+        "ru": "Специальный рентный налог: III квартал",
+        "en": "Special rent tax: third quarter",
+        "zh": "特别资源租金税：第三季度"
+      },
+      "note": {
+        "uz": "Maxsus renta soliği tatbiq etiladigan qazib oluvchilar III çorak uçun hisobot va tölovni bajaradi (Soliq kodeksi 454⁷-modda).",
+        "ru": "Добывающие организации, подпадающие под специальный рентный налог, отчитываются и платят за III квартал (ст. 454⁷ НК).",
+        "en": "Extractive companies subject to special rent tax file and pay for the third quarter (Tax Code Article 454⁷).",
+        "zh": "适用特别资源租金税的采掘企业申报并缴纳第三季度税款（《税法典》第454⁷条）。"
+      },
+      "type": "hisobot_tolov",
+      "id": "special-rent-tax-2026-10-20"
+    },
+    {
+      "date": "2026-10-23",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Foyda soliği: oylik bönak",
+        "ru": "Налог на прибыль: ежемесячный аванс",
+        "en": "Corporate profit tax: monthly advance",
+        "zh": "企业利润税：月度预缴"
+      },
+      "note": {
+        "uz": "Oldingi soliq davridagi tuzatilgan jami daromadi 20 mlrd sömdan ortiq tölovçilar uçun. Joriy davrda chegaradan ötganlar uçun 340-moddaning alohida tartibini tekşiring. Soliq kodeksi: 340.",
+        "ru": "Для плательщиков со скорректированным совокупным доходом за прошлый налоговый период свыше 20 млрд сумов. Для превысивших порог в текущем периоде действуют отдельные правила ст. 340. НК: 340.",
+        "en": "For taxpayers with adjusted aggregate income above UZS 20 billion in the previous tax period. See Article 340 for taxpayers that cross the threshold in the current period. Tax Code: 340.",
+        "zh": "适用于上一纳税期经调整的总收入超过200亿苏姆的纳税人。本期超过门槛的，另行核对第340条。 《税法典》：340。"
+      },
+      "type": "tolov",
+      "id": "profit-month-2026-10-23"
+    },
+    {
+      "date": "2026-11-05",
+      "source": "https://gov.uz/oz/soliq/news/view/250881",
+      "title": {
+        "uz": "Banklar: norezident daromadidan soliq",
+        "ru": "Банки: налог с доходов нерезидентов",
+        "en": "Banks: non-resident withholding payment",
+        "zh": "银行：缴纳非居民所得预扣税"
+      },
+      "note": {
+        "uz": "Ötgan oyda bank tölab bergan norezident daromadidan uşlab qolingan soliq. Dividend va foizlar mustasno. Soliq kodeksi: 355(2).",
+        "ru": "Уплата налога, удержанного банком с доходов нерезидентов, выплаченных за предыдущий месяц, кроме дивидендов и процентов. НК: 355(2).",
+        "en": "Banks remit tax withheld on non-resident income paid in the previous month, excluding dividends and interest. Tax Code: 355(2).",
+        "zh": "缴纳银行上月向非居民支付所得时扣缴的税款，不含股息及利息。 《税法典》：355(2)。"
+      },
+      "type": "tolov",
+      "id": "bank-2026-11-05"
+    },
+    {
+      "date": "2026-11-06",
+      "source": "https://gov.uz/oz/soliq/news/view/250881",
+      "title": {
+        "uz": "Natura şaklidagi daromaddan JŞDS",
+        "ru": "НДФЛ с дохода в натуральной форме",
+        "en": "Income tax on payments in kind",
+        "zh": "实物收入个人所得税"
+      },
+      "note": {
+        "uz": "Ötgan oyda natura şaklida daromad bergan soliq agentlari uçun. Tegişli jamğarib boriladigan pensiya badalini ham tekşiring. Soliq kodeksi: 390(2).",
+        "ru": "Для налоговых агентов, выплачивавших доход в натуральной форме в предыдущем месяце. Проверьте применимый взнос на накопительную пенсию. НК: 390(2).",
+        "en": "For agents who provided income in kind in the previous month. Check any applicable individual pension contribution. Tax Code: 390(2).",
+        "zh": "适用于上月以实物形式支付收入的扣缴义务人。另请核对适用的个人养老金缴费。 《税法典》：390(2)。"
+      },
+      "type": "tolov",
+      "id": "in-kind-2026-11-06"
+    },
+    {
+      "date": "2026-11-09",
+      "source": "https://gov.uz/oz/soliq/news/view/250881",
+      "title": {
+        "uz": "Alkogol va ayrim mahsulotlar savdosi yiğimi",
+        "ru": "Сбор за право продажи алкоголя и отдельных товаров",
+        "en": "Alcohol and selected products: sales levy",
+        "zh": "酒类及特定商品销售费"
+      },
+      "note": {
+        "uz": "Alkogol savdosi yoki pivo, pivo içimliklari va tamaki mahsulotlari çakana savdosi uçun tegişli oylik yiğim. Soliq kodeksi: 460(6).",
+        "ru": "Ежемесячный сбор за продажу алкоголя либо розничную продажу пива, пивных напитков и табачных изделий при наличии обязанности. НК: 460(6).",
+        "en": "Monthly levy where applicable for alcohol sales or retail sales of beer, beer-based beverages and tobacco products. Tax Code: 460(6).",
+        "zh": "适用的经营者缴纳酒类销售或啤酒、啤酒饮料及烟草制品零售的月度费用。 《税法典》：460(6)。"
+      },
+      "type": "tolov",
+      "id": "licensed-2026-11-09"
+    },
+    {
+      "date": "2026-11-10",
+      "source": "https://gov.uz/oz/soliq/news/view/250881",
+      "title": {
+        "uz": "Aksiz soliği: hisobot va tölov",
+        "ru": "Акциз: отчётность и уплата",
+        "en": "Excise tax: filing and payment",
+        "zh": "消费税：申报与缴纳"
+      },
+      "note": {
+        "uz": "Oylik tartibdagi aksiz tölovçilari ötgan oy hisob-kitobini taqdim etadi va soliqni tölaydi. Soliq kodeksi: 292, 293.",
+        "ru": "Плательщики с ежемесячной отчётностью представляют расчёт за предыдущий месяц и уплачивают налог. НК: 292, 293.",
+        "en": "Monthly excise taxpayers file the calculation and pay the tax for the previous month. Tax Code: 292, 293.",
+        "zh": "按月申报的纳税人提交上月消费税计算表并缴纳税款。 《税法典》：292, 293。"
+      },
+      "type": "hisobot_tolov",
+      "id": "excise-2026-11-10"
+    },
+    {
+      "date": "2026-11-10",
+      "source": "https://gov.uz/oz/soliq/news/view/250881",
+      "title": {
+        "uz": "Mol-mulk va yer soliqlari: oylik tölov",
+        "ru": "Налог на имущество и землю: ежемесячный платёж",
+        "en": "Property and land taxes: monthly payment",
+        "zh": "财产税和土地税：月度缴款"
+      },
+      "note": {
+        "uz": "AOS tölovçileri bölmagan, tegişli mol-mulk yoki qişloq xöjaligiga möljallanmagan yer soliğini tölovçi korxonalar uçun, har biri yillik summaning 1/12 qismi. Soliq kodeksi: 417(6), 432(1).",
+        "ru": "Для организаций не на налоге с оборота при наличии соответствующего объекта: по 1/12 годовой суммы налога на имущество или земли несельскохозяйственного назначения. НК: 417(6), 432(1).",
+        "en": "Where applicable, businesses outside the turnover-tax regime pay 1/12 of their annual property or non-agricultural land tax. Tax Code: 417(6), 432(1).",
+        "zh": "不适用营业额税的相关企业，缴纳年度财产税或非农业用地税的十二分之一。 《税法典》：417(6), 432(1)。"
+      },
+      "type": "tolov",
+      "id": "property-land-2026-11-10"
+    },
+    {
+      "date": "2026-11-16",
+      "source": "https://gov.uz/oz/soliq/news/view/248208",
+      "title": {
+        "uz": "JŞDS va ijtimoiy soliq: oylik muddat",
+        "ru": "НДФЛ и социальный налог: ежемесячный срок",
+        "en": "Payroll income and social tax: monthly deadline",
+        "zh": "工资个人所得税及社会税：月度期限"
+      },
+      "note": {
+        "uz": "Ötgan oy uçun JŞDS ma’lumotlari hamda ijtimoiy soliq hisoboti va tölovi. JŞDSni tölaş daromad tölashga bağliq va hisobot muddatidan keçikmasligi kerak. 15-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 389, 390, 407.",
+        "ru": "Сведения по НДФЛ и отчёт с уплатой социального налога за предыдущий месяц. НДФЛ перечисляют при выплате дохода, не позднее срока отчёта. Срок перенесён с нерабочего 15-го числа. НК: 389, 390, 407.",
+        "en": "Submit personal income tax information and file and pay social tax for the previous month. Withheld income tax is remitted on payment of income, no later than the filing deadline. Moved because the 15th falls on a non-working day. Tax Code: 389, 390, 407.",
+        "zh": "提交上月个人所得税资料，并申报缴纳社会税。预扣个人所得税应在支付收入时缴纳，不晚于申报期限。 因原定15日为非工作日，期限已顺延。 《税法典》：389, 390, 407。"
+      },
+      "type": "hisobot_tolov",
+      "id": "payroll-2026-11-16"
+    },
+    {
+      "date": "2026-11-16",
+      "source": "https://gov.uz/oz/soliq/news/view/248208",
+      "title": {
+        "uz": "AOS: hisobot va tölov",
+        "ru": "Налог с оборота: отчётность и уплата",
+        "en": "Turnover tax: filing and payment",
+        "zh": "营业额税：申报与缴纳"
+      },
+      "note": {
+        "uz": "Oylik tartibdagi aylanmadan olinadigan soliq tölovçilari ötgan oy hisobotini taqdim etadi va soliqni tölaydi. 15-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 470.",
+        "ru": "Плательщики с ежемесячной отчётностью сдают отчёт и уплачивают налог за предыдущий месяц. Срок перенесён с нерабочего 15-го числа. НК: 470.",
+        "en": "Taxpayers on monthly reporting file and pay the previous month’s turnover tax. Moved because the 15th falls on a non-working day. Tax Code: 470.",
+        "zh": "按月申报的纳税人申报并缴纳上月营业额税。 因原定15日为非工作日，期限已顺延。 《税法典》：470。"
+      },
+      "type": "hisobot_tolov",
+      "id": "turnover-2026-11-16"
+    },
+    {
+      "date": "2026-11-16",
+      "source": "https://gov.uz/oz/soliq/news/view/248208",
+      "title": {
+        "uz": "Soliq agentlari: YaTT va özini özi band qilganlar AOSi",
+        "ru": "Налоговые агенты: налог с оборота ИП и самозанятых",
+        "en": "Tax agents: turnover tax for entrepreneurs and the self-employed",
+        "zh": "扣缴义务人：个体经营者及自雇人员的营业额税"
+      },
+      "note": {
+        "uz": "Faqat agent deb e’tirof etilgan şaxslar: qonunda belgilangan daromadlar böyiça ötgan oy hisobotini taqdim etiş va AOSni tölaş. 15-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 465, 470.",
+        "ru": "Только для признанных налоговых агентов: отчёт и уплата за предыдущий месяц по доходам, указанным в законе. Срок перенесён с нерабочего 15-го числа. НК: 465, 470.",
+        "en": "Designated tax agents file and pay for previous-month income covered by the statutory withholding rules. Moved because the 15th falls on a non-working day. Tax Code: 465, 470.",
+        "zh": "仅适用于依法认定的扣缴义务人，申报并缴纳法定范围内上月所得对应的营业额税。 因原定15日为非工作日，期限已顺延。 《税法典》：465, 470。"
+      },
+      "type": "hisobot_tolov",
+      "id": "turnover-agent-2026-11-16"
+    },
+    {
+      "date": "2026-11-16",
+      "source": "https://lex.uz/uz/acts/-7231786",
+      "title": {
+        "uz": "ŞJBPH: xodimlar reyestri va badallar",
+        "ru": "ИНПС: реестр работников и взносы",
+        "en": "Individual pension accounts: employee registers and contributions",
+        "zh": "个人养老金账户：员工名册及缴费"
+      },
+      "note": {
+        "uz": "Oylik tartibdagi iş beruvçi xodimlar reyestrini Xalq bankiga yuboradi va tegişli majburiy badallarni ötkazadi. Badalni tölaşning 3577-son nizomdagi tartibi saqlanadi.",
+        "ru": "Работодатели с ежемесячной отчётностью передают реестр работников в Xalq Bank и перечисляют применимые обязательные взносы. Порядок уплаты установлен Положением № 3577.",
+        "en": "Employers subject to monthly reporting send employee registers to Xalq Bank and remit applicable mandatory contributions. Regulation No. 3577 sets the payment rules.",
+        "zh": "负有月度申报义务的雇主向人民银行提交员工名册并划缴适用的强制供款；缴款规则参见第3577号条例。"
+      },
+      "type": "hisobot_tolov",
+      "id": "pension-register-2026-11-16"
+    },
+    {
+      "date": "2026-11-16",
+      "source": "https://lex.uz/uz/acts/-4603329",
+      "title": {
+        "uz": "AOS: fiskal çekdagi texnik xatoni tuzatiş",
+        "ru": "Налог с оборота: исправление технической ошибки чека",
+        "en": "Turnover tax: correcting technical receipt errors",
+        "zh": "营业额税：更正财政收据技术错误"
+      },
+      "note": {
+        "uz": "Shu soliq rejimidagi korxonalar teg ishli fiskal çek tafovutlarini xato aniqlangan davr hisoboti muddatigaça tuzatişi mumkin. Soliq kodeksining 257-moddasidagi istisnolarni tekşiring.",
+        "ru": "Для плательщиков в этом режиме: исправление допустимых расхождений до срока отчёта за период их обнаружения. Учитывайте исключения ст. 257 НК.",
+        "en": "Taxpayers in this regime may correct eligible discrepancies by the filing deadline for the period when discovered. Check Tax Code Article 257 exceptions.",
+        "zh": "该税制纳税人可在发现差异所属期间的申报期限前，更正符合条件的差异。请核对《税法典》第257条的例外。"
+      },
+      "type": "boshqa",
+      "id": "fiscal-aos-2026-11-16"
+    },
+    {
+      "date": "2026-11-20",
+      "source": "https://gov.uz/oz/soliq/news/view/250386",
+      "title": {
+        "uz": "QQS: hisobot va tölov",
+        "ru": "НДС: отчётность и уплата",
+        "en": "VAT: filing and payment",
+        "zh": "增值税：申报与缴纳"
+      },
+      "note": {
+        "uz": "Umumiy tartibdagi QQS tölovçilari ötgan oy uçun hisobot va tölovni bajaradi. Maxsus tartiblarning muddatini alohida tekşiring. Soliq kodeksi: 273.",
+        "ru": "Отчёт и уплата за предыдущий месяц по общим правилам. Для специальных режимов проверьте отдельные сроки. НК: 273.",
+        "en": "Standard VAT taxpayers file and pay for the previous month. Check separate rules for special regimes. Tax Code: 273.",
+        "zh": "按一般规定申报并缴纳上月增值税。特殊制度期限请另行核对。 《税法典》：273。"
+      },
+      "type": "hisobot_tolov",
+      "id": "vat-2026-11-20"
+    },
+    {
+      "date": "2026-11-20",
+      "source": "https://gov.uz/oz/soliq/news/view/250386",
+      "title": {
+        "uz": "Dividend, foiz va norezident daromadi: hisobot",
+        "ru": "Дивиденды, проценты и доходы нерезидентов: отчётность",
+        "en": "Dividends, interest and non-resident income: filing",
+        "zh": "股息、利息及非居民所得：申报"
+      },
+      "note": {
+        "uz": "Ötgan oyda dividend yoki foiz hisoblangan, yoxud norezidentga tegişli daromad tölangan bölsa, soliq agenti tegişli hisobotni taqdim etadi. Soliq kodeksi: 345(5), 355(1).",
+        "ru": "Налоговый агент отчитывается, если за предыдущий месяц начислены дивиденды или проценты либо выплачены соответствующие доходы нерезидентам. НК: 345(5), 355(1).",
+        "en": "Tax agents file if dividends or interest were accrued or relevant non-resident income was paid in the previous month. Tax Code: 345(5), 355(1).",
+        "zh": "上月如计提股息或利息，或向非居民支付相关所得，扣缴义务人须提交相应申报。 《税法典》：345(5), 355(1)。"
+      },
+      "type": "hisobot",
+      "id": "withholding-2026-11-20"
+    },
+    {
+      "date": "2026-11-20",
+      "source": "https://gov.uz/oz/soliq/news/view/250386",
+      "title": {
+        "uz": "Yer qa’ridan foydalanganlik soliği",
+        "ru": "Налог за пользование недрами",
+        "en": "Subsoil-use tax: filing and payment",
+        "zh": "地下资源使用税：申报与缴纳"
+      },
+      "note": {
+        "uz": "Teg işli oylik hisobot topshiruvçi qazib oluvchilar ötgan oy hisob-kitobini taqdim etadi va soliqni tölaydi. Soliq kodeksi: 454.",
+        "ru": "Обязанные отчитываться ежемесячно добывающие организации представляют расчёт и платят налог за предыдущий месяц. НК: 454.",
+        "en": "Extractive businesses subject to monthly reporting file and pay for the previous month. Tax Code: 454.",
+        "zh": "负有按月申报义务的采掘企业提交上月税款计算表并缴纳税款。 《税法典》：454。"
+      },
+      "type": "hisobot_tolov",
+      "id": "subsoil-2026-11-20"
+    },
+    {
+      "date": "2026-11-20",
+      "source": "https://gov.uz/oz/soliq/news/view/250386",
+      "title": {
+        "uz": "Suv soliği: oylik bönak",
+        "ru": "Водный налог: ежемесячный аванс",
+        "en": "Water-use tax: monthly advance",
+        "zh": "水资源使用税：月度预缴"
+      },
+      "note": {
+        "uz": "AOSdan taşqari, yillik suv soliği 200 BHMdan ortiq bölgan va bönak töloviga majbur yuridik şaxslar uçun yillik summaning 1/12 qismi. Soliq kodeksi: 448.",
+        "ru": "1/12 годовой суммы для организаций вне налога с оборота, которые обязаны платить авансы и чей годовой водный налог превышает 200 БРВ. НК: 448.",
+        "en": "1/12 of the annual amount for legal entities outside the turnover-tax regime that owe advances and whose annual water-use tax exceeds 200 BCU. Tax Code: 448.",
+        "zh": "不适用营业额税、依法应预缴且年度水资源税超过200个基本计算单位的法人，缴纳年度税额的十二分之一。 《税法典》：448。"
+      },
+      "type": "tolov",
+      "id": "water-month-2026-11-20"
+    },
+    {
+      "date": "2026-11-20",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "QQS tölovçi soliq agentlari: hisobot va tölov",
+        "ru": "Налоговые агенты — плательщики НДС: отчёт и уплата",
+        "en": "VAT-registered tax agents: filing and payment",
+        "zh": "已登记增值税的扣缴义务人：申报与缴纳"
+      },
+      "note": {
+        "uz": "Çet ellik şaxsdan tegişli xarid yoki davlat mulkiga oid ayrim operatsiyalar böyiça. QQS tölovçisi bölmagan agentlar uçun alohida tartib bor. Soliq kodeksi: 255, 256, 273.",
+        "ru": "По соответствующим покупкам у иностранных лиц или отдельным операциям с госимуществом. Для агентов, не являющихся плательщиками НДС, действуют отдельные правила. НК: 255, 256, 273.",
+        "en": "For qualifying purchases from foreign persons or certain state-property transactions. Separate rules apply to agents not registered for VAT. Tax Code: 255, 256, 273.",
+        "zh": "适用于向境外主体进行的相关采购或某些国有财产交易。未登记增值税的扣缴义务人另有规定。 《税法典》：255, 256, 273。"
+      },
+      "type": "hisobot_tolov",
+      "id": "vat-agent-2026-11-20"
+    },
+    {
+      "date": "2026-11-20",
+      "source": "https://lex.uz/uz/acts/-4603329",
+      "title": {
+        "uz": "QQS: fiskal çekdagi texnik xatoni tuzatiş",
+        "ru": "НДС: исправление технической ошибки чека",
+        "en": "VAT: correcting technical receipt errors",
+        "zh": "增值税：更正财政收据技术错误"
+      },
+      "note": {
+        "uz": "Shu soliq rejimidagi korxonalar teg ishli fiskal çek tafovutlarini xato aniqlangan davr hisoboti muddatigaça tuzatişi mumkin. Soliq kodeksining 257-moddasidagi istisnolarni tekşiring.",
+        "ru": "Для плательщиков в этом режиме: исправление допустимых расхождений до срока отчёта за период их обнаружения. Учитывайте исключения ст. 257 НК.",
+        "en": "Taxpayers in this regime may correct eligible discrepancies by the filing deadline for the period when discovered. Check Tax Code Article 257 exceptions.",
+        "zh": "该税制纳税人可在发现差异所属期间的申报期限前，更正符合条件的差异。请核对《税法典》第257条的例外。"
+      },
+      "type": "boshqa",
+      "id": "fiscal-qqs-2026-11-20"
+    },
+    {
+      "date": "2026-11-23",
+      "source": "https://gov.uz/oz/soliq/news/view/250881",
+      "title": {
+        "uz": "Foyda soliği: oylik bönak",
+        "ru": "Налог на прибыль: ежемесячный аванс",
+        "en": "Corporate profit tax: monthly advance",
+        "zh": "企业利润税：月度预缴"
+      },
+      "note": {
+        "uz": "Oldingi soliq davridagi tuzatilgan jami daromadi 20 mlrd sömdan ortiq tölovçilar uçun. Joriy davrda chegaradan ötganlar uçun 340-moddaning alohida tartibini tekşiring. Soliq kodeksi: 340.",
+        "ru": "Для плательщиков со скорректированным совокупным доходом за прошлый налоговый период свыше 20 млрд сумов. Для превысивших порог в текущем периоде действуют отдельные правила ст. 340. НК: 340.",
+        "en": "For taxpayers with adjusted aggregate income above UZS 20 billion in the previous tax period. See Article 340 for taxpayers that cross the threshold in the current period. Tax Code: 340.",
+        "zh": "适用于上一纳税期经调整的总收入超过200亿苏姆的纳税人。本期超过门槛的，另行核对第340条。 《税法典》：340。"
+      },
+      "type": "tolov",
+      "id": "profit-month-2026-11-23"
+    },
+    {
+      "date": "2026-11-30",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Qişloq xöjaligi yerlari: qolgan soliq",
+        "ru": "Сельхозземли: остаток земельного налога",
+        "en": "Agricultural land: remaining land tax",
+        "zh": "农业用地：缴纳土地税余额"
+      },
+      "note": {
+        "uz": "Yillik yer soliğining avvalgi 30 foiz tölovdan keyingi qoldiği tegişli yuridik şaxslar tomonidan tölab beriladi. Soliq kodeksi: 432(3).",
+        "ru": "Соответствующие организации уплачивают остаток годового налога после первого платежа в размере 30%. НК: 432(3).",
+        "en": "Applicable legal entities pay the annual balance after the initial 30% instalment. Tax Code: 432(3).",
+        "zh": "适用法人在首期缴纳30%后，缴清年度土地税余额。 《税法典》：432(3)。"
+      },
+      "type": "tolov",
+      "id": "agri-land-final-2026-11-30"
+    },
+    {
+      "date": "2026-12-07",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Banklar: norezident daromadidan soliq",
+        "ru": "Банки: налог с доходов нерезидентов",
+        "en": "Banks: non-resident withholding payment",
+        "zh": "银行：缴纳非居民所得预扣税"
+      },
+      "note": {
+        "uz": "Ötgan oyda bank tölab bergan norezident daromadidan uşlab qolingan soliq. Dividend va foizlar mustasno. 5-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 355(2).",
+        "ru": "Уплата налога, удержанного банком с доходов нерезидентов, выплаченных за предыдущий месяц, кроме дивидендов и процентов. Срок перенесён с нерабочего 5-го числа. НК: 355(2).",
+        "en": "Banks remit tax withheld on non-resident income paid in the previous month, excluding dividends and interest. Moved because the 5th falls on a non-working day. Tax Code: 355(2).",
+        "zh": "缴纳银行上月向非居民支付所得时扣缴的税款，不含股息及利息。 因原定5日为非工作日，期限已顺延。 《税法典》：355(2)。"
+      },
+      "type": "tolov",
+      "id": "bank-2026-12-07"
+    },
+    {
+      "date": "2026-12-07",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Natura şaklidagi daromaddan JŞDS",
+        "ru": "НДФЛ с дохода в натуральной форме",
+        "en": "Income tax on payments in kind",
+        "zh": "实物收入个人所得税"
+      },
+      "note": {
+        "uz": "Ötgan oyda natura şaklida daromad bergan soliq agentlari uçun. Tegişli jamğarib boriladigan pensiya badalini ham tekşiring. Soliq kodeksi: 390(2).",
+        "ru": "Для налоговых агентов, выплачивавших доход в натуральной форме в предыдущем месяце. Проверьте применимый взнос на накопительную пенсию. НК: 390(2).",
+        "en": "For agents who provided income in kind in the previous month. Check any applicable individual pension contribution. Tax Code: 390(2).",
+        "zh": "适用于上月以实物形式支付收入的扣缴义务人。另请核对适用的个人养老金缴费。 《税法典》：390(2)。"
+      },
+      "type": "tolov",
+      "id": "in-kind-2026-12-07"
+    },
+    {
+      "date": "2026-12-09",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Alkogol va ayrim mahsulotlar savdosi yiğimi",
+        "ru": "Сбор за право продажи алкоголя и отдельных товаров",
+        "en": "Alcohol and selected products: sales levy",
+        "zh": "酒类及特定商品销售费"
+      },
+      "note": {
+        "uz": "Alkogol savdosi yoki pivo, pivo içimliklari va tamaki mahsulotlari çakana savdosi uçun tegişli oylik yiğim. Soliq kodeksi: 460(6).",
+        "ru": "Ежемесячный сбор за продажу алкоголя либо розничную продажу пива, пивных напитков и табачных изделий при наличии обязанности. НК: 460(6).",
+        "en": "Monthly levy where applicable for alcohol sales or retail sales of beer, beer-based beverages and tobacco products. Tax Code: 460(6).",
+        "zh": "适用的经营者缴纳酒类销售或啤酒、啤酒饮料及烟草制品零售的月度费用。 《税法典》：460(6)。"
+      },
+      "type": "tolov",
+      "id": "licensed-2026-12-09"
+    },
+    {
+      "date": "2026-12-10",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Aksiz soliği: hisobot va tölov",
+        "ru": "Акциз: отчётность и уплата",
+        "en": "Excise tax: filing and payment",
+        "zh": "消费税：申报与缴纳"
+      },
+      "note": {
+        "uz": "Oylik tartibdagi aksiz tölovçilari ötgan oy hisob-kitobini taqdim etadi va soliqni tölaydi. Soliq kodeksi: 292, 293.",
+        "ru": "Плательщики с ежемесячной отчётностью представляют расчёт за предыдущий месяц и уплачивают налог. НК: 292, 293.",
+        "en": "Monthly excise taxpayers file the calculation and pay the tax for the previous month. Tax Code: 292, 293.",
+        "zh": "按月申报的纳税人提交上月消费税计算表并缴纳税款。 《税法典》：292, 293。"
+      },
+      "type": "hisobot_tolov",
+      "id": "excise-2026-12-10"
+    },
+    {
+      "date": "2026-12-10",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Mol-mulk va yer soliqlari: oylik tölov",
+        "ru": "Налог на имущество и землю: ежемесячный платёж",
+        "en": "Property and land taxes: monthly payment",
+        "zh": "财产税和土地税：月度缴款"
+      },
+      "note": {
+        "uz": "AOS tölovçileri bölmagan, tegişli mol-mulk yoki qişloq xöjaligiga möljallanmagan yer soliğini tölovçi korxonalar uçun, har biri yillik summaning 1/12 qismi. Soliq kodeksi: 417(6), 432(1).",
+        "ru": "Для организаций не на налоге с оборота при наличии соответствующего объекта: по 1/12 годовой суммы налога на имущество или земли несельскохозяйственного назначения. НК: 417(6), 432(1).",
+        "en": "Where applicable, businesses outside the turnover-tax regime pay 1/12 of their annual property or non-agricultural land tax. Tax Code: 417(6), 432(1).",
+        "zh": "不适用营业额税的相关企业，缴纳年度财产税或非农业用地税的十二分之一。 《税法典》：417(6), 432(1)。"
+      },
+      "type": "tolov",
+      "id": "property-land-2026-12-10"
+    },
+    {
+      "date": "2026-12-12",
+      "source": "https://lex.uz/uz/docs/-7938920",
+      "title": {
+        "uz": "Yil oxiri: dam oliş kunlari özgaradi",
+        "ru": "Конец года: перенос выходного",
+        "en": "Year-end working-day change",
+        "zh": "年末工作日调整"
+      },
+      "note": {
+        "uz": "Beş kunlik iş haftasida 12-dekabr iş kuni. 31-dekabr beş va olti kunlik ish tartibida dam oliş kuni. Maxsus soliq muddatlarining avtomatik uzayişiga tayanmang.",
+        "ru": "При пятидневке 12 декабря — рабочий день. 31 декабря — выходной при пяти- и шестидневке. Не рассчитывайте на автоматический перенос специальных налоговых сроков.",
+        "en": "12 December is a working day on a five-day schedule. 31 December is non-working on both five- and six-day schedules. Do not assume special tax deadlines are automatically extended.",
+        "zh": "五天工作制下12月12日为工作日；五天及六天工作制下12月31日均为非工作日。请勿假定特殊税务期限自动顺延。"
+      },
+      "type": "boshqa",
+      "id": "holiday-adjustment-2026-12-12"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Qişloq xöjaligida suv soliği: qolgan tölov",
+        "ru": "Водный налог в сельском хозяйстве: остаток платежа",
+        "en": "Agricultural water-use tax: remaining payment",
+        "zh": "农业用水税：缴纳余额"
+      },
+      "note": {
+        "uz": "Qişloq xöjaligi korxonalari yillik suv soliği qoldiğini 15-dekabrga qadar tölaydi; bu hisobot muddatidan alohida. Soliq kodeksi: 448.",
+        "ru": "Сельхозпредприятия уплачивают остаток годового налога до 15 декабря; срок отчёта установлен отдельно. НК: 448.",
+        "en": "Agricultural enterprises pay the remaining annual amount before 15 December. There is a separate reporting deadline. Tax Code: 448.",
+        "zh": "农业企业须在12月15日之前缴清年度余额；申报期限另有规定。 《税法典》：448。"
+      },
+      "type": "tolov",
+      "id": "agri-water-pay-2026-12-14"
     },
     {
       "date": "2026-12-15",
@@ -36,6 +1548,96 @@
       },
       "type": "hisobot_tolov",
       "id": "turnover-report-payment-2026-11"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "JŞDS va ijtimoiy soliq: oylik muddat",
+        "ru": "НДФЛ и социальный налог: ежемесячный срок",
+        "en": "Payroll income and social tax: monthly deadline",
+        "zh": "工资个人所得税及社会税：月度期限"
+      },
+      "note": {
+        "uz": "Ötgan oy uçun JŞDS ma’lumotlari hamda ijtimoiy soliq hisoboti va tölovi. JŞDSni tölaş daromad tölashga bağliq va hisobot muddatidan keçikmasligi kerak. Soliq kodeksi: 389, 390, 407.",
+        "ru": "Сведения по НДФЛ и отчёт с уплатой социального налога за предыдущий месяц. НДФЛ перечисляют при выплате дохода, не позднее срока отчёта. НК: 389, 390, 407.",
+        "en": "Submit personal income tax information and file and pay social tax for the previous month. Withheld income tax is remitted on payment of income, no later than the filing deadline. Tax Code: 389, 390, 407.",
+        "zh": "提交上月个人所得税资料，并申报缴纳社会税。预扣个人所得税应在支付收入时缴纳，不晚于申报期限。 《税法典》：389, 390, 407。"
+      },
+      "type": "hisobot_tolov",
+      "id": "payroll-2026-12-15"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Soliq agentlari: YaTT va özini özi band qilganlar AOSi",
+        "ru": "Налоговые агенты: налог с оборота ИП и самозанятых",
+        "en": "Tax agents: turnover tax for entrepreneurs and the self-employed",
+        "zh": "扣缴义务人：个体经营者及自雇人员的营业额税"
+      },
+      "note": {
+        "uz": "Faqat agent deb e’tirof etilgan şaxslar: qonunda belgilangan daromadlar böyiça ötgan oy hisobotini taqdim etiş va AOSni tölaş. Soliq kodeksi: 465, 470.",
+        "ru": "Только для признанных налоговых агентов: отчёт и уплата за предыдущий месяц по доходам, указанным в законе. НК: 465, 470.",
+        "en": "Designated tax agents file and pay for previous-month income covered by the statutory withholding rules. Tax Code: 465, 470.",
+        "zh": "仅适用于依法认定的扣缴义务人，申报并缴纳法定范围内上月所得对应的营业额税。 《税法典》：465, 470。"
+      },
+      "type": "hisobot_tolov",
+      "id": "turnover-agent-2026-12-15"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Qişloq xöjaligida suv soliği: yillik hisobot",
+        "ru": "Водный налог в сельском хозяйстве: годовой отчёт",
+        "en": "Agricultural water-use tax: annual return",
+        "zh": "农业用水税：年度申报"
+      },
+      "note": {
+        "uz": "Qişloq xöjaligi korxonalari uçun yillik hisobot muddati. Soliq kabinetida «Suv hisobi» ma’lumotlari asosida şakllangan hisobotni tekşiring. Soliq kodeksi: 447.",
+        "ru": "Срок годового отчёта для сельхозпредприятий. Проверьте отчёт, сформированный в кабинете по данным «Suv hisobi». НК: 447.",
+        "en": "Annual return deadline for agricultural enterprises. Review the taxpayer-account return prepared using “Suv hisobi” data. Tax Code: 447.",
+        "zh": "农业企业年度申报期限。请核对纳税账户中依据“Suv hisobi”数据生成的申报表。 《税法典》：447。"
+      },
+      "type": "hisobot",
+      "id": "agri-water-file-2026-12-15"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "https://lex.uz/uz/acts/-7231786",
+      "title": {
+        "uz": "ŞJBPH: xodimlar reyestri va badallar",
+        "ru": "ИНПС: реестр работников и взносы",
+        "en": "Individual pension accounts: employee registers and contributions",
+        "zh": "个人养老金账户：员工名册及缴费"
+      },
+      "note": {
+        "uz": "Oylik tartibdagi iş beruvçi xodimlar reyestrini Xalq bankiga yuboradi va tegişli majburiy badallarni ötkazadi. Badalni tölaşning 3577-son nizomdagi tartibi saqlanadi.",
+        "ru": "Работодатели с ежемесячной отчётностью передают реестр работников в Xalq Bank и перечисляют применимые обязательные взносы. Порядок уплаты установлен Положением № 3577.",
+        "en": "Employers subject to monthly reporting send employee registers to Xalq Bank and remit applicable mandatory contributions. Regulation No. 3577 sets the payment rules.",
+        "zh": "负有月度申报义务的雇主向人民银行提交员工名册并划缴适用的强制供款；缴款规则参见第3577号条例。"
+      },
+      "type": "hisobot_tolov",
+      "id": "pension-register-2026-12-15"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "https://lex.uz/uz/acts/-4603329",
+      "title": {
+        "uz": "AOS: fiskal çekdagi texnik xatoni tuzatiş",
+        "ru": "Налог с оборота: исправление технической ошибки чека",
+        "en": "Turnover tax: correcting technical receipt errors",
+        "zh": "营业额税：更正财政收据技术错误"
+      },
+      "note": {
+        "uz": "Shu soliq rejimidagi korxonalar teg ishli fiskal çek tafovutlarini xato aniqlangan davr hisoboti muddatigaça tuzatişi mumkin. Soliq kodeksining 257-moddasidagi istisnolarni tekşiring.",
+        "ru": "Для плательщиков в этом режиме: исправление допустимых расхождений до срока отчёта за период их обнаружения. Учитывайте исключения ст. 257 НК.",
+        "en": "Taxpayers in this regime may correct eligible discrepancies by the filing deadline for the period when discovered. Check Tax Code Article 257 exceptions.",
+        "zh": "该税制纳税人可在发现差异所属期间的申报期限前，更正符合条件的差异。请核对《税法典》第257条的例外。"
+      },
+      "type": "boshqa",
+      "id": "fiscal-aos-2026-12-15"
     },
     {
       "date": "2026-12-18",
@@ -72,6 +1674,150 @@
       },
       "type": "hisobot_tolov",
       "id": "vat-report-payment-2026-11"
+    },
+    {
+      "date": "2026-12-21",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "QQS tölovçi soliq agentlari: hisobot va tölov",
+        "ru": "Налоговые агенты — плательщики НДС: отчёт и уплата",
+        "en": "VAT-registered tax agents: filing and payment",
+        "zh": "已登记增值税的扣缴义务人：申报与缴纳"
+      },
+      "note": {
+        "uz": "Çet ellik şaxsdan tegişli xarid yoki davlat mulkiga oid ayrim operatsiyalar böyiça. QQS tölovçisi bölmagan agentlar uçun alohida tartib bor. 20-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 255, 256, 273.",
+        "ru": "По соответствующим покупкам у иностранных лиц или отдельным операциям с госимуществом. Для агентов, не являющихся плательщиками НДС, действуют отдельные правила. Срок перенесён с нерабочего 20-го числа. НК: 255, 256, 273.",
+        "en": "For qualifying purchases from foreign persons or certain state-property transactions. Separate rules apply to agents not registered for VAT. Moved because the 20th falls on a non-working day. Tax Code: 255, 256, 273.",
+        "zh": "适用于向境外主体进行的相关采购或某些国有财产交易。未登记增值税的扣缴义务人另有规定。 因原定20日为非工作日，期限已顺延。 《税法典》：255, 256, 273。"
+      },
+      "type": "hisobot_tolov",
+      "id": "vat-agent-2026-12-21"
+    },
+    {
+      "date": "2026-12-21",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Dividend, foiz va norezident daromadi: hisobot",
+        "ru": "Дивиденды, проценты и доходы нерезидентов: отчётность",
+        "en": "Dividends, interest and non-resident income: filing",
+        "zh": "股息、利息及非居民所得：申报"
+      },
+      "note": {
+        "uz": "Ötgan oyda dividend yoki foiz hisoblangan, yoxud norezidentga tegişli daromad tölangan bölsa, soliq agenti tegişli hisobotni taqdim etadi. 20-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 345(5), 355(1).",
+        "ru": "Налоговый агент отчитывается, если за предыдущий месяц начислены дивиденды или проценты либо выплачены соответствующие доходы нерезидентам. Срок перенесён с нерабочего 20-го числа. НК: 345(5), 355(1).",
+        "en": "Tax agents file if dividends or interest were accrued or relevant non-resident income was paid in the previous month. Moved because the 20th falls on a non-working day. Tax Code: 345(5), 355(1).",
+        "zh": "上月如计提股息或利息，或向非居民支付相关所得，扣缴义务人须提交相应申报。 因原定20日为非工作日，期限已顺延。 《税法典》：345(5), 355(1)。"
+      },
+      "type": "hisobot",
+      "id": "withholding-2026-12-21"
+    },
+    {
+      "date": "2026-12-21",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Yer qa’ridan foydalanganlik soliği",
+        "ru": "Налог за пользование недрами",
+        "en": "Subsoil-use tax: filing and payment",
+        "zh": "地下资源使用税：申报与缴纳"
+      },
+      "note": {
+        "uz": "Teg işli oylik hisobot topshiruvçi qazib oluvchilar ötgan oy hisob-kitobini taqdim etadi va soliqni tölaydi. 20-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 454.",
+        "ru": "Обязанные отчитываться ежемесячно добывающие организации представляют расчёт и платят налог за предыдущий месяц. Срок перенесён с нерабочего 20-го числа. НК: 454.",
+        "en": "Extractive businesses subject to monthly reporting file and pay for the previous month. Moved because the 20th falls on a non-working day. Tax Code: 454.",
+        "zh": "负有按月申报义务的采掘企业提交上月税款计算表并缴纳税款。 因原定20日为非工作日，期限已顺延。 《税法典》：454。"
+      },
+      "type": "hisobot_tolov",
+      "id": "subsoil-2026-12-21"
+    },
+    {
+      "date": "2026-12-21",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Suv soliği: oylik bönak",
+        "ru": "Водный налог: ежемесячный аванс",
+        "en": "Water-use tax: monthly advance",
+        "zh": "水资源使用税：月度预缴"
+      },
+      "note": {
+        "uz": "AOSdan taşqari, yillik suv soliği 200 BHMdan ortiq bölgan va bönak töloviga majbur yuridik şaxslar uçun yillik summaning 1/12 qismi. 20-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 448.",
+        "ru": "1/12 годовой суммы для организаций вне налога с оборота, которые обязаны платить авансы и чей годовой водный налог превышает 200 БРВ. Срок перенесён с нерабочего 20-го числа. НК: 448.",
+        "en": "1/12 of the annual amount for legal entities outside the turnover-tax regime that owe advances and whose annual water-use tax exceeds 200 BCU. Moved because the 20th falls on a non-working day. Tax Code: 448.",
+        "zh": "不适用营业额税、依法应预缴且年度水资源税超过200个基本计算单位的法人，缴纳年度税额的十二分之一。 因原定20日为非工作日，期限已顺延。 《税法典》：448。"
+      },
+      "type": "tolov",
+      "id": "water-month-2026-12-21"
+    },
+    {
+      "date": "2026-12-21",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "AOS tölovçilari: mol-mulk va yer soliqlari",
+        "ru": "Плательщики налога с оборота: имущественный и земельный налоги",
+        "en": "Turnover taxpayers: quarterly property and land taxes",
+        "zh": "营业额税纳税人：季度财产税和土地税"
+      },
+      "note": {
+        "uz": "Teg işli soliq majburiyati bor AOS tölovçilari uçun. Mol-mulk yoki qişloq xöjaligiga möljallanmagan yer soliği yillik summasining 1/4 qismi. 20-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 417(6), 432(1).",
+        "ru": "При наличии соответствующей обязанности платится 1/4 годового налога на имущество или земли несельскохозяйственного назначения. Срок перенесён с нерабочего 20-го числа. НК: 417(6), 432(1).",
+        "en": "When applicable, pay 1/4 of annual property or non-agricultural land tax. Moved because the 20th falls on a non-working day. Tax Code: 417(6), 432(1).",
+        "zh": "如适用，缴纳年度财产税或非农业用地税的四分之一。 因原定20日为非工作日，期限已顺延。 《税法典》：417(6), 432(1)。"
+      },
+      "type": "tolov",
+      "id": "property-land-quarter-2026-12-21"
+    },
+    {
+      "date": "2026-12-21",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Suv soliği: çoraklik bönak",
+        "ru": "Водный налог: квартальный аванс",
+        "en": "Water-use tax: quarterly advance",
+        "zh": "水资源使用税：季度预缴"
+      },
+      "note": {
+        "uz": "Bönak töloviga majbur AOS tölovçilari, YaTT va yillik suv soliği 200 BHMdan kam tegişli yuridik şaxslar uçun yillik summaning 1/4 qismi. 20-sana ish kuni bölmagani uçun muddat köçirilgan. Soliq kodeksi: 448.",
+        "ru": "1/4 годовой суммы для обязанных платить авансы плательщиков налога с оборота и ИП, а также соответствующих организаций с годовым налогом менее 200 БРВ. Срок перенесён с нерабочего 20-го числа. НК: 448.",
+        "en": "1/4 of the annual amount for turnover taxpayers and individual entrepreneurs liable for advances, and qualifying legal entities with annual water-use tax below 200 BCU. Moved because the 20th falls on a non-working day. Tax Code: 448.",
+        "zh": "应预缴的营业额税纳税人及个体经营者，以及年度水资源税低于200个基本计算单位的适用法人，缴纳年度税额四分之一。 因原定20日为非工作日，期限已顺延。 《税法典》：448。"
+      },
+      "type": "tolov",
+      "id": "water-quarter-2026-12-21"
+    },
+    {
+      "date": "2026-12-21",
+      "source": "https://lex.uz/uz/acts/-4603329",
+      "title": {
+        "uz": "QQS: fiskal çekdagi texnik xatoni tuzatiş",
+        "ru": "НДС: исправление технической ошибки чека",
+        "en": "VAT: correcting technical receipt errors",
+        "zh": "增值税：更正财政收据技术错误"
+      },
+      "note": {
+        "uz": "Shu soliq rejimidagi korxonalar teg ishli fiskal çek tafovutlarini xato aniqlangan davr hisoboti muddatigaça tuzatişi mumkin. Soliq kodeksining 257-moddasidagi istisnolarni tekşiring.",
+        "ru": "Для плательщиков в этом режиме: исправление допустимых расхождений до срока отчёта за период их обнаружения. Учитывайте исключения ст. 257 НК.",
+        "en": "Taxpayers in this regime may correct eligible discrepancies by the filing deadline for the period when discovered. Check Tax Code Article 257 exceptions.",
+        "zh": "该税制纳税人可在发现差异所属期间的申报期限前，更正符合条件的差异。请核对《税法典》第257条的例外。"
+      },
+      "type": "boshqa",
+      "id": "fiscal-qqs-2026-12-21"
+    },
+    {
+      "date": "2026-12-23",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Foyda soliği: oylik bönak",
+        "ru": "Налог на прибыль: ежемесячный аванс",
+        "en": "Corporate profit tax: monthly advance",
+        "zh": "企业利润税：月度预缴"
+      },
+      "note": {
+        "uz": "Oldingi soliq davridagi tuzatilgan jami daromadi 20 mlrd sömdan ortiq tölovçilar uçun. Joriy davrda chegaradan ötganlar uçun 340-moddaning alohida tartibini tekşiring. Soliq kodeksi: 340.",
+        "ru": "Для плательщиков со скорректированным совокупным доходом за прошлый налоговый период свыше 20 млрд сумов. Для превысивших порог в текущем периоде действуют отдельные правила ст. 340. НК: 340.",
+        "en": "For taxpayers with adjusted aggregate income above UZS 20 billion in the previous tax period. See Article 340 for taxpayers that cross the threshold in the current period. Tax Code: 340.",
+        "zh": "适用于上一纳税期经调整的总收入超过200亿苏姆的纳税人。本期超过门槛的，另行核对第340条。 《税法典》：340。"
+      },
+      "type": "tolov",
+      "id": "profit-month-2026-12-23"
     },
     {
       "date": "2026-12-31",

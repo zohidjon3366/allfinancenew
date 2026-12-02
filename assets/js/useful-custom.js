@@ -82,7 +82,7 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
     return to.concat(ar || Array.prototype.slice.call(from));
 };
 (function () {
-    var LANG = document.documentElement.lang || 'uz';
+    var LANG = (document.documentElement.lang || 'uz').toLowerCase().split('-')[0];
     var lang = ['uz', 'ru', 'en', 'zh'].includes(LANG) ? LANG : 'uz';
     var root = document.querySelector('[data-useful-custom-page]');
     var hub = document.querySelector('[data-useful-hub]');
