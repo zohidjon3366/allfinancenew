@@ -66,7 +66,7 @@ function loadNews() {
 }
 function esc(v) { return String(v || '').replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' }[c]); }); }
 function card(a) { return "<article class=\"news-card\"><div class=\"news-cover\">".concat(a.image ? "<img src=\"".concat(esc(a.image), "\" alt=\"").concat(esc(a.title), "\" loading=\"lazy\">") : '', "</div><div class=\"news-content\"><div class=\"news-meta\"><span>").concat(esc(a.category), "</span><span>").concat(formatDate(a.date), "</span></div><h3>").concat(esc(a.title), "</h3><p>").concat(esc(a.excerpt || ''), "</p><a class=\"btn outline\" href=\"maqola.html?id=").concat(encodeURIComponent(a.id), "\">").concat(T.more, "</a></div></article>"); }
-function formatDate(d) { var dt = new Date(d); return isNaN(dt) ? d : dt.toLocaleDateString(T.locale, { day: '2-digit', month: '2-digit', year: 'numeric' }); }
+function formatDate(d) { var dt = new Date(d); return isNaN(dt) ? d : dt.toLocaleDateString(T.locale, { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'UTC' }); }
 function renderHomeNews(data) { var el = document.getElementById('homeNewsGrid'); if (!el)
     return; var items = data.slice(0, 3); el.innerHTML = items.length ? items.map(card).join('') : "<div class=\"news-loading\">".concat(T.empty, "</div>"); }
 function renderNewsPage(data) { var section = document.querySelector('body[data-page="news"] .section'); if (!section)

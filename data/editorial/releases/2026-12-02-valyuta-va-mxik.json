@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-02-valyuta-va-mxik",
+  "date": "2026-12-02",
+  "topics": ["banking", "accounting", "tax", "briefing"],
+  "sources": [
+    {
+      "url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/all/2026-12-02/",
+      "appliesOn": "2026-12-02",
+      "label": {"uz":"Markaziy bankning 2-dekabr kurslari","ru":"Курсы Центрального банка на 2 декабря","en":"Central Bank rates for 2 December","zh":"乌兹别克斯坦央行12月2日汇率"}
+    },
+    {
+      "url": "https://gov.uz/oz/soliq/news/view/246045",
+      "publishedOn": "2026-11-11",
+      "appliesOn": "2026-12-11",
+      "label": {"uz":"Soliq qömitasining MXIK böyiça e’loni va röyxati","ru":"Сообщение и перечень кодов Налогового комитета","en":"Tax Committee notice and product-code list","zh":"税务委员会公告及商品代码清单"}
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title":"2-dekabr sharhi: rasmiy valyuta kurslari va MXIK eslatmasi",
+      "category":"Kunlik şarh",
+      "excerpt":"Markaziy bankning 2-dekabr kurslari va 11-dekabrgacha qaysi mahsulot kartalarini tekşiriş kerakligi.",
+      "blocks":[
+        {"heading":"2-dekabr: hisob-kitob uçun rasmiy kurslar","paragraphs":["Markaziy bankning 2026-yil 2-dekabrdan amal qiladigan rasmiy kurslari: 1 AQSh dollari 12 021,82 söm, 1 yevro 13 127,83 söm. Valyuta operatsiyasini hisobga olayotganda qöllanadigan sana va kursni hujjat bilan soliştiring. Rasmiy kurs tijorat bankining sotib oliş yoki sotiş narxi emas."]},
+        {"heading":"11-dekabr: 84 ta umumiy MXIK nofaol böladi","paragraphs":["Soliq qömitasi 2026-yil 11-noyabrda majburiy raqamli markirovkalanadigan mahsulotlarga tegişli 84 ta umumiy kodni 11-dekabrdan nofaol qilişini e’lon qilgan. Bu barça MXIKka taalluqli emas. Röyxatni ombor kartalari, elektron hisobvaraq-faktura va onlayn kassa sozlamalari bilan soliştiring. Kerakli mahsulot kodi topilmasa, tasnif.soliq.uz katalogi orqali ariza yuboriş mumkin."]}
+      ]
+    },
+    "ru": {
+      "title":"Обзор 2 декабря: официальные курсы валют и напоминание об ИКПУ",
+      "category":"Ежедневный обзор",
+      "excerpt":"Курсы Центрального банка на 2 декабря и какие карточки товаров проверить до 11 декабря.",
+      "blocks":[
+        {"heading":"2 декабря: официальные курсы для учёта","paragraphs":["С 2 декабря 2026 года официальный курс Центрального банка: 12 021,82 сума за доллар США и 13 127,83 сума за евро. Сверьте дату и применяемый курс с документом по операции. Официальный курс не равен котировке коммерческого банка."]},
+        {"heading":"11 декабря: 84 общих кода ИКПУ станут неактивными","paragraphs":["11 ноября 2026 года Налоговый комитет объявил, что с 11 декабря 84 общих кода для товаров с обязательной цифровой маркировкой станут неактивными. Изменение касается только кодов из перечня. Сверьте перечень с карточками товаров, настройками ЭСФ и онлайн-кассы. Если нужного кода нет, можно подать заявку на tasnif.soliq.uz."]}
+      ]
+    },
+    "en": {
+      "title":"2 December briefing: official exchange rates and product-code reminder",
+      "category":"Daily briefing",
+      "excerpt":"Central Bank rates for 2 December and the product records to check before 11 December.",
+      "blocks":[
+        {"heading":"2 December: official rates for accounting","paragraphs":["The Central Bank’s official rates from 2 December 2026 are UZS 12,021.82 per US dollar and UZS 13,127.83 per euro. Check the transaction document for the applicable date and rate. These reference rates are not commercial banks’ buy or sell quotes."]},
+        {"heading":"11 December: 84 generic product codes become inactive","paragraphs":["On 11 November 2026 the Tax Committee announced that 84 generic MXIK codes for goods subject to mandatory digital marking would become inactive on 11 December. The change does not affect all codes. Compare the official list with inventory records, e-invoice settings and online tills. If the required product code does not exist, an application may be submitted through tasnif.soliq.uz."]}
+      ]
+    },
+    "zh": {
+      "title":"12月2日简报：官方汇率与商品编码提醒",
+      "category":"每日简报",
+      "excerpt":"央行12月2日官方汇率，以及12月11日前需核对的商品档案。",
+      "blocks":[
+        {"heading":"12月2日：会计核算官方汇率","paragraphs":["自2026年12月2日起，乌兹别克斯坦央行官方汇率为每美元12,021.82苏姆、每欧元13,127.83苏姆。请根据交易凭证核对适用日期和汇率。官方参考汇率并非商业银行的买卖报价。"]},
+        {"heading":"12月11日：84个通用商品代码将停用","paragraphs":["税务委员会于2026年11月11日公告，强制数字标识商品的84个通用MXIK代码将于12月11日停用，仅涉及清单内代码。请将清单与库存档案、电子发票和联网收银系统设置核对。若缺少所需代码，可通过tasnif.soliq.uz目录提出申请。"]}
+      ]
+    }
+  }
+}

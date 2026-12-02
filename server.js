@@ -3,6 +3,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const consultSecurity = require('./consult-security');
+const editorial = require('./editorial-releases');
 const { uzDisplay, uzArticleHtml, uzUsefulView } = require('./uz-copy');
 
 const ROOT = __dirname;
@@ -10,6 +11,7 @@ const PORT = Number(process.env.PORT || 3000);
 const DATA_DIR = process.env.DATA_DIR || path.join(ROOT, 'data');
 const REQUESTS_FILE = path.join(DATA_DIR, 'consult-requests.json');
 const NEWS_FILE = path.join(DATA_DIR, 'news.json');
+const EDITORIAL_RECEIPTS = path.join(DATA_DIR, '.editorial-releases');
 const TEAM_FILE = path.join(DATA_DIR, 'team.json');
 const MEDIA_DIR = path.join(DATA_DIR, 'media');
 const BACKUP_DIR = path.join(DATA_DIR, 'backups');
@@ -68,6 +70,15 @@ function installIkkinchiImkonArticle() {
   }
 }
 installIkkinchiImkonArticle();
+
+// Release validation runs before any new disk writes. Refuse a partial startup
+// on receipt/storage failure so editorial deletion cannot silently be undone.
+const editorialDay = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Tashkent', dateStyle: 'short' }).format(new Date());
+const editorialCount = editorial.installReleases({
+  items: editorial.loadReleases(ROOT), newsFile: NEWS_FILE,
+  receiptDir: EDITORIAL_RECEIPTS, writeNews, today: editorialDay
+});
+if (editorialCount) console.log('Published verified editorial releases:', editorialCount);
 
 function send(res, status, body, type = 'application/json; charset=utf-8', extraHeaders = {}) {
   res.writeHead(status, { 'Content-Type': type, 'Cache-Control': 'no-store', ...extraHeaders });
@@ -301,6 +312,7 @@ function createFullBackup(force = false) {
   fs.rmSync(temp, { recursive: true, force: true });
   fs.mkdirSync(temp, { recursive: true });
   if (fs.existsSync(NEWS_FILE)) fs.copyFileSync(NEWS_FILE, path.join(temp, 'news.json'));
+  if (fs.existsSync(EDITORIAL_RECEIPTS)) fs.cpSync(EDITORIAL_RECEIPTS, path.join(temp, '.editorial-releases'), { recursive: true });
   if (fs.existsSync(TEAM_FILE)) fs.copyFileSync(TEAM_FILE, path.join(temp, 'team.json'));
   if (fs.existsSync(MEDIA_DIR)) fs.cpSync(MEDIA_DIR, path.join(temp, 'media'), { recursive: true });
   const stats = countFilesAndBytes(path.join(temp, 'media'));
