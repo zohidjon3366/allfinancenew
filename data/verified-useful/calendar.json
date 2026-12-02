@@ -1,0 +1,85 @@
+{
+  "checked": "2026-12-02",
+  "entries": [
+    {
+      "date": "2026-12-15",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Noyabr uçun JŞDS va ijtimoiy soliq hisobotlari",
+        "ru": "Отчётность по НДФЛ и социальному налогу за ноябрь",
+        "en": "November personal income and social tax returns",
+        "zh": "11月个人所得税和社会税申报"
+      },
+      "note": {
+        "uz": "Hisobot topshirişi majburiy bölgan soliq agentlari va ijtimoiy soliq tölovçilari uçun. Bu hisobot topshiriş muddati (Soliq kodeksi, 389- va 407-moddalar).",
+        "ru": "Для налоговых агентов и плательщиков социального налога, обязанных отчитываться за месяц. Указан срок представления отчётности (ст. 389 и 407 НК).",
+        "en": "For tax agents and social tax payers subject to monthly reporting. This is the filing deadline (Tax Code, Articles 389 and 407).",
+        "zh": "适用于负有按月申报义务的扣缴义务人和社会税纳税人。此日期为申报截止日（《税法典》第389条和第407条）。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Noyabr uçun AOS hisoboti va tölovi",
+        "ru": "Отчётность и уплата налога с оборота за ноябрь",
+        "en": "November turnover tax return and payment",
+        "zh": "11月营业额税申报与缴纳"
+      },
+      "note": {
+        "uz": "Oylik tartibdagi AOS tölovçilari uçun. Hisobotni taqdim etiş va hisoblangan soliqni tölaş muddati (Soliq kodeksi, 470-modda).",
+        "ru": "Для плательщиков налога с оборота с ежемесячной отчётностью. Срок представления отчёта и уплаты начисленного налога (ст. 470 НК).",
+        "en": "For turnover taxpayers subject to monthly reporting. Deadline to file the return and pay the tax due (Tax Code, Article 470).",
+        "zh": "适用于按月申报的营业额税纳税人。此日期为申报及缴纳应纳税款的截止日（《税法典》第470条）。"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "source": "https://gov.uz/oz/soliq/news/view/253396",
+      "title": {
+        "uz": "QQSdan AOSga ötiş uçun ariza",
+        "ru": "Заявление о переходе с НДС на налог с оборота",
+        "en": "Application to switch from VAT to turnover tax",
+        "zh": "申请从增值税转为营业额税"
+      },
+      "note": {
+        "uz": "2027-yil 1-yanvardan ötişni istagan QQS tölovçilari arizani my.soliq.uz orqali yuboradi. Kamida 12 oy QQS tölovçisi bölgan va Soliq kodeksining 461-moddasi 2-qismidagi majburiy QQS mezonlariga tuşmaydiganlar uçun. Ötiş avtomatik emas.",
+        "ru": "Для перехода с 1 января 2027 года подайте заявление через my.soliq.uz. Это касается плательщиков НДС не менее 12 месяцев, которые не подпадают под обязательный режим по ч. 2 ст. 461 НК. Переход не автоматический.",
+        "en": "Apply via my.soliq.uz to switch from 1 January 2027. This applies to taxpayers who have been VAT payers for at least 12 months and are not subject to mandatory VAT under Article 461(2). The switch is not automatic.",
+        "zh": "有意自2027年1月1日起转换税制的纳税人，请通过 my.soliq.uz 申请。适用于已缴纳增值税至少12个月、且不符合《税法典》第461条第2款强制适用条件的纳税人。转换不会自动生效。"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Noyabr uçun QQS hisoboti va tölovi",
+        "ru": "Отчётность и уплата НДС за ноябрь",
+        "en": "November VAT return and payment",
+        "zh": "11月增值税申报与缴纳"
+      },
+      "note": {
+        "uz": "Umumiy tartibdagi QQS tölovçilari uçun. 20-dekabr yakşanbaga töğri kelgani uçun odatiy muddat 21-dekabrga köçadi. Maxsus tartiblar mustasno (Soliq kodeksi, 5- va 273-moddalar).",
+        "ru": "Для плательщиков НДС в общем порядке. 20 декабря — воскресенье; обычный срок переносится на 21 декабря. Специальные порядки исключены (ст. 5 и 273 НК).",
+        "en": "For taxpayers under the standard VAT rules. As 20 December is a Sunday, the usual deadline moves to 21 December. Special regimes are excluded (Tax Code, Articles 5 and 273).",
+        "zh": "适用于按一般规则申报的增值税纳税人。12月20日为星期日，通常期限顺延至12月21日。特殊规定除外（《税法典》第5条和第273条）。"
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "source": "https://lex.uz/uz/acts/-8442717",
+      "title": {
+        "uz": "«Ikkinçi imkon» iqtisodiy amnistiyasi",
+        "ru": "Экономическая амнистия «Второй шанс»",
+        "en": "“Second Chance” economic amnesty",
+        "zh": "“第二次机会”经济豁免"
+      },
+      "note": {
+        "uz": "Kiçik va örta biznes uçun PF-175-son Farmonning 7-bandi. Tegişli penya hisobdan çiqariş şartlaridan biri: amnistiyagaça yuzaga kelgan soliq qarzini (penyadan taşqari) 31-dekabrgaça töliq tölaş va 2027-yil 1-yanvar holatiga penyadan taşqari soliq qarzi bölmasligi. Mustaqil tuzatilgan hisobot böyiça qöşimça soliq ham 31-dekabrgaça töliq tölansa, şu summaga penya hisoblanmaydi. Qarzni avtomatik keçiriş emas.",
+        "ru": "Для малого и среднего бизнеса, п. 7 указа PF-175. Пени по прежней задолженности подлежат списанию при полной уплате соответствующего долга без пеней к 31 декабря и отсутствии налоговой задолженности без пеней на 1 января 2027 года. При самостоятельном уточнении отчёта пени на доплату не начисляются, если она полностью внесена к 31 декабря. Сам налоговый долг не списывается автоматически.",
+        "en": "For small and medium-sized businesses under paragraph 7 of Decree PF-175. Late-payment interest on covered pre-amnesty tax debts may be written off if the debt excluding interest is paid in full by 31 December and no such tax debt remains as of 1 January 2027. Additional tax from self-corrected returns does not incur interest if fully paid by 31 December. This is not automatic forgiveness of tax principal.",
+        "zh": "依据PF-175号总统令第7款，本措施适用于中小企业。对于符合条件的豁免前欠税，如在12月31日前付清不含滞纳金的欠税，且截至2027年1月1日无不含滞纳金的欠税，可免除相应滞纳金。主动更正申报后补缴的税款如在12月31日前付清，不计滞纳金。该措施不会自动免除税款本金。"
+      }
+    }
+  ]
+}
