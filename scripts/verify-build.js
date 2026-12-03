@@ -147,7 +147,7 @@ for (const langDir of ['', 'ru/', 'en/', 'zh/']) {
     if (!fs.existsSync(path.join(root, f))) { console.error('MISSING useful subpage:', f); process.exitCode = 1; }
     else {
       const html = fs.readFileSync(path.join(root, f), 'utf8');
-      const version = rel === 'foydali-workdays.html' ? 'workdays-20261203' : langDir === 'zh/' || rel === 'foydali-links.html' ? 'useful-links-20261202' : !langDir ? 'uz-imlo-20261202' :
+      const version = rel === 'foydali-calendar.html' ? 'reporting-20261203' : rel === 'foydali-workdays.html' ? 'workdays-20261203' : langDir === 'zh/' || rel === 'foydali-links.html' ? 'useful-links-20261202' : !langDir ? 'uz-imlo-20261202' :
         ['calendar','rent'].some(k => f.endsWith('foydali-' + k + '.html')) ? '29' : '28';
       if (!html.includes('data-useful-custom-page') || !html.includes('useful-custom.js?v=' + version)) { console.error('INVALID useful subpage:', f); process.exitCode = 1; }
       else console.log('OK:', f, 'admin-managed useful page');

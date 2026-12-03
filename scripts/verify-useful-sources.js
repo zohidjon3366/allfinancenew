@@ -26,7 +26,7 @@ for (const section of ['calendar', 'rent']) {
     validateEntry(entry);
     if (calendar) {
       iso(entry.date);
-      if (!/^[a-z0-9-]+$/.test(entry.id || '') || !['hisobot','hisobot_tolov','tolov','ariza','boshqa'].includes(entry.type)) throw Error('Invalid id or category for ' + entry.title.uz);
+      if (!/^[a-z0-9-]+$/.test(entry.id || '') || !['hisobot','hisobot_tolov','tolov','ariza','boshqa','tartib'].includes(entry.type)) throw Error('Invalid id or category for ' + entry.title.uz);
       const key = entry.id;
       if (keys.has(key)) throw Error('Duplicate event: ' + key);
       keys.add(key);

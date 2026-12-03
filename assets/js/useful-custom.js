@@ -243,6 +243,7 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
     }
     function inferType(item) {
         var raw = String(firstVal(item, ['type', 'turi', 'category', 'kategoriya', 'tur'], '')).toLowerCase();
+        if (raw === 'tartib') return raw;
         var text = [raw, t(firstVal(item, ['title', 'nomi', 'name', 'mavzu', 'description', 'izoh', 'matn'], ''))].join(' ').toLowerCase();
         var hasReport = /hisobot|отчет|report|申报/.test(text);
         var hasPayment = /tolov|to.?lov|т[оө]лов|плат|payment|付款/.test(text);
@@ -284,6 +285,7 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
         var map = {
             hisobot: { uz: 'Hisobot', ru: 'Отчёт', en: 'Report', zh: '报表' },
             tolov: { uz: 'Tölov', ru: 'Платёж', en: 'Payment', zh: '付款' },
+            tartib: { uz: 'Yangi tartib', ru: 'Новый порядок', en: 'New procedure', zh: '新流程' },
             boshqa: { uz: 'Boşqa', ru: 'Другое', en: 'Other', zh: '其他' },
             hisobot_va_tolov: { uz: 'Hisobot / tölov', ru: 'Отчёт / платёж', en: 'Report / payment', zh: '报表/付款' },
             reestr_va_tolov: { uz: 'Reyestr / tölov', ru: 'Реестр / платёж', en: 'Register / payment', zh: '登记/付款' },
@@ -428,7 +430,20 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
             return '<button type="button" class="bp-filter month-filter' + (key === month ? ' active' : '') + '" data-month="' + esc(key) + '" aria-pressed="' + (key === month) + '">' + esc(text) + '</button>';
         }).join('');
         var notice = d.verifiedUseful ? '<p class="bp-calendar-verification"><small>' + esc(verifiedLabels[lang][1]) + '</small> ' + checkedDate(d.verifiedUseful.checked) + '</p>' : '';
-        root.innerHTML = sectionHeader(d) + notice + "<div class=\"bp-controls\"><input class=\"bp-search\" data-search placeholder=\"".concat(lang === 'ru' ? 'Поиск по срокам' : lang === 'en' ? 'Search deadlines' : lang === 'zh' ? '搜索期限' : 'Muddatlar böyiça qidiriş', "\"><div class=\"bp-filters\"><button class=\"bp-filter active\" data-type=\"all\">").concat(lang === 'ru' ? 'Все' : lang === 'en' ? 'All' : lang === 'zh' ? '全部' : 'Hammasi', "</button><button class=\"bp-filter\" data-type=\"hisobot\">").concat(lang === 'ru' ? 'Отчет' : lang === 'en' ? 'Report' : lang === 'zh' ? '报表' : 'Hisobot', "</button><button class=\"bp-filter\" data-type=\"tolov\">").concat(lang === 'ru' ? 'Платеж' : lang === 'en' ? 'Payment' : lang === 'zh' ? '付款' : 'Tölov', "</button><button class=\"bp-filter\" data-type=\"boshqa\">").concat(lang === 'ru' ? 'Другое' : lang === 'en' ? 'Other' : lang === 'zh' ? '其他' : 'Boşqa', "</button></div></div><div class=\"bp-month-strip\">").concat(monthButtons, "</div><div class=\"bp-calendar-list\" data-calendar-list></div>");
+        var feature = events.find(function (e) { return e.id === 'unified-reporting-2027-01-01' && e.type === 'tartib'; });
+        var highlight = '';
+        if (feature && current <= monthKey(feature)) {
+            var day = new Date(feature.date + 'T00:00:00Z');
+            var dateLabel = lang === 'uz' ? day.getUTCDate() + '-' + MONTH_NAMES.uz[day.getUTCMonth()].toLocaleLowerCase() + ' ' + day.getUTCFullYear() :
+                new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(day);
+            var portal = { uz: 'Rasmiy kabinet', ru: 'Официальный кабинет', en: 'Official portal', zh: '官方门户' };
+            highlight = '<aside id="yagona-hisobotlar" class="bp-calendar-feature" aria-labelledby="bp-reporting-title">' +
+                '<div class="bp-feature-date"><strong>' + esc(dateLabel) + '</strong><span>' + esc(t(feature.typeLabel)) + '</span></div>' +
+                '<div class="bp-feature-body"><h3 id="bp-reporting-title">' + esc(t(feature.title)) + '</h3><p>' + esc(t(feature.description)) + '</p>' +
+                '<div class="bp-feature-links">' + verifiedSource(feature.source) +
+                '<a href="https://hisobot.gov.uz/">' + esc(portal[lang]) + '</a></div></div></aside>';
+        }
+        root.innerHTML = sectionHeader(d) + notice + highlight + "<div class=\"bp-controls\"><input class=\"bp-search\" data-search placeholder=\"".concat(lang === 'ru' ? 'Поиск по срокам' : lang === 'en' ? 'Search deadlines' : lang === 'zh' ? '搜索期限' : 'Muddatlar böyiça qidiriş', "\"><div class=\"bp-filters\"><button class=\"bp-filter active\" data-type=\"all\">").concat(lang === 'ru' ? 'Все' : lang === 'en' ? 'All' : lang === 'zh' ? '全部' : 'Hammasi', "</button><button class=\"bp-filter\" data-type=\"hisobot\">").concat(lang === 'ru' ? 'Отчет' : lang === 'en' ? 'Report' : lang === 'zh' ? '报表' : 'Hisobot', "</button><button class=\"bp-filter\" data-type=\"tolov\">").concat(lang === 'ru' ? 'Платеж' : lang === 'en' ? 'Payment' : lang === 'zh' ? '付款' : 'Tölov', "</button><button class=\"bp-filter\" data-type=\"boshqa\">").concat(lang === 'ru' ? 'Другое' : lang === 'en' ? 'Other' : lang === 'zh' ? '其他' : 'Boşqa', "</button></div></div><div class=\"bp-month-strip\">").concat(monthButtons, "</div><div class=\"bp-calendar-list\" data-calendar-list></div>");
         var list = root.querySelector('[data-calendar-list]');
         var type = 'all';
         var render = function () {

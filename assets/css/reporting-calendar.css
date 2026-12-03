@@ -1,0 +1,26 @@
+.bp-calendar-feature {
+  display: grid;
+  grid-template-columns: minmax(130px, 170px) minmax(0, 1fr);
+  gap: 22px;
+  align-items: start;
+  margin: 18px 0 24px;
+  padding: clamp(16px, 3vw, 27px);
+  color: #173457;
+  background: linear-gradient(120deg, #e9f5ff 0%, #f8fcff 70%, #fff 100%);
+  border: 1px solid #b8d9f4;
+  border-radius: 18px;
+  scroll-margin-top: 120px;
+}
+.bp-feature-date {display: grid; gap: 9px; padding: 14px; border-radius: 13px; background: #d5ebff;}
+.bp-feature-date strong {font-size: 1.06rem; line-height: 1.35;}
+.bp-feature-date span {font-size: .83rem; font-weight: 700; color: #185a8e;}
+.bp-feature-body {min-width: 0;}
+.bp-feature-body h3 {margin: 0 0 7px; color: #102e54; font-size: clamp(1.05rem, 2.3vw, 1.4rem); line-height: 1.32;}
+.bp-feature-body p {margin: 0 0 10px; line-height: 1.55; overflow-wrap: anywhere;}
+.bp-feature-links {display: flex; flex-wrap: wrap; gap: 6px 18px;}
+.bp-feature-links a {display: inline-flex; align-items: center; min-height: 32px; color: #145386; font-weight: 700; text-decoration: underline; text-underline-offset: 3px;}
+.bp-feature-links a:focus-visible {outline: 2px solid #145386; outline-offset: 3px;}
+@media (max-width: 560px) {
+  .bp-calendar-feature {grid-template-columns: minmax(0, 1fr); gap: 13px;}
+  .bp-feature-date {display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; padding: 10px 12px;}
+}

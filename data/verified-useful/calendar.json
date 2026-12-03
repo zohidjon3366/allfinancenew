@@ -1854,6 +1854,24 @@
       },
       "type": "boshqa",
       "id": "second-chance-2026"
+    },
+    {
+      "date": "2027-01-01",
+      "source": "https://lex.uz/uz/docs/-6749914",
+      "title": {
+        "uz": "Yagona hisobotlar tizimi: yangi tartib boshlanadi",
+        "ru": "Единая система отчётности: вступает в силу новый порядок",
+        "en": "Unified Reporting System: new filing rules take effect",
+        "zh": "统一申报系统：新报送规则开始实施"
+      },
+      "note": {
+        "uz": "Kiçik va örta tadbirkorlik subyektlari hisobotlarni Yagona hisobotlar tizimi orqali topşiradi. Bu hisobot topşirişning oxirgi kuni emas. Kabinetga kiriş, imzolovçi yoki operator vakolati hamda tegişli hisobot şakli va davrini oldindan tekşiring. Asos: PQ-8-son qarorning 6-bandi.",
+        "ru": "Для малого и среднего бизнеса подача отчётности через Единую систему становится обязательной. Это дата начала нового порядка, а не крайний срок сдачи отчёта. Заранее проверьте доступ к кабинету, полномочия подписанта или оператора, нужную форму и отчётный период. Основание: пункт 6 постановления PQ-8.",
+        "en": "Small and medium businesses must use the Unified Reporting System to file reports. This is the start of the new procedure, not a filing deadline. Check account access, signer or operator permissions, and the relevant form and reporting period in advance. Legal basis: paragraph 6 of Resolution PQ-8.",
+        "zh": "中小企业须通过统一申报系统报送报告。该日期是新流程的开始日期，并非申报截止日。请提前核对账户访问权限、签署人或经办人权限，以及适用的表单和报告期间。法律依据：PQ-8号决议第6条。"
+      },
+      "type": "tartib",
+      "id": "unified-reporting-2027-01-01"
     }
   ]
 }
