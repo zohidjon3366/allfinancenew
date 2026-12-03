@@ -1,0 +1,95 @@
+{
+  "id": "2026-12-03-bank-kirim-komissiyasi",
+  "date": "2026-12-03",
+  "topics": ["banking", "briefing"],
+  "sources": [
+    {
+      "url": "https://cbu.uz/uz/press_center/releases/5094974/",
+      "publishedOn": "2026-12-02",
+      "label": {
+        "uz": "Markaziy bankning 2-dekabrdagi rasmiy izohi",
+        "ru": "Официальное разъяснение Центрального банка от 2 декабря",
+        "en": "Central Bank statement of 2 December",
+        "zh": "乌兹别克斯坦中央银行12月2日公告"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "Bank hisobiga pul kirimi uçun komissiyani taqiqlaş taklif etildi",
+      "category": "Bank yangiliklari",
+      "excerpt": "Markaziy bank taklifi fuqarolarning bank hisobvaraqlari va kartalariga pul kirimiga tegişli. Bu hali amaldagi qoida emas.",
+      "blocks": [
+        {
+          "heading": "Taklif nimani özgartiradi?",
+          "paragraphs": [
+            "Markaziy bank 2026-yil 2-dekabrda jamoatçilik muhokamasiga qöyilgan loyihani izohladi. Taklifga köra, hisobvaraqni yurituvçi bank jismoniy şaxsning hisobvaraği yoki kartasiga naqd va naqdsiz mablağni kirim qiliş uçun haq olmaydi. Masalan, karta öz bankingizning naqd pul qabul qiluvçi bankomati orqali töldirilsa, loyiha qabul qilinganidan keyin bank aynan şu kirim uçun komissiya undira olmaydi."
+          ]
+        },
+        {
+          "heading": "Qaysi xizmatlarga tatbiq etilmaydi?",
+          "paragraphs": [
+            "Bu barça pul ötkazmalari bepul böladi degani emas. Yuboruvçi bank yoki tölov taşkilotining ötkazma haqi, şuningdek, naqd pul yeçiş haqi alohida tariflar asosida saqlanişi mumkin. Taklif korxonalarning terminal ekvayringi komissiyasini bekor qiliş haqida emas. Loyiha hali kuchga kirmagan: operatsiyadan oldin bankning amaldagi tarifini tekşiring."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "Предложено запретить комиссию за зачисление денег на банковский счёт",
+      "category": "Банковские новости",
+      "excerpt": "Предложение Центрального банка касается зачисления денег на счета и карты физических лиц. Это пока не действующее правило.",
+      "blocks": [
+        {
+          "heading": "Что предлагает Центральный банк",
+          "paragraphs": [
+            "2 декабря 2026 года Центральный банк разъяснил проект, вынесенный на общественное обсуждение. По проекту банк, который ведёт счёт физического лица, не сможет брать плату за зачисление на этот счёт или карту наличных или безналичных средств. Например, если клиент пополняет карту через банкомат своего банка с приёмом наличных, после принятия проекта банк не сможет взимать комиссию именно за зачисление."
+          ]
+        },
+        {
+          "heading": "Какие комиссии могут сохраниться",
+          "paragraphs": [
+            "Предложение не делает все переводы бесплатными. Банк-отправитель или платёжная организация могут по-прежнему брать плату за перевод, а комиссия за снятие наличных определяется отдельным тарифом. Проект не отменяет комиссию за торговый эквайринг для предприятий. Правило ещё не вступило в силу: перед операцией проверьте действующий тариф своего банка."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Central Bank proposes ban on fees for crediting personal accounts",
+      "category": "Banking news",
+      "excerpt": "The proposal covers money credited to individuals’ bank accounts and cards. It is not yet in force.",
+      "blocks": [
+        {
+          "heading": "What the proposal would change",
+          "paragraphs": [
+            "On 2 December 2026, Uzbekistan’s Central Bank explained a draft put out for public consultation. Under the proposal, the bank that holds an individual’s account would not charge to credit cash or non-cash funds to that account or card. For example, if you top up a card at a cash-accepting ATM operated by your own bank, that bank would no longer be able to charge for crediting the funds if the draft is adopted."
+          ]
+        },
+        {
+          "heading": "Which fees could still apply",
+          "paragraphs": [
+            "Not all transfers would become free. Sending banks and payment providers could still charge for transfers, and separate cash withdrawal fees could still apply. The proposal does not abolish merchant card-processing fees. The rule is not in force, so check your bank’s current tariffs before making a transaction."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "乌兹别克斯坦央行拟禁止银行收取个人账户入账手续费",
+      "category": "银行新闻",
+      "excerpt": "该提案适用于向个人银行账户和银行卡入账，目前尚未生效。",
+      "blocks": [
+        {
+          "heading": "提案拟改变什么",
+          "paragraphs": [
+            "2026年12月2日，乌兹别克斯坦中央银行就公开征求意见的草案作出说明。按草案，为个人开立账户的银行不得对现金或非现金资金记入该账户或银行卡收取费用。例如，客户通过本行支持现金存入的自动柜员机充值，若草案获通过，本行将不得就该笔资金的入账收取手续费。"
+          ]
+        },
+        {
+          "heading": "哪些费用仍可能收取",
+          "paragraphs": [
+            "这不意味着所有转账都免费。汇出银行或支付机构仍可能对转账收费，现金提取也可能按单独的费率收费。这项提案并未取消企业的银行卡收单手续费。拟议规则尚未生效，办理业务前请核对银行现行收费标准。"
+          ]
+        }
+      ]
+    }
+  }
+}
