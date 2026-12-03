@@ -1,0 +1,5 @@
+[data-useful-custom-page="workdays"] .bp-mini-week.days span[data-work-date]{background:#f7fbff;color:#1d365c;font-weight:700}
+[data-useful-custom-page="workdays"] .bp-mini-week.days span.empty{background:transparent}
+[data-useful-custom-page="workdays"] .bp-mini-week.days span:is(.holiday,.rest,.weekend)[data-work-date]{background:#ffe8e8;color:#9b2424}
+[data-useful-custom-page="workdays"] .bp-mini-week.days span.shortened[data-work-date]{background:#fef3c7;color:#7d4d0e}
+[data-useful-custom-page="workdays"] .bp-mini-week.days span.moved-work[data-work-date]{background:#dbecff;color:#104372}

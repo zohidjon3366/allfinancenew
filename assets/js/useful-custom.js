@@ -464,10 +464,30 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
         root.querySelector('[data-search]').addEventListener('input', render);
         render();
     }
-    function renderMonthCard(m) {
-        var _a, _b;
-        var wds = ((_a = m.weekdays) === null || _a === void 0 ? void 0 : _a[lang]) || ((_b = m.weekdays) === null || _b === void 0 ? void 0 : _b.uz) || WEEKDAYS[lang] || WEEKDAYS.uz;
-        return "<article class=\"bp-calendar-month\"><h3>".concat(esc(t(m.name)), "</h3><div class=\"bp-mini-week\">").concat(wds.map(function (x) { return "<span>".concat(esc(x), "</span>"); }).join(''), "</div>").concat((m.weeks || []).map(function (week) { return "<div class=\"bp-mini-week days\">".concat(week.map(function (d) { return "<span class=\"".concat(!d ? 'empty' : (d === 1 || d === 8 || d === 21 ? 'holiday' : ''), "\">").concat(d || '', "</span>"); }).join(''), "</div>"); }).join(''), "</article>");
+    function renderMonthCard(m, mode, d, labels) {
+        var year = d.verifiedUseful && d.verifiedUseful.year || 2026;
+        var month = String(m.month).padStart(2, '0');
+        var verified = d.verifiedUseful && d.verifiedUseful.month === m.month ? d.verifiedUseful : null;
+        var wds = m.weekdays && (m.weekdays[lang] || m.weekdays.uz) || WEEKDAYS[lang] || WEEKDAYS.uz;
+        var weeks = m.weeks.length ? m.weeks : makeCalendarWeeks(year, m.month);
+        var cells = weeks.map(function (week) {
+            return '<div class="bp-mini-week days">' + week.map(function (day, i) {
+                if (!day) return '<span class="empty"></span>';
+                var date = year + '-' + month + '-' + String(day).padStart(2, '0');
+                var holiday = d.holidays.find(function (h) { return h.date === date; });
+                var override = verified && mode === '5' && verified.movedToWork5.includes(day);
+                var kind = (holiday || (verified && verified.holiday.includes(day))) ? 'holiday' :
+                    (verified && verified.additionalRest.includes(day)) ? 'rest' :
+                    override ? 'moved-work' :
+                    (verified && verified.shortened.includes(day)) ? 'shortened' :
+                    (i === 6 || (i === 5 && mode === '5')) ? 'weekend' : 'work';
+                var title = holiday ? t(holiday.name) : labels[kind];
+                return '<span data-work-date="' + date + '" class="' + kind + '" title="' + esc(title || '') + '">' + esc(day) + '</span>';
+            }).join('') + '</div>';
+        }).join('');
+        return '<article class="bp-calendar-month"><h3>' + esc(t(m.name)) +
+            '</h3><div class="bp-mini-week">' + wds.map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') +
+            '</div>' + cells + '</article>';
     }
     function normalizeWorkdaysData(data) {
         var d = normalizeSectionBase(data, 'workdays', 'workdays');
@@ -482,6 +502,7 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
         }); });
         var balance = arr(d.balance || d.balans || d.worktime || d.ish_vaqti || d.rows).map(function (r, i) { return ({
             name: r.name || r.nomi || r.oy || langObj(MONTH_NAMES.uz[i] || ''),
+            month: Number(firstVal(r, ['month','number'], i + 1)),
             days5: firstVal(r, ['days5', 'ish_kuni_5', 'kun_5', 'workdays5', 'ish_kuni'], ''),
             hours5: firstVal(r, ['hours5', 'ish_soati_5', 'soat_5', 'workhours5', 'ish_soati'], ''),
             days6: firstVal(r, ['days6', 'ish_kuni_6', 'kun_6', 'workdays6'], ''),
@@ -492,12 +513,60 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
     }
     function renderWorkdays(data) {
         var d = normalizeWorkdaysData(data);
-        root.innerHTML = sectionHeader(d) + "<div class=\"bp-switch\"><button class=\"active\" data-work-mode=\"5\">5 ".concat(lang === 'ru' ? 'дней' : lang === 'en' ? 'days' : lang === 'zh' ? '天' : 'kunlik', "</button><button data-work-mode=\"6\">6 ").concat(lang === 'ru' ? 'дней' : lang === 'en' ? 'days' : lang === 'zh' ? '天' : 'kunlik', "</button></div><div class=\"bp-workday-months\">").concat((d.months || []).map(renderMonthCard).join(''), "</div><div class=\"bp-subblock\"><h3>").concat(lang === 'ru' ? 'Баланс рабочего времени' : lang === 'en' ? 'Working time balance' : lang === 'zh' ? '工作时间平衡' : 'Iş vaqti balansi', "</h3><div class=\"bp-table-card\"><table class=\"bp-table\"><thead><tr><th>").concat(lang === 'ru' ? 'Месяц' : lang === 'en' ? 'Month' : lang === 'zh' ? '月份' : 'Oy', "</th><th>").concat(lang === 'ru' ? 'Рабочие дни' : lang === 'en' ? 'Workdays' : lang === 'zh' ? '工作日' : 'Iş kuni', "</th><th>").concat(lang === 'ru' ? 'Рабочие часы' : lang === 'en' ? 'Work hours' : lang === 'zh' ? '工时' : 'Iş soati', "</th></tr></thead><tbody data-balance></tbody></table></div></div><div class=\"bp-subblock\"><h3>").concat(lang === 'ru' ? 'Нерабочие праздничные дни' : lang === 'en' ? 'Non-working holidays' : lang === 'zh' ? '非工作节假日' : 'Işlanmaydigan bayram kunlari', "</h3><ul class=\"bp-clean-list\">").concat((d.holidays || []).map(function (h) { return "<li><strong>".concat(esc(h.date), "</strong> \u2014 ").concat(esc(t(h.name)), "</li>"); }).join(''), "</ul></div>");
-        var body = root.querySelector('[data-balance]');
+        var copy = {
+            uz: ['Iş vaqti balansi', 'Oy', 'Iş kuni', 'Iş soati', 'Işlanmaydigan bayram kunlari', 'kunlik', 'soat/hafta',
+                'Iş kuni', 'Dam oliş', 'Qisqartirilgan iş kuni', 'Köçirilgan iş kuni', 'Işlanmaydigan bayram',
+                'Dekabr me’yori odatiy iş jadvali uçun. Olti kunlik 36 soatli haftada dekabr me’yori: {hours} soat. 12-dekabr iş kuni; 31-dekabr dam oliş kuni. Smenali işga tatbiq etilmaydi.', 'Bandlik vazirligi'],
+            ru: ['Баланс рабочего времени', 'Месяц', 'Рабочие дни', 'Рабочие часы', 'Нерабочие праздничные дни', 'дней', 'ч/нед.',
+                'Рабочий день', 'Выходной', 'Сокращённый рабочий день', 'Перенесённый рабочий день', 'Нерабочий праздник',
+                'Декабрьская норма для обычного графика. При шестидневной 36-часовой неделе: {hours} ч. 12 декабря рабочий день, 31 декабря выходной. Не применяется к сменной работе.', 'Министерство занятости'],
+            en: ['Working time balance', 'Month', 'Workdays', 'Work hours', 'Non-working holidays', 'days', 'hours/week',
+                'Workday', 'Day off', 'Shortened workday', 'Rescheduled workday', 'Public holiday',
+                'December figures are for standard schedules. For a six-day, 36-hour week: {hours} hours. 12 December is a workday; 31 December is a day off. Not applicable to shift work.', 'Ministry of Employment'],
+            zh: ['工作时间平衡', '月份', '工作日', '工时', '非工作节假日', '天', '小时／周',
+                '工作日', '休息日', '缩短工作日', '调换后的工作日', '法定节假日',
+                '12月数据适用于标准工时。每周工作六天、36小时的12月标准为{hours}小时。12月12日为工作日，12月31日为休息日。不适用于轮班制。', '就业部']
+        }[lang];
+        var labels = { work: copy[7], weekend: copy[8], rest: copy[8], shortened: copy[9], 'moved-work': copy[10], holiday: copy[11] };
+        var v = d.verifiedUseful;
+        var note = v ? '<p class="bp-calendar-verification">' + esc(copy[12].replace('{hours}', v.hours36)) +
+            ' <a href="' + esc(v.ministry) + '" target="_blank" rel="noopener noreferrer">' + esc(copy[13]) + '</a> · ' +
+            verifiedSource(v.source) + '</p>' : '';
         var mode = '5';
-        var render = function () { body.innerHTML = (d.balance || []).map(function (r) { return "<tr><td>".concat(esc(t(r.name)), "</td><td>").concat(esc(mode === '5' ? r.days5 : (r.days6 || r.days5)), "</td><td>").concat(esc(mode === '5' ? r.hours5 : (r.hours6 || r.hours5)), "</td></tr>"); }).join('') || "<tr><td colspan=\"3\">".concat(lang === 'ru' ? 'Данные не внесены' : lang === 'en' ? 'No data entered' : lang === 'zh' ? '未录入数据' : 'Maʼlumot kiritilmagan', "</td></tr>"); };
-        root.querySelectorAll('[data-work-mode]').forEach(function (b) { return b.addEventListener('click', function () { root.querySelectorAll('[data-work-mode]').forEach(function (x) { return x.classList.remove('active'); }); b.classList.add('active'); mode = b.dataset.workMode; render(); }); });
-        render();
+        root.innerHTML = sectionHeader(d) + note + '<div class="bp-switch">' + ['5','6'].map(function(n) {
+            return '<button type="button" data-work-mode="' + n + '" aria-pressed="' + (n === mode) + '">' +
+                n + ' ' + esc(copy[5]) + ' · 40 ' + esc(copy[6]) + '</button>';
+        }).join('') + '</div><div class="bp-workday-months"></div><div class="bp-subblock"><h3>' +
+            esc(copy[0]) + '</h3><div class="bp-table-card"><table class="bp-table"><thead><tr>' +
+            copy.slice(1,4).map(function(k) { return '<th>' + esc(k) + '</th>'; }).join('') +
+            '</tr></thead><tbody data-balance></tbody></table></div></div><div class="bp-subblock"><h3>' +
+            esc(copy[4]) + '</h3><ul class="bp-clean-list">' + d.holidays.map(function(h) {
+                return '<li><strong>' + esc(h.date) + '</strong> · ' + esc(t(h.name)) + '</li>';
+            }).join('') + '</ul></div>';
+        var body = root.querySelector('[data-balance]');
+        var months = root.querySelector('.bp-workday-months');
+        var render = function () {
+            months.innerHTML = d.months.map(function(m) { return renderMonthCard(m, mode, d, labels); }).join('');
+            body.innerHTML = d.balance.map(function (r) {
+                var f = v && r.month === v.month ? v : {};
+                var keys = ['days' + mode, 'hours' + mode];
+                return '<tr><td>' + esc(t(r.name)) + '</td>' + keys.map(function(k) {
+                    var value = r[k] === '' || r[k] == null ? f[k] : r[k];
+                    return '<td>' + esc(value == null ? '—' : value) + '</td>';
+                }).join('') + '</tr>';
+            }).join('');
+        };
+        var buttons = root.querySelectorAll('[data-work-mode]');
+        buttons.forEach(function (b) { b.addEventListener('click', function () { mode = b.dataset.workMode; changeMode(); }); });
+        function changeMode() {
+            buttons.forEach(function(b) {
+                var active = b.dataset.workMode === mode;
+                b.classList.toggle('active', active);
+                b.setAttribute('aria-pressed', String(active));
+            });
+            render();
+        }
+        changeMode();
     }
     function normalizeRentData(data) {
         var e_2, _a, e_3, _b, e_4, _c, e_5, _d;

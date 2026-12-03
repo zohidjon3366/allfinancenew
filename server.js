@@ -1011,7 +1011,7 @@ const server = http.createServer(async (req, res) => {
       const section = store.sections && store.sections[usefulCustomMatch[1]];
       if (!section) return sendJson(res, 404, { message: 'Foydali bölim topilmadi' });
       const localized = publicUsefulSection(section, lang);
-      if (['calendar', 'rent'].includes(usefulCustomMatch[1])) {
+      if (['calendar', 'rent', 'workdays'].includes(usefulCustomMatch[1])) {
         const verified = require('./data/verified-useful/' + usefulCustomMatch[1] + '.json');
         localized.verifiedUseful = lang === 'uz' ? uzUsefulView(verified) : verified;
       }

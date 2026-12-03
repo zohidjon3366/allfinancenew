@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "node scripts/verify-build.js && node scripts/verify-useful-sources.js && node editorial-releases.js && node --test tests/editorial-releases.test.js tests/fx-rates.test.js",
+    "build": "node scripts/verify-build.js && node scripts/verify-useful-sources.js && node editorial-releases.js && node --test tests/editorial-releases.test.js tests/fx-rates.test.js tests/workdays-view.test.js",
     "start": "node server.js"
   },
   "engines": {
