@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "entries": [
     {
       "date": "2026-08-05",
@@ -1818,6 +1818,24 @@
       },
       "type": "tolov",
       "id": "profit-month-2026-12-23"
+    },
+    {
+      "date": "2026-12-25",
+      "source": "https://lex.uz/uz/acts/-6693921",
+      "title": {
+        "uz": "Pensiya jamğarmasi: xarajatlarni qoplaş",
+        "ru": "Пенсионный фонд: возмещение расходов",
+        "en": "Pension Fund: reimbursement of expenditure",
+        "zh": "养老基金：偿付养老金支出"
+      },
+      "note": {
+        "uz": "Tegişli yuridik şaxslar noyabrda tölangan pensiyalar böyiça xarajatlarni qoplaydi. Bu mehnatda mayiblaniş yoki kasb kasalligi oqibatida tayinlangan nogironlik va boquvçisini yöqotganlik pensiyalariga taalluqli. VMQ-661, Nizomning 32-bandi.",
+        "ru": "Обязанные юридические лица возмещают расходы на выплаченные в ноябре пенсии по инвалидности и по случаю потери кормильца, назначенные вследствие трудового увечья или профессионального заболевания. Постановление КМ № 661, п. 32 Положения.",
+        "en": "Liable legal entities reimburse November payments of disability and survivor pensions awarded because of an occupational injury or disease. Cabinet Resolution No. 661, paragraph 32 of the regulation.",
+        "zh": "承担偿付义务的法人须偿付11月已发放的、因工伤或职业病核定的残疾养老金和遗属养老金支出。依据内阁第661号决议所附条例第32款。"
+      },
+      "type": "tolov",
+      "id": "pension-reimbursement-2026-12-25"
     },
     {
       "date": "2026-12-31",
