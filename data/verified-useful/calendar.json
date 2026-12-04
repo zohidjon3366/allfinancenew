@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03",
+  "checked": "2026-12-04",
   "entries": [
     {
       "date": "2026-08-05",
@@ -1872,6 +1872,24 @@
       },
       "type": "tartib",
       "id": "unified-reporting-2027-01-01"
+    },
+    {
+      "date": "2027-01-01",
+      "source": "https://lex.uz/uz/docs/-8236831",
+      "title": {
+        "uz": "Ijara: 1 000 m² dan katta maydonlar uçun yangi soliq qoidasi",
+        "ru": "Аренда: новое налоговое правило для площадей свыше 1 000 м²",
+        "en": "Rental tax: new rule for properties over 1,000 m²",
+        "zh": "租赁计税：总面积超过1,000平方米的新规则"
+      },
+      "note": {
+        "uz": "2027-yil 1-yanvardan jismoniy yoki yuridik şaxs tadbirkorlik subyektiga umumiy maydoni 1 000 m² dan katta mol-mulkni ijaraga bersa, soliq hisobida eng kam ijara stavkasi qöllanmaydi. Bu istisno Toşkent şahriga tatbiq etilmaydi va soliqdan ozod qilişni anglatmaydi. Asos: PF-100, 4-band «b».",
+        "ru": "С 1 января 2027 года при сдаче физическим или юридическим лицом имущества общей площадью свыше 1 000 м² субъекту предпринимательства минимальная ставка аренды для расчёта налога не применяется. Исключение не действует в городе Ташкенте и не освобождает от налога. Основание: подпункт «б» пункта 4 Указа PF-100.",
+        "en": "From 1 January 2027, when an individual or legal entity rents property with a total area over 1,000 m² to a business, the minimum rental rate is not used for tax calculations. This exception does not apply in Tashkent city and is not a tax exemption. Basis: Decree PF-100, paragraph 4(b).",
+        "zh": "自2027年1月1日起，个人或法人向经营主体出租总面积超过1,000平方米的财产时，计税不适用最低租赁费率。塔什干市不适用此项例外；这并不意味着免税。依据：PF-100号总统令第4款(b)项。"
+      },
+      "type": "tartib",
+      "id": "rent-minimum-exception-2027-01-01"
     }
   ]
 }
