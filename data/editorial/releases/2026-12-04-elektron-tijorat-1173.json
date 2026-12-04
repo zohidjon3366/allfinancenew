@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-04-elektron-tijorat-1173",
+  "date": "2026-12-04",
+  "topics": [
+    "tax",
+    "briefing"
+  ],
+  "sources": [
+    {
+      "url": "https://lex.uz/uz/docs/-8468724",
+      "appliesOn": "2026-12-12",
+      "label": {
+        "uz": "O‘RQ-1173: 1-, 2- va 5-moddalar",
+        "ru": "Закон № ЗРУ-1173: статьи 1, 2 и 5",
+        "en": "Law No. O‘RQ-1173: Articles 1, 2 and 5",
+        "zh": "第 O‘RQ-1173 号法律：第1、2及5条"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "12-dekabrdan elektron tijorat qoidalari özgaradi",
+      "category": "Soliq yangiliklari",
+      "excerpt": "O‘RQ-1173 çet el kompaniyalarining platforma orqali savdosi va mahalliy platformalarning soliq agenti vazifasiga aniqlik kiritadi.",
+      "blocks": [
+        {
+          "heading": "Soliq qoidasi kimga tegişli?",
+          "paragraphs": [
+            "12-dekabrdan Özbekistonda realizatsiya qilingan deb hisoblanadigan tovarlarni platforma orqali jismoniy şaxslarga sotadigan çet el yuridik şaxslari Soliq kodeksining 39-bobidagi tartibga tushadi. Tovar savdosida xaridorning yashash joyi ham, yetkazib beriş manzili ham Özbekistonda bölişi kerak. Mahalliy platforma operatori çet el kompaniyasi foydasiga hisob-kitob qilsa va realizatsiya joyi Özbekiston bölsa, qonunda nazarda tutilgan operatsiyalar böyiça soliq agenti böladi."
+          ]
+        },
+        {
+          "heading": "Buxgalter nimani tekşirsin?",
+          "paragraphs": [
+            "Şartnoma yoki ofertada sotuvçi kimligini va pul kimning foydasiga hisob-kitob qilinişini tekşiring. Tovar savdosida yetkazib beriş va xaridorning yashash joyini tasdiqlovçi yozuvlarni saqlang. Bu özgariş mahalliy marketplace sotuvchilariga avtomatik ravishda yangi QQS stavkasi belgilamaydi."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "С 12 декабря меняются правила электронной торговли",
+      "category": "Налоговые новости",
+      "excerpt": "Закон № ЗРУ-1173 уточняет налогообложение продаж иностранных компаний через платформы и обязанности местных операторов как налоговых агентов.",
+      "blocks": [
+        {
+          "heading": "Кого касается налоговое изменение",
+          "paragraphs": [
+            "С 12 декабря иностранные юридические лица, которые продают физлицам товары через платформы с местом реализации в Узбекистане, подпадают под правила главы 39 Налогового кодекса. Для таких продаж и место жительства покупателя, и место доставки должны быть в Узбекистане. Местный оператор платформы, который рассчитывается в пользу иностранной компании, выступает налоговым агентом по предусмотренным законом операциям, если место реализации — Узбекистан."
+          ]
+        },
+        {
+          "heading": "Что проверить бухгалтеру",
+          "paragraphs": [
+            "Сверьте по договору или оферте, кто продавец и в чью пользу идут расчёты. Для товаров сохраните подтверждения места доставки и места жительства покупателя. Само изменение не вводит автоматически новую ставку НДС для местных продавцов на маркетплейсах."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Uzbekistan’s e-commerce rules change on 12 December",
+      "category": "Tax news",
+      "excerpt": "Law No. O‘RQ-1173 clarifies how foreign companies’ platform sales are taxed and when local platform operators act as tax agents.",
+      "blocks": [
+        {
+          "heading": "Who the tax change affects",
+          "paragraphs": [
+            "From 12 December, foreign companies selling goods to individuals through platforms fall under Chapter 39 of the Tax Code when the place of supply is Uzbekistan. For these sales, both the buyer’s residence and the delivery destination must be in Uzbekistan. A local platform operator that settles payments in favour of the foreign company acts as tax agent for covered transactions when the place of supply is Uzbekistan."
+          ]
+        },
+        {
+          "heading": "What accountants should check",
+          "paragraphs": [
+            "Check the contract or public offer to identify the seller and who receives settlement. Retain evidence of buyer residence and delivery destination for goods. The amendment does not automatically introduce a new VAT rate for local marketplace sellers."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "乌兹别克斯坦电子商务规则将于12月12日调整",
+      "category": "税务新闻",
+      "excerpt": "第 O‘RQ-1173 号法律明确了境外企业通过平台销售的税务处理，以及本地平台运营商何时承担税务代理义务。",
+      "blocks": [
+        {
+          "heading": "税务调整适用于谁",
+          "paragraphs": [
+            "自12月12日起，境外法人通过电商平台向个人销售商品，且销售地认定为乌兹别克斯坦的，适用税法第39章。对于此类商品销售，买方居住地和交货地点均须在乌兹别克斯坦。销售地在乌兹别克斯坦、且本地平台运营商向境外企业结算时，该运营商就法律规定的交易承担税务代理义务。"
+          ]
+        },
+        {
+          "heading": "会计人员应核对什么",
+          "paragraphs": [
+            "根据合同或公开要约确认卖方及结算款的收款方。商品交易应保留买方居住地和交货地点的凭证。此项修订并不自动为本地平台卖家设立新的增值税税率。"
+          ]
+        }
+      ]
+    }
+  }
+}
