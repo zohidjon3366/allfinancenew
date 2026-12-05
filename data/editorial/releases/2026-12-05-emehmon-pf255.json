@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-05-emehmon-pf255",
+  "date": "2026-12-05",
+  "topics": [
+    "accounting",
+    "briefing"
+  ],
+  "sources": [
+    {
+      "url": "https://lex.uz/uz/docs/-8644096",
+      "publishedOn": "2026-12-02",
+      "appliesOn": "2026-12-02",
+      "label": {
+        "uz": "PF-255: 1-ilovaning 13-, 17- va 19-bandlari, 4-ilovaning 6-bandi",
+        "ru": "УП-255: пункты 13, 17 и 19 приложения 1 и пункт 6 приложения 4",
+        "en": "Decree PF-255: Annex 1, paragraphs 13, 17 and 19; Annex 4, paragraph 6",
+        "zh": "第 PF-255 号总统令：附件1第13、17和19段及附件4第6段"
+      }
+    },
+    {
+      "url": "https://lex.uz/uz/docs/-7623461",
+      "label": {
+        "uz": "ÖRQ-1074: 13-modda",
+        "ru": "Закон № ЗРУ-1074: статья 13",
+        "en": "Law O‘RQ-1074: Article 13",
+        "zh": "第 O‘RQ-1074 号法律：第13条"
+      },
+      "appliesOn": "2025-10-12",
+      "publishedOn": "2025-07-11"
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "E-mehmon: mehmonxonalar uçun amaldagi tartib",
+      "category": "Buxgalteriya yangiliklari",
+      "excerpt": "2-dekabrdan PF-255 kuçga kirdi. Çet ellik mehmonni joylaşgan zahoti röyxatga oliş talabi saqlanadi; endi hujjatlarda yangi huquqiy asosni körsating.",
+      "blocks": [
+        {
+          "heading": "Çet ellik mehmon qanday röyxatga olinadi?",
+          "paragraphs": [
+            "Masʼul xodim çet el fuqarosi yoki fuqaroligi bölmagan şaxsni, u qança vaqtga kelganidan qatʼi nazar, joylaşgan vaqtida E-mehmon’da röyxatga oladi. Mehmonxona QR-kod bilan himoyalangan qayd varağini beradi. Joylaşganda röyxatga oliş talabi avval ham bor edi."
+          ]
+        },
+        {
+          "heading": "Administrator va buxgalter nimani tekşirsin?",
+          "paragraphs": [
+            "Yöriqnoma eski 593-son qarorning bekor qilingan nizomiga tayansa, E-mehmon qismi uçun PF-255’ning 1-ilovasini körsating. Özbekiston fuqarolari uçun ÖRQ-1074’ning 13-moddasidagi asosni saqlang. Smena yakunida joylaşiş qaydlari va fiskal tuşumlarni alohida soliştiring: QR-kodli qayd varaği fiskal çek örnini bosmaydi."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "E-mehmon: действующий порядок для гостиниц",
+      "category": "Новости бухгалтерии",
+      "excerpt": "Указ № УП-255 действует со 2 декабря. Иностранных гостей по-прежнему регистрируют при заселении, но в документах следует ссылаться на новое основание.",
+      "blocks": [
+        {
+          "heading": "Как регистрировать иностранных гостей",
+          "paragraphs": [
+            "Ответственный сотрудник регистрирует иностранного гражданина или лицо без гражданства в E-mehmon при заселении, независимо от срока проживания. Гостиница выдаёт регистрационный лист, защищённый QR-кодом. Требование о регистрации при заселении действовало и ранее."
+          ]
+        },
+        {
+          "heading": "Что проверить администратору и бухгалтеру",
+          "paragraphs": [
+            "Если инструкция ссылается на отменённое положение постановления № 593, укажите для процедуры E-mehmon приложение 1 к УП-255. Для граждан Узбекистана сохраняется отдельное основание: статья 13 закона № ЗРУ-1074. При закрытии смены сверяйте записи о заселении и фискальную выручку раздельно: регистрационный лист с QR-кодом не заменяет фискальный чек."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "E-mehmon: the rules hotels should use now",
+      "category": "Accounting news",
+      "excerpt": "Decree PF-255 took effect on 2 December. Hotels must still register foreign guests at check-in, but should update the legal reference in their procedures.",
+      "blocks": [
+        {
+          "heading": "How to register foreign guests",
+          "paragraphs": [
+            "Designated staff register foreign nationals and stateless persons in E-mehmon at check-in, regardless of the length of their stay. The hotel issues a QR-protected registration slip. Registration at check-in was already required."
+          ]
+        },
+        {
+          "heading": "What front-desk and accounting teams should check",
+          "paragraphs": [
+            "If the hotel manual still cites the repealed regulation under Resolution No. 593, use Annex 1 to PF-255 for the E-mehmon procedure. Keep the separate legal basis for Uzbek citizens in Article 13 of Law O‘RQ-1074. At shift close, reconcile check-in records and fiscal takings separately: a QR registration slip is not a fiscal receipt."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "E-mehmon：酒店现行入住登记规则",
+      "category": "会计新闻",
+      "excerpt": "第 PF-255 号总统令自12月2日起生效。酒店仍须在外籍旅客入住时办理登记，但应更新内部文件引用的法规。",
+      "blocks": [
+        {
+          "heading": "如何为外籍旅客办理登记",
+          "paragraphs": [
+            "无论停留时间长短，酒店指定工作人员均须在外籍旅客或无国籍人士入住时通过 E-mehmon 办理登记。酒店向旅客提供带二维码保护的登记凭单。入住时登记并非新增义务。"
+          ]
+        },
+        {
+          "heading": "前台与会计应核对什么",
+          "paragraphs": [
+            "如果内部指引仍引用第593号决议中已废止的规定，应将 E-mehmon 登记流程的依据更新为第 PF-255 号总统令附件1。乌兹别克斯坦公民的登记继续适用第 O‘RQ-1074 号法律第13条。交接班时应分别核对入住登记和收银记录：带二维码的登记凭单不能替代财税收据。"
+          ]
+        }
+      ]
+    }
+  }
+}
