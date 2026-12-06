@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04",
+  "checked": "2026-12-06",
   "entries": [
     {
       "date": "2026-08-05",
@@ -1494,6 +1494,24 @@
       },
       "type": "tolov",
       "id": "property-land-2026-12-10"
+    },
+    {
+      "date": "2026-12-10",
+      "source": "https://lex.uz/uz/docs/-5115911",
+      "title": {
+        "uz": "JŞDS va ijtimoiy soliq: ma’lumotlarni kiritiş",
+        "ru": "НДФЛ и социальный налог: внесение данных",
+        "en": "Payroll income and social tax: enter data",
+        "zh": "工资个人所得税和社会税：录入数据"
+      },
+      "note": {
+        "uz": "Soliq organi noyabr hisobotini şakllantirişi uçun 736-son qarorning 3¹-ilovasidagi nizomning 4-bandida nazarda tutilgan tegişli ma’lumotlarni şaxsiy kabinetning interaktiv xizmatiga 10-dekabrdan keçiktirmay kiriting (15-band «a» kichik bandi). Bu hisobotni topşiriş yoki soliqni tölaş muddati emas.",
+        "ru": "Не позднее 10 декабря внесите через интерактивный сервис личного кабинета применимые сведения из п. 4 положения (приложение 3¹ к постановлению № 736), чтобы налоговый орган сформировал отчёт за ноябрь (подп. «а» п. 15). Это не срок сдачи отчёта или уплаты налога.",
+        "en": "By 10 December, enter applicable data listed in paragraph 4 of the regulation (Annex 3¹ to Resolution No. 736) through the taxpayer account’s interactive service so the tax authority can prepare the November return (paragraph 15(a)). This is not the filing or payment deadline.",
+        "zh": "请于12月10日前通过纳税人账户的交互服务填报第736号决议附件3¹所列规定第4条适用数据，以便税务机关生成11月申报表（第15条(a)项）。这不是申报或缴税截止日期。"
+      },
+      "type": "boshqa",
+      "id": "payroll-input-data-2026-12-10"
     },
     {
       "date": "2026-12-12",
