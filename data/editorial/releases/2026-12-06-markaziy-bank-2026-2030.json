@@ -1,0 +1,102 @@
+{
+  "id": "2026-12-06-markaziy-bank-2026-2030",
+  "date": "2026-12-06",
+  "topics": [
+    "banking",
+    "finance"
+  ],
+  "sources": [
+    {
+      "url": "https://cbu.uz/uz/press_center/releases/5085301/",
+      "publishedOn": "2026-12-01",
+      "label": {
+        "uz": "Markaziy bankning 1-dekabrdagi rasmiy xabari",
+        "ru": "Сообщение Центрального банка от 1 декабря",
+        "en": "Central Bank announcement, 1 December",
+        "zh": "中央银行12月1日公告"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "Markaziy bank 2030-yilgaça tölov tizimi rejalarini eʼlon qildi",
+      "category": "Bank yangiliklari",
+      "excerpt": "Strategiyada Open Banking, tezkor banklararo ötkazmalar va kiçik biznes uçun moliyaviy xizmatlar marketpleysi rejalashtirilgan. Bu xizmatlar işga tuşirilgani haqida eʼlon emas.",
+      "blocks": [
+        {
+          "heading": "Qanday özgarişlar rejalashtirilgan?",
+          "paragraphs": [
+            "Markaziy bank 1-dekabrda eʼlon qilgan 2026–2030-yillar strategiyasida Open Banking’ni bosqiçma-bosqiç joriy etiş va jismoniy şaxslar uçun bir bank hisobvarağidan boşqasiga tezkor ötkazmalarni yölga qöyiş közda tutilgan. Raqamli tölovlar uluşini 2030-yilgaça kamida 85 foizga yetkaziş maqsad qilingan.",
+            "Mikro, kiçik va örta biznes uçun moliyaviy xizmatlar marketpleysini yaratiş ham rejada bor. Hujjatda tölov tizimini modernizatsiya qiliş va bank islohotlarini 2027-yilda jadallaştiriş belgilangan."
+          ]
+        },
+        {
+          "heading": "Korxonalar nimani kuzatsin?",
+          "paragraphs": [
+            "Strategiya yangi xizmatlardan hozirning özida foydalaniş mumkinligini anglatmaydi. Hisob tizimini özgartirişdan oldin bankingiz qaysi xizmatni qaçon işga tuşirişini va uning tariflari, limitlari hamda köçirma formatini tekşiring."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "Центробанк представил планы развития платежей до 2030 года",
+      "category": "Банковские новости",
+      "excerpt": "В стратегии предусмотрены открытый банкинг, мгновенные межбанковские переводы и маркетплейс финансовых услуг для малого бизнеса. О запуске этих сервисов не объявлено.",
+      "blocks": [
+        {
+          "heading": "Что планирует Центробанк",
+          "paragraphs": [
+            "Стратегия на 2026–2030 годы, опубликованная 1 декабря, предусматривает поэтапное внедрение открытого банкинга и быстрых переводов между банковскими счетами для физических лиц. К 2030 году долю цифровых платежей планируют довести как минимум до 85%.",
+            "Для микро-, малых и средних предприятий планируется маркетплейс финансовых услуг. В 2027 году Центробанк рассчитывает ускорить модернизацию платёжной системы и банковские реформы."
+          ]
+        },
+        {
+          "heading": "За чем следить компаниям",
+          "paragraphs": [
+            "Стратегия не означает, что сервисы уже доступны. Прежде чем менять учётные процессы, уточните у своего банка сроки запуска, тарифы, лимиты и формат выписок."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Uzbekistan’s Central Bank sets out payment plans through 2030",
+      "category": "Banking news",
+      "excerpt": "The strategy sets out plans for open banking, instant interbank transfers and a marketplace for small-business financial services. It is not a launch announcement.",
+      "blocks": [
+        {
+          "heading": "What the Central Bank plans",
+          "paragraphs": [
+            "The 2026–2030 strategy, published on 1 December, calls for phased introduction of open banking and instant account-to-account transfers for individuals. It targets a digital share of at least 85% of payments by 2030.",
+            "The strategy also envisages a financial-services marketplace for micro, small and medium businesses. The Central Bank plans to accelerate payment-system modernisation and banking reforms in 2027."
+          ]
+        },
+        {
+          "heading": "What businesses should watch",
+          "paragraphs": [
+            "The strategy does not make these services available now. Before changing your accounting workflows, ask your bank when it will launch each service and check its fees, limits and statement format."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "乌兹别克斯坦央行公布至2030年的支付发展计划",
+      "category": "银行新闻",
+      "excerpt": "战略提出逐步推进开放银行、银行间即时转账，以及面向小微企业的金融服务平台。这并非服务上线公告。",
+      "blocks": [
+        {
+          "heading": "央行计划推进哪些改革？",
+          "paragraphs": [
+            "央行于12月1日公布的2026—2030年战略提出分阶段推行开放银行，并为个人提供银行账户间即时转账。其目标是到2030年让数字支付占比达到至少85%。",
+            "该战略还计划建立面向微型、小型和中型企业的金融服务平台，并于2027年加快支付系统现代化和银行改革。"
+          ]
+        },
+        {
+          "heading": "企业需要关注什么？",
+          "paragraphs": [
+            "战略公布并不意味着相关服务已可使用。调整会计流程之前，请向开户银行核实上线时间、收费标准、限额及对账单格式。"
+          ]
+        }
+      ]
+    }
+  }
+}
