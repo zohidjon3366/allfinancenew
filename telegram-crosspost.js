@@ -13,8 +13,8 @@ const MAX_AGE = 48 * 3600 * 1000;
 const CARD_TIME = Date.parse('2026-12-07T19:01:00Z'); // Dec 8, 00:01 Asia/Tashkent
 const CARD_PHOTO = 'constitution-day-2026.jpg';
 const CARD_RECEIPT = 'holiday.constitution-day-2026';
-const CARD_INSTAGRAM_MEDIA = "https://static.metricool.com/planner/202612/8508241-file-9027286561699066964.jpeg";
-const CARD_SHA256 = '4b56b1fe84a35b2adbe2a344c77a1933d52e0ad4e8b5b487d857cca1e43e2bb7';
+const CARD_INSTAGRAM_MEDIA = new Set(["https://static.metricool.com/planner/202612/8508241-file-9027286561699066964.jpeg","https://static.metricool.com/planner/202612/8508241-file-15004085033017499675.jpeg"]);
+const CARD_SHA256 = '3a97358d7d9b0da97722203078713423351f58cdb778e1f4f492786a9b73e193';
 const CARD_CAPTION = "🇺🇿 8-dekabr, O‘zbekiston Respublikasi Konstitutsiyasi kuni muborak bo‘lsin!\n\nYurtimizga tinchlik, oilalaringizga farovonlik va ishlaringizga rivoj tilaymiz.\n\nHurmat bilan, ALL FINANCE jamoasi.";
 
 function scheduledCard(now = Date.now()) {
@@ -34,7 +34,7 @@ async function sendScheduledCard({dir,api,log,verifiedChat}) {
 }
 
 function command(post, now = Date.now()) {
-  if (Array.isArray(post?.media) && post.media.length === 1 && post.media[0] === CARD_INSTAGRAM_MEDIA) return null;
+  if (Array.isArray(post?.media) && post.media.length === 1 && CARD_INSTAGRAM_MEDIA.has(post.media[0])) return null;
   const permalink = typeof post?.permalink === 'string' && /^https:\/\/www\.instagram\.com\/(?:p|reel)\/([A-Za-z0-9_-]{5,24})\/$/.exec(post.permalink);
   const verified = typeof post?.verifiedAt === 'string' && /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d{3})?Z$/.test(post.verifiedAt) ? Date.parse(post.verifiedAt) : NaN;
   if (!permalink || post.account !== CHANNEL || !Number.isFinite(verified) || verified < Math.max(START, now - MAX_AGE) || verified > now) return null;
@@ -161,7 +161,7 @@ function start({dataDir, readPublishedEditorial, env = process.env, log = consol
       if (queue.version !== 1 || !Array.isArray(queue.posts) || queue.posts.length > 30) { status('queue_invalid'); return; }
       status('ready: verified bot, channel and posting permission');
       for (const post of queue.posts) {
-        if (Array.isArray(post?.media) && post.media.length === 1 && post.media[0] === CARD_INSTAGRAM_MEDIA) continue;
+        if (Array.isArray(post?.media) && post.media.length === 1 && CARD_INSTAGRAM_MEDIA.has(post.media[0])) continue;
         const job = command(post);
         if (job?.videoPath) {
           let videoBytes;
