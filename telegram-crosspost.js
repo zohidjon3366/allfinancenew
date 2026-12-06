@@ -2,6 +2,7 @@
 
 const fs = require('node:fs/promises');
 const path = require('node:path');
+const {createHash} = require('node:crypto');
 const {publishEditorial} = require('./telegram-editorial');
 const CHANNEL = '@allfinanceuz';
 const BOT = 'allfinance_posts_bot';
@@ -9,7 +10,31 @@ const QUEUE = 'https://raw.githubusercontent.com/zohidjon3366/allfinancenew/refs
 const START = Date.parse('2026-12-02T13:24:00Z');
 const MAX_AGE = 48 * 3600 * 1000;
 
+const CARD_TIME = Date.parse('2026-12-07T19:01:00Z'); // Dec 8, 00:01 Asia/Tashkent
+const CARD_PHOTO = 'constitution-day-2026.jpg';
+const CARD_RECEIPT = 'holiday.constitution-day-2026';
+const CARD_INSTAGRAM_MEDIA = "https://static.metricool.com/planner/202612/8508241-file-9027286561699066964.jpeg";
+const CARD_SHA256 = '4b56b1fe84a35b2adbe2a344c77a1933d52e0ad4e8b5b487d857cca1e43e2bb7';
+const CARD_CAPTION = "🇺🇿 8-dekabr, O‘zbekiston Respublikasi Konstitutsiyasi kuni muborak bo‘lsin!\n\nYurtimizga tinchlik, oilalaringizga farovonlik va ishlaringizga rivoj tilaymiz.\n\nHurmat bilan, ALL FINANCE jamoasi.";
+
+function scheduledCard(now = Date.now()) {
+  if (now < CARD_TIME || now >= CARD_TIME + 10 * 60 * 1000) return null;
+  return {id:CARD_RECEIPT, method:'sendPhoto', payload:{chat_id:CHANNEL,caption:CARD_CAPTION}};
+}
+
+async function sendScheduledCard({dir,api,log,verifiedChat}) {
+  const job = scheduledCard();
+  if (!job) return;
+  try { await fs.access(path.join(dir,job.id+'.json')); return; }
+  catch (err) { if (err.code !== 'ENOENT') throw err; }
+  const photoBytes = await fs.readFile(path.join(__dirname,'assets','social',CARD_PHOTO));
+  if (createHash('sha256').update(photoBytes).digest('hex') !== CARD_SHA256)
+    throw new Error('holiday_photo_mismatch');
+  await deliver({job:{...job,photoBytes},dir,api,verifiedChat,log});
+}
+
 function command(post, now = Date.now()) {
+  if (Array.isArray(post?.media) && post.media.length === 1 && post.media[0] === CARD_INSTAGRAM_MEDIA) return null;
   const permalink = typeof post?.permalink === 'string' && /^https:\/\/www\.instagram\.com\/(?:p|reel)\/([A-Za-z0-9_-]{5,24})\/$/.exec(post.permalink);
   const verified = typeof post?.verifiedAt === 'string' && /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d{3})?Z$/.test(post.verifiedAt) ? Date.parse(post.verifiedAt) : NaN;
   if (!permalink || post.account !== CHANNEL || !Number.isFinite(verified) || verified < Math.max(START, now - MAX_AGE) || verified > now) return null;
@@ -121,6 +146,8 @@ function start({dataDir, readPublishedEditorial, env = process.env, log = consol
       let verifiedChat;
       try { verifiedChat = await verify(api); }
       catch (error) { status(['bot_mismatch','channel_mismatch','posting_permission_missing','telegram_400','telegram_401','telegram_403'].includes(error.message) ? error.message : 'telegram_check_unavailable'); return; }
+      try { await sendScheduledCard({dir,api,log,verifiedChat}); }
+      catch { log('[telegram-crosspost] holiday_card_check_unavailable'); }
       if (typeof readPublishedEditorial === 'function') {
         try { await publishEditorial({items:readPublishedEditorial(),dir,api,deliver,verifiedChat,log}); }
         catch { status('editorial_check_unavailable'); }
@@ -134,6 +161,7 @@ function start({dataDir, readPublishedEditorial, env = process.env, log = consol
       if (queue.version !== 1 || !Array.isArray(queue.posts) || queue.posts.length > 30) { status('queue_invalid'); return; }
       status('ready: verified bot, channel and posting permission');
       for (const post of queue.posts) {
+        if (Array.isArray(post?.media) && post.media.length === 1 && post.media[0] === CARD_INSTAGRAM_MEDIA) continue;
         const job = command(post);
         if (job?.videoPath) {
           let videoBytes;
@@ -148,9 +176,19 @@ function start({dataDir, readPublishedEditorial, env = process.env, log = consol
     } catch { status('crosspost_check_unavailable'); }
     finally { busy = false; }
   }
+  const untilCard = CARD_TIME - Date.now();
+  if (untilCard > 0 && untilCard <= 2147483647) {
+    const cardTimer = setTimeout(async () => {
+      try {
+        await fs.mkdir(dir, {recursive:true,mode:0o700});
+        if (scheduledCard()) await sendScheduledCard({dir,api,log,verifiedChat:await verify(api)});
+      } catch { log('[telegram-crosspost] holiday_card_check_unavailable'); }
+    }, untilCard);
+    cardTimer.unref();
+  }
   void tick();
   const timer = setInterval(tick, 90000);
   timer.unref();
 }
 
-module.exports = {start, command, verify, deliver, telegram};
+module.exports = {start, command, verify, deliver, telegram, scheduledCard};
