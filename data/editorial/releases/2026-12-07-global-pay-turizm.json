@@ -1,0 +1,102 @@
+{
+  "id": "2026-12-07-global-pay-turizm",
+  "date": "2026-12-07",
+  "topics": [
+    "banking",
+    "finance"
+  ],
+  "sources": [
+    {
+      "url": "https://cbu.uz/uz/press_center/releases/5136513/",
+      "publishedOn": "2026-12-07",
+      "label": {
+        "uz": "Markaziy bankning 7-dekabrdagi rasmiy xabari",
+        "ru": "Сообщение Центрального банка от 7 декабря",
+        "en": "Central Bank announcement, 7 December",
+        "zh": "中央银行12月7日公告"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "Turistik xizmatlar uçun xorijiy kartalarda onlayn tölov sinovi",
+      "category": "Bank yangiliklari",
+      "excerpt": "Markaziy bank Global Pay loyihasini sinovdan ötkazişga ruxsat berdi. Imkoniyat barcha mehmonxonalarga emas, reyestrga kiritilgan turizm korxonalariga tegishli.",
+      "blocks": [
+        {
+          "heading": "Sinov nimani öz ichiga oladi?",
+          "paragraphs": [
+            "Markaziy bankning 7-dekabrdagi xabariga köra, sinov 2026-yil 1-dekabrdan 2028-yil 30-noyabrgaça davom etadi. MyUzbekistan va yagona elektron çipta tizimi orqali reyestrdagi Özbekiston turizm korxonalarining xizmatlari hamda çiptalari uçun xorijda çiqarilgan Visa, Mastercard, UnionPay va boşqa xalqaro kartalarda tölaş közda tutilgan. Loyiha ariza beruvçilari Global Solutions va Kapitalbank."
+          ]
+        },
+        {
+          "heading": "Mehmonxona rahbari nimani tekşirsin?",
+          "paragraphs": [
+            "Avval korxonangiz sinov reyestriga kiritilganini aniqlang. Xabarda komissiya, pul tuşadigan muddat va valyuta, shuningdek, pul qaytariş tartibi ochiqlanmagan. Ulanişdan oldin bu şartlarni tölov xizmatidan aniqlang va hisobot namunasini sörang.",
+            "Hisobni tekşirişda bron yoki çipta raqami böyiça mijoz tölagan summani, qaytarilgan mablağni, ushlangan komissiyani va bankka tuşgan sof summani soliştiring. Farqni hujjat bilan tasdiqlamasdan komissiyaga yozmang."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "В Узбекистане одобрили пилот оплаты туристических услуг иностранными картами",
+      "category": "Банковские новости",
+      "excerpt": "Центробанк разрешил испытание Global Pay. Возможность касается не всех гостиниц, а организаций туристической отрасли, включённых в реестр участников.",
+      "blocks": [
+        {
+          "heading": "Что предусмотрено пилотом",
+          "paragraphs": [
+            "Согласно сообщению Центробанка от 7 декабря, испытание длится с 1 декабря 2026 года по 30 ноября 2028 года. В MyUzbekistan и единой электронной билетной системе предусмотрена оплата билетов и услуг узбекских организаций из реестра картами Visa, Mastercard, UnionPay и другими международными картами иностранных банков. Заявители проекта — Global Solutions и Kapitalbank."
+          ]
+        },
+        {
+          "heading": "Что проверить руководителю гостиницы",
+          "paragraphs": [
+            "Сначала уточните, включена ли ваша компания в реестр. В сообщении не указаны комиссии, сроки и валюта расчётов или порядок возврата. До подключения запросите эти условия и образец отчёта у платёжного сервиса.",
+            "По номеру бронирования или билета сопоставьте сумму платежа клиента, возвраты, удержанную комиссию и чистое зачисление на счёт. Не списывайте разницу на комиссию без подтверждающего документа."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Uzbekistan approves a pilot for foreign-card payments for tourism services",
+      "category": "Banking news",
+      "excerpt": "The Central Bank authorised the Global Pay pilot. It applies to registered tourism providers, not automatically to every hotel.",
+      "blocks": [
+        {
+          "heading": "What the pilot covers",
+          "paragraphs": [
+            "The Central Bank’s 7 December announcement gives a test period of 1 December 2026 to 30 November 2028. MyUzbekistan and the unified electronic ticketing system are to accept payments for tickets and services from registered Uzbek tourism providers using foreign-issued Visa, Mastercard, UnionPay and other international cards. Global Solutions and Kapitalbank applied for the pilot."
+          ]
+        },
+        {
+          "heading": "What hotel managers should check",
+          "paragraphs": [
+            "First confirm that your business is on the participant register. The notice does not specify fees, settlement timing or currency, or the refund process. Ask the payment provider for these terms and a sample report before onboarding.",
+            "Use the booking or ticket reference to reconcile the gross customer payment, any refund, the fee withheld and the net bank credit. Do not record an unexplained difference as a fee without supporting evidence."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "乌兹别克斯坦批准境外银行卡在线支付旅游服务试点",
+      "category": "银行新闻",
+      "excerpt": "乌兹别克斯坦中央银行批准测试 Global Pay。试点面向列入参与名册的旅游服务商，并非所有酒店都能自动参加。",
+      "blocks": [
+        {
+          "heading": "试点覆盖哪些支付场景？",
+          "paragraphs": [
+            "根据中央银行12月7日的公告，试点期为2026年12月1日至2028年11月30日。名册内乌兹别克斯坦旅游服务商的门票及相关服务，可通过 MyUzbekistan 和统一电子票务系统，使用境外银行发行的 Visa、Mastercard、UnionPay 等国际银行卡支付。项目申请方为 Global Solutions 和 Kapitalbank。"
+          ]
+        },
+        {
+          "heading": "酒店负责人应核实什么？",
+          "paragraphs": [
+            "先核实企业是否已列入试点名册。公告未说明手续费、结算时限和币种，也未公布退款流程。接入前，请向支付服务商确认这些条件并索取报表示例。",
+            "对账时按预订号或票号核对客户原付款金额、退款、扣除的手续费及银行实际净入账金额。没有凭证，不要把差额直接记作手续费。"
+          ]
+        }
+      ]
+    }
+  }
+}
