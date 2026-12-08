@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-08-litsenziya-xabar-tartibi",
+  "date": "2026-12-08",
+  "topics": [
+    "economy"
+  ],
+  "sources": [
+    {
+      "url": "https://lex.uz/docs/-8453896",
+      "publishedOn": "2026-09-07",
+      "label": {
+        "uz": "466-son qaror va ilovasi (Lex.uz)",
+        "ru": "Постановление № 466 и приложение (Lex.uz)",
+        "en": "Resolution No. 466 and its annex (Lex.uz)",
+        "zh": "第466号决议及其附件（Lex.uz）"
+      },
+      "appliesOn": "2026-12-08"
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "8-dekabrdan litsenziya qoidalari buzilgani haqida xabar beriş tartibi amal qiladi",
+      "category": "Biznes yangiliklari",
+      "excerpt": "466-son qaror litsenziya, ruxsatnoma va xabarnoma tartibiga oid qoidabuzarliklar haqida xabar beriş tartibini belgiladi. Mukofot faqat jarima amalda undirilsa tölanadi.",
+      "blocks": [
+        {
+          "heading": "Nima özgardi?",
+          "paragraphs": [
+            "2026-yil 8-dekabrdan Vazirlar Mahkamasining 466-son qarori kuçga kirdi. Jismoniy va yuridik şaxslar bu sohaga oid qoidabuzarlik haqida maxsus elektron tizim yoki Adliya vazirligining mobil ilovasi orqali vakolatli organga xabar berişi mumkin. Xabar tasdiqlanib, uning asosida jarima amalda undirilsa, xabar beruvçi undirilgan summaning 10 foizi miqdorida bir martalik mukofot olişi mumkin. Mukofotni oliş ixtiyoriy."
+          ]
+        },
+        {
+          "heading": "Korxona rahbari nimalarni tekşirsin?",
+          "paragraphs": [
+            "Faoliyatingiz uçun qaysi hujjat talab qilinişini aniqlang: litsenziya, ruxsatnoma yoki taqdim etilgan xabarnoma. Hujjatdagi faoliyat turi va amal qiliş muddatini amaldagi holat bilan soliştiring. Bu yangi soliq yoki jarima stavkasi emas: 10 foiz xabar beruvçining mukofotiga tegişli."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "С 8 декабря действует порядок подачи сообщений о нарушениях в сфере лицензирования",
+      "category": "Новости для бизнеса",
+      "excerpt": "Постановление № 466 регулирует сообщения о нарушениях при лицензировании, выдаче разрешений и уведомлении. Вознаграждение выплачивается только при фактическом взыскании штрафа.",
+      "blocks": [
+        {
+          "heading": "Что изменилось",
+          "paragraphs": [
+            "8 декабря 2026 года вступило в силу постановление Кабинета Министров № 466. Физические и юридические лица могут сообщать о таких нарушениях уполномоченному органу через специальную электронную систему или мобильное приложение Министерства юстиции. Если сведения подтвердились и по этому сообщению фактически взыскан штраф, заявитель может получить разовое вознаграждение в размере 10% от взысканной суммы. Получать его необязательно."
+          ]
+        },
+        {
+          "heading": "Что проверить руководителю",
+          "paragraphs": [
+            "Уточните, что требуется для вашей деятельности: лицензия, разрешение или поданное уведомление. Сверьте вид деятельности и срок действия документа с фактической работой. Это не новый налог или размер штрафа: 10% относится к вознаграждению заявителя."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Uzbekistan’s licensing violation reporting rules take effect on 8 December",
+      "category": "Business news",
+      "excerpt": "Resolution No. 466 sets out how to report violations involving licences, permits and notifications. A reward is available only if a fine is actually collected.",
+      "blocks": [
+        {
+          "heading": "What changed?",
+          "paragraphs": [
+            "Cabinet of Ministers Resolution No. 466 took effect on 8 December 2026. Individuals and legal entities can report violations in this area to the competent authority through the dedicated electronic system or the Ministry of Justice’s mobile app. If the information is substantiated and a fine resulting from the report is actually collected, the reporter can receive an optional one-time reward of 10% of the amount collected."
+          ]
+        },
+        {
+          "heading": "What should business owners check?",
+          "paragraphs": [
+            "Confirm whether your activity requires a licence, a permit or a filed notification. Check that the document covers the activity you actually carry out and is still valid. This is not a new tax or fine rate: the 10% refers to the reporter’s reward."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "乌兹别克斯坦许可违规举报规则自12月8日起生效",
+      "category": "商业新闻",
+      "excerpt": "第466号决议规定了涉及许可证、审批和备案程序的违规举报方式。只有罚款实际收缴后，才可发放奖励。",
+      "blocks": [
+        {
+          "heading": "有哪些变化？",
+          "paragraphs": [
+            "内阁第466号决议自2026年12月8日起生效。个人和法人可通过专门电子系统或司法部移动应用向主管部门举报相关违规行为。举报内容经核实，且据此作出的罚款已实际收缴后，举报人可自愿领取相当于实收罚款10%的一次性奖励。"
+          ]
+        },
+        {
+          "heading": "企业负责人应核查什么？",
+          "paragraphs": [
+            "先确认经营活动是否需要许可证、批准文件或已提交的备案通知。核对文件涵盖的业务范围和有效期是否与实际经营相符。这不是新税种或新的罚款比例，10%指的是举报奖励。"
+          ]
+        }
+      ]
+    }
+  }
+}
