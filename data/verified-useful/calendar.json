@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-06",
+  "checked": "2026-12-08",
   "entries": [
     {
       "date": "2026-08-05",
@@ -1512,6 +1512,24 @@
       },
       "type": "boshqa",
       "id": "payroll-input-data-2026-12-10"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "https://gov.uz/oz/soliq/news/view/246045",
+      "title": {
+        "uz": "Markirovka: 84 ta umumiy MXIK nofaol böladi",
+        "ru": "Маркировка: 84 общих ИКПУ станут неактивными",
+        "en": "Digital marking: 84 generic product codes become inactive",
+        "zh": "数字标识：84个通用商品代码将停用"
+      },
+      "note": {
+        "uz": "Soliq qömitasi röyxatidagi 84 ta umumiy MXIK 11-dekabrdan nofaol holatga ötkaziladi. Majburiy markirovkalanadigan mahsulotni sotishda elektron hisobvaraq-faktura va kassa çekida mahsulotga mos MXIKni tanlang. Bu hisobot yoki tölov muddati emas.",
+        "ru": "С 11 декабря 84 общих ИКПУ из перечня Налогового комитета будут неактивны. При продаже товаров с обязательной цифровой маркировкой указывайте соответствующий товару ИКПУ в электронной счёт-фактуре и кассовом чеке. Это не срок отчётности или уплаты.",
+        "en": "From 11 December, the 84 generic product codes (MXIK) on the Tax Committee’s list become inactive. When selling goods subject to mandatory digital marking, use the code for the specific product on electronic invoices and cash-register receipts. This is not a filing or payment deadline.",
+        "zh": "自12月11日起，税务委员会清单中的84个通用商品代码（MXIK）将停用。销售须加贴强制性数字标识的商品时，请在电子发票和收银小票上选择与该商品对应的代码。这不是申报或缴款期限。"
+      },
+      "type": "boshqa",
+      "id": "digital-marking-mxik-2026-12-11"
     },
     {
       "date": "2026-12-12",
