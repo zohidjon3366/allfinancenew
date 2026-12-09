@@ -1,0 +1,127 @@
+{
+  "id": "2026-12-09-gazna-hisobvaraqlari",
+  "date": "2026-12-09",
+  "topics": [
+    "accounting",
+    "finance"
+  ],
+  "sources": [
+    {
+      "url": "https://lex.uz/uz/docs/8656467",
+      "publishedOn": "2026-12-09",
+      "appliesOn": "2026-12-09",
+      "label": {
+        "uz": "408-son buyruq (ro‘yxat raqami 2772-5, Lex.uz)",
+        "ru": "Приказ № 408 (регистрационный № 2772-5, Lex.uz)",
+        "en": "Order No. 408 (registration No. 2772-5, Lex.uz)",
+        "zh": "第408号命令（登记编号2772-5，Lex.uz）"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "Ğazna hisobvaraqlarini yopiş tartibi özgardi",
+      "category": "Buxgalteriya yangiliklari",
+      "excerpt": "9-dekabrdan budjet mablağlari oluvçilarning xarajatlar böyiça şaxsiy ğazna hisobvaraqlarini yopişda ikki iş kunlik muddat va çoraklik xatlov tartibi amal qiladi.",
+      "blocks": [
+        {
+          "heading": "Ikki iş kuni qaçondan hisoblanadi?",
+          "paragraphs": [
+            "Tugatish boshlansa, taşkilot rahbari ikki iş kuni içida tugatiş va komissiya tayinlangani haqidagi hujjatlar nusxalarini, tugatiş muddati bilan birga, tegişli organga taqdim etadi. Vakolatli organ hisobvaraqning yopiliş sanasini tizimga kiritadi. Hisobvaraq belgilangan sanada avtomatik yopiladi.",
+            "Qayta taşkil etiş yoki böysunuv özgarişi kabi hollarda 6-ilovadagi ariza tegişli holat yuzaga kelgan kundan boshlab ikki iş kuni mobaynida taqdim etiladi."
+          ]
+        },
+        {
+          "heading": "Xabarnoma kelsa nima qiliş kerak?",
+          "paragraphs": [
+            "Çoraklik xatlovda tugatiş davom etayotgani va hisobvaraqdan tölov qiliş zarurati tasdiqlanmasa, vakolatli organ keyingi oyning 25-sanasiga qadar xabarnoma yuboradi. Xabarnoma yuborilgan kundan boshlab beş iş kuni içida dalillar berilmasa, hisobvaraq keyingi ikki iş kuni mobaynida yopiladi."
+          ]
+        },
+        {
+          "heading": "Kimlar uçun?",
+          "paragraphs": [
+            "Bu tartib budjet taşkilotlari, budjet mablağlari oluvçilar va budjetdan taşqari maqsadli jamğarmalar budjetidan mablağ oluvçilarning xarajat hisobvaraqlariga tegişli. U oddiy tijorat banki hisobvarağini yopiş qoidasi emas. Buxgalter uçun amaliy qadam: xabarnoma yuborilgan sanani qayd eting va tugatiş yakunlangunga qadar hali qaysi tölovlar bajarilişi kerakligini hujjatlar bilan asoslang."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "Изменён порядок закрытия казначейских счетов",
+      "category": "Новости бухгалтерского учёта",
+      "excerpt": "С 9 декабря действуют двухдневные сроки подачи документов и правила квартальной инвентаризации лицевых казначейских счетов по расходам.",
+      "blocks": [
+        {
+          "heading": "С какого дня считать два рабочих дня?",
+          "paragraphs": [
+            "При начале ликвидации руководитель в течение двух рабочих дней представляет компетентному органу копии документов о ликвидации и назначении комиссии с указанием срока ликвидации. Орган вносит дату закрытия в систему, и счёт закрывается автоматически в назначенный день.",
+            "При реорганизации, смене подчинённости и в иных предусмотренных случаях заявление по форме приложения № 6 подаётся в течение двух рабочих дней со дня соответствующего события."
+          ]
+        },
+        {
+          "heading": "Что делать при уведомлении?",
+          "paragraphs": [
+            "Если при квартальной инвентаризации не подтверждены продолжение ликвидации и необходимость платежей с этого счёта, уведомление направляют до 25-го числа следующего месяца. Если подтверждения не представлены в течение пяти рабочих дней со дня отправки уведомления, счёт закрывают в следующие два рабочих дня."
+          ]
+        },
+        {
+          "heading": "Кого касается порядок?",
+          "paragraphs": [
+            "Он распространяется на расходные счета бюджетных организаций, получателей бюджетных средств и получателей средств из бюджетов внебюджетных целевых фондов. Это не порядок закрытия обычного банковского счёта. Бухгалтеру стоит зафиксировать дату отправки уведомления и документально обосновать, какие платежи ещё необходимы до завершения ликвидации."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Uzbekistan updates the rules for closing treasury accounts",
+      "category": "Accounting news",
+      "excerpt": "From 9 December, updated rules set two-working-day submission windows and a quarterly review procedure for expenditure treasury accounts.",
+      "blocks": [
+        {
+          "heading": "When do the two working days start?",
+          "paragraphs": [
+            "When liquidation begins, the head of the organization has two working days to give the competent authority copies of the liquidation and commission appointment documents, stating the liquidation period. The authority enters a closure date in the system, and the account closes automatically on that date.",
+            "For reorganization, changes in reporting authority and other specified events, the application in Annex 6 must be submitted within two working days of the event."
+          ]
+        },
+        {
+          "heading": "What happens after a notice?",
+          "paragraphs": [
+            "If a quarterly review does not confirm both that liquidation is ongoing and that payments from the account are still needed, the authority sends a notice by the 25th of the following month. If supporting documents are not provided within five working days after the notice is sent, the account is closed within the next two working days."
+          ]
+        },
+        {
+          "heading": "Who is affected?",
+          "paragraphs": [
+            "The rules apply to expenditure accounts of budget organizations, recipients of budget funds and recipients of funds from extra-budgetary earmarked funds. They do not govern ordinary commercial bank accounts. Record the date the notice was sent and keep evidence of payments still needed before liquidation ends."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "乌兹别克斯坦调整国库账户销户规则",
+      "category": "会计资讯",
+      "excerpt": "自12月9日起，支出类国库明细账户适用两个工作日的报送期限和季度核查程序。",
+      "blocks": [
+        {
+          "heading": "两个工作日从何时起算？",
+          "paragraphs": [
+            "清算启动后，机构负责人须在两个工作日内向主管部门提交清算及任命清算委员会的文件副本，并注明清算期限。主管部门在系统录入销户日期，账户在该日自动关闭。",
+            "发生重组、隶属关系变更或规定的其他情形时，应自相关事件发生之日起两个工作日内提交附件6规定的申请。"
+          ]
+        },
+        {
+          "heading": "收到通知后如何处理？",
+          "paragraphs": [
+            "季度核查未能确认清算仍在进行且账户仍需用于支付时，主管部门应在次月25日前发出通知。自通知发出之日起五个工作日内未提交证明材料的，账户将在随后两个工作日内关闭。"
+          ]
+        },
+        {
+          "heading": "适用于哪些主体？",
+          "paragraphs": [
+            "适用于预算单位、预算资金接收方以及预算外专项基金预算资金接收方的支出类账户，不适用于普通商业银行账户。会计人员可记录通知发出日期，并保留清算完成前仍需支付款项的证明。"
+          ]
+        }
+      ]
+    }
+  }
+}
