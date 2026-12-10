@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-10-budjet-loyihasi-qqs",
+  "date": "2026-12-10",
+  "topics": [
+    "tax",
+    "finance"
+  ],
+  "sources": [
+    {
+      "url": "https://api-portal.gov.uz/uploads/3/2026/12/09/12271f57-4f02-ad33-d898-f308cff24416_media_.pdf#page=13",
+      "publishedOn": "2026-12-09",
+      "label": {
+        "uz": "Iqtisodiyot va moliya vazirligi: «Fuqarolar uçun budjet», loyiha (12–13-betlar)",
+        "ru": "Министерство экономики и финансов: «Бюджет для граждан», проект (стр. 12–13)",
+        "en": "Ministry of Economy and Finance: Citizens’ Budget, draft (pp. 12–13)",
+        "zh": "经济和财政部：《公民预算》草案（第12–13页）"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "2027-yil budjeti loyihasi: QQSni arizasiz qaytariş taklif etildi",
+      "category": "Soliq yangiliklari",
+      "excerpt": "Loyihada asosiy soliq stavkalarini saqlaş va ayrim soliq tölovçilariga QQS salbiy farqini arizasiz 7 kun içida qaytariş közda tutilgan. Bu hali amaldagi qoida emas.",
+      "blocks": [
+        {
+          "heading": "Loyihada nima bor?",
+          "paragraphs": [
+            "Iqtisodiyot va moliya vazirligining «Fuqarolar uçun budjet» naşrida asosiy QQS stavkasi 12%, foyda soliği 15% va aylanmadan olinadigan soliqning asosiy stavkasi 4% darajasida saqlanişi rejalaştirilgan. Naşrda intizomli soliq tölovçilari uçun QQS salbiy farqini arizasiz 7 kun içida avtomatik qaytariş ham taklif qilingan."
+          ]
+        },
+        {
+          "heading": "Korxona hozir nima qilsin?",
+          "paragraphs": [
+            "2027-yil pul oqimi rejasida 7 kunlik qaytimni kafolatlangan tuşum deb olmang. QQS salbiy farqini elektron hisobvaraq-fakturalar va soliq hisoboti bilan soliştiring. Qaytimni rejalashtirişdan avval yakuniy hujjatda kimlar foydalana olişi, muddat qaysi kundan boşlanişi va yangi tartib qaçon amal qilişini tekşiring. Hozirça amaldagi tartibga rioya qiling."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "Проект бюджета на 2027 год: НДС предложено возвращать без заявления",
+      "category": "Налоговые новости",
+      "excerpt": "Проект сохраняет основные налоговые ставки и предусматривает возврат отрицательной разницы по НДС отдельным плательщикам без заявления в течение 7 дней. Это пока не действующее правило.",
+      "blocks": [
+        {
+          "heading": "Что предлагает проект?",
+          "paragraphs": [
+            "В издании Минэкономфина «Бюджет для граждан» предлагается сохранить основную ставку НДС 12%, налога на прибыль — 15%, налога с оборота — 4%. Для дисциплинированных налогоплательщиков предложен автоматический возврат отрицательной разницы по НДС в течение 7 дней без заявления."
+          ]
+        },
+        {
+          "heading": "Что делать компании сейчас?",
+          "paragraphs": [
+            "Не закладывайте семидневный возврат в денежный план на 2027 год как гарантированное поступление. Сверьте отрицательную разницу по НДС с электронными счетами-фактурами и декларацией. Перед планированием возврата проверьте в окончательном акте круг получателей, начало отсчёта срока и дату вступления правила в силу. Пока применяйте действующий порядок."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Uzbekistan’s 2027 draft budget proposes VAT refunds without an application",
+      "category": "Tax news",
+      "excerpt": "The draft would keep the main tax rates and allow certain taxpayers to receive VAT credit refunds within seven days without filing an application. This is not yet in force.",
+      "blocks": [
+        {
+          "heading": "What does the draft propose?",
+          "paragraphs": [
+            "The Ministry of Economy and Finance’s Citizens’ Budget sets out plans to retain the standard VAT rate at 12%, the standard corporate income tax rate at 15%, and the standard turnover tax rate at 4%. It also proposes automatically refunding excess input VAT within seven days without an application for compliant taxpayers."
+          ]
+        },
+        {
+          "heading": "What can businesses do now?",
+          "paragraphs": [
+            "Do not treat a seven-day refund as guaranteed cash in your 2027 forecast. Reconcile the VAT credit against electronic invoices and your VAT return. Before budgeting for a refund, check the final rules for eligibility, when the seven-day period starts, and when the rule takes effect. Continue to follow the current procedure in the meantime."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "乌兹别克斯坦2027年预算草案拟免申请退还增值税",
+      "category": "税务新闻",
+      "excerpt": "草案拟维持主要税率，并向部分纳税人提供7天内自动退还增值税留抵额的机制，无需提交申请。该规定尚未生效。",
+      "blocks": [
+        {
+          "heading": "草案提出了什么？",
+          "paragraphs": [
+            "经济和财政部发布的《公民预算》提出，增值税标准税率维持12%，企业所得税标准税率维持15%，营业额税标准税率维持4%。草案还拟向税务合规的纳税人在7天内自动退还增值税留抵额，无需提交申请。"
+          ]
+        },
+        {
+          "heading": "企业现在可以做什么？",
+          "paragraphs": [
+            "不要将7天内收到退税款作为2027年现金流预测中的确定收入。请将增值税留抵额与电子发票和增值税申报表核对。在安排资金前，应根据最终法规确认适用对象、期限起算日和生效日期。在此之前，请继续遵循现行程序。"
+          ]
+        }
+      ]
+    }
+  }
+}
