@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08",
+  "checked": "2026-12-10",
   "entries": [
     {
       "date": "2026-08-05",
@@ -1926,6 +1926,24 @@
       },
       "type": "tartib",
       "id": "rent-minimum-exception-2027-01-01"
+    },
+    {
+      "date": "2027-01-01",
+      "source": "https://gov.uz/oz/soliq/news/view/244994",
+      "title": {
+        "uz": "Turoperatorlar: xorijiy sayyohlarga xizmatda 0% QQS",
+        "ru": "Туроператоры: НДС 0% на услуги иностранным туристам",
+        "en": "Tour operators: 0% VAT on services to foreign tourists",
+        "zh": "旅游运营商：向外国游客提供服务适用零增值税税率"
+      },
+      "note": {
+        "uz": "2027-yil 1-yanvardan Özbekiston rezidenti bölgan turoperatorlarning xorijiy sayyohlarga körsatgan xizmatlariga 0% QQS qöllanadi. Rasmiylaştirişda MXIK 10703999001000001 va imtiyoz ID 104577 dan foydalaniladi. Bu hisobot muddati emas va qoida har qanday mehmonxona xizmatiga avtomatik tatbiq etilmaydi. Asos: PF-175, 23-band «a»; Soliq qömitasi izohi.",
+        "ru": "С 1 января 2027 года услуги туроператоров — резидентов Узбекистана иностранным туристам облагаются НДС по ставке 0%. При оформлении применяются ИКПУ 10703999001000001 и ID льготы 104577. Это не срок сдачи отчётности; правило не применяется автоматически ко всем гостиничным услугам. Основание: подп. «а» п. 23 Указа PF-175 и разъяснение Налогового комитета.",
+        "en": "From 1 January 2027, a 0% VAT rate applies to services provided to foreign tourists by tour operators resident in Uzbekistan. Use product and service code 10703999001000001 and relief ID 104577 when documenting eligible services. This is not a filing deadline or automatic relief for all hotel services. Basis: Decree PF-175, paragraph 23(a), and Tax Committee guidance.",
+        "zh": "自2027年1月1日起，乌兹别克斯坦居民旅游运营商向外国游客提供的服务适用0%增值税税率。开具相关单据时使用商品和服务识别码10703999001000001及优惠识别码104577。该日期并非申报截止日，零税率也不自动适用于所有酒店服务。依据：PF-175号总统令第23款(a)项及税务委员会说明。"
+      },
+      "type": "tartib",
+      "id": "tour-operator-vat-2027-01-01"
     }
   ]
 }
