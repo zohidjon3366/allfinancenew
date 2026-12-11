@@ -1,0 +1,122 @@
+{
+  "id": "2026-12-11-mhms-5-birinchi-qollash",
+  "date": "2026-12-11",
+  "topics": [
+    "accounting"
+  ],
+  "sources": [
+    {
+      "url": "https://lex.uz/pdffile/8659265",
+      "publishedOn": "2026-12-10",
+      "effectiveOn": "2027-01-01",
+      "label": {
+        "uz": "LexUZ: 410-son buyruq va 5-son MHMS ilovasi (2-, 8- va 46-bandlar)",
+        "ru": "LexUZ: приказ № 410 и приложение с НСФО № 5 (пп. 2, 8 и 46)",
+        "en": "LexUZ: Order No. 410 and NFRS No. 5 annex (paragraphs 2, 8 and 46)",
+        "zh": "LexUZ：第410号命令及第5号准则附件（第2、8、46段）"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "5-son MHMS: 2027-yilda yangi standartlarga ötişda 2026-yil hisobotiga nima böladi?",
+      "category": "Buxgalteriya yangiliklari",
+      "excerpt": "Belgilangan şartlarga mos korxonalar 2026-yilgi qiyosiy raqamlarni eski hisob asosida taqdim etişi mumkin. 2027-yil 1-yanvar holatidagi kiriş balansi esa MHMS asosida tuziladi.",
+      "blocks": [
+        {
+          "heading": "Kimga tegişli?",
+          "paragraphs": [
+            "19-noyabrdagi 410-son buyruq 10-dekabrda 3989-raqam bilan röyxatdan ötdi va 2027-yil 1-yanvardan küçga kiradi. 5-son MHMS jamoat ahamiyatiga ega va budjet taşkilotlaridan taşqari, Özbekistonda faoliyat yurituvçi yuridik şaxslarning MHMS böyiça birinçi moliyaviy hisobotini tayyorlaş tartibini belgilaydi. Standartning özi korxonaga MHMS böyiça hisobot tuziş majburiyatini yuklamaydi (2-band)."
+          ]
+        },
+        {
+          "heading": "2026-yil raqamlarini qayta hisoblaş kerakmi?",
+          "paragraphs": [
+            "Agar korxona 2026-yilda MHMSdan boşqa hisob asosini qöllagan va 2027-yil 1-yanvardan boşlanadigan davr uçun ilk bor MHMS böyiça moliyaviy hisobot tayyorlasa, 8-banddagi bir martalik yengilliklarni bir butun holda qöllaşi mumkin. Bunda 2026-yil qiyosiy raqamlari qaysi hisob asosida tuzilgani körsatilib, alohida jadvalda yoki izohlarda beriladi; ularni MHMSga moslab qayta hisoblaş talab etilmaydi. 2026-yil hisobotidagi xatolar esa avvalgi hisob asosi qoidalari böyiça tuzatiladi."
+          ]
+        },
+        {
+          "heading": "Rahbar buxgalterdan nimani sörasin?",
+          "paragraphs": [
+            "Avvalo yengillik qöllanişi yoki qöllanmasligini aniqlang. Agar qöllansa, 2026-yil 31-dekabrdagi eski balans bilan 2027-yil 1-yanvardagi MHMS kiriş balansining xususiy kapitali soliştirmasini sörang. Muhim farqlar alohida körsatiladi (46-band, 4-kichik band). Yengillik 2027-yilgi kiriş balansi va moliyaviy hisobotni MHMSga muvofiq tayyorlaş talabini bekor qilmaydi."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "НСФО № 5: нужно ли пересчитывать данные за 2026 год при переходе в 2027-м?",
+      "category": "Новости бухгалтерского учёта",
+      "excerpt": "Компании, отвечающие условиям, могут представить сравнительные данные за 2026 год по прежним правилам. Вступительный баланс на 1 января 2027 года составляется по НСФО.",
+      "blocks": [
+        {
+          "heading": "Кого это касается?",
+          "paragraphs": [
+            "Приказ № 410 от 19 ноября зарегистрирован 10 декабря под № 3989 и вступает в силу 1 января 2027 года. НСФО № 5 определяет порядок подготовки первой отчётности по НСФО для юридических лиц, действующих в Узбекистане, за исключением общественно значимых и бюджетных организаций. Сам стандарт не устанавливает обязанности составлять отчётность по НСФО (п. 2)."
+          ]
+        },
+        {
+          "heading": "Нужно ли пересчитывать данные за 2026 год?",
+          "paragraphs": [
+            "Если компания в 2026 году применяла другую основу учёта и впервые составляет отчётность по НСФО за период, начинающийся 1 января 2027 года, она может применить весь пакет разовых послаблений пункта 8. Сравнительные данные за 2026 год представляются в отдельной таблице или в примечаниях с указанием прежней основы учёта, без пересчёта по НСФО. Ошибки в отчётности за 2026 год исправляются по прежним правилам."
+          ]
+        },
+        {
+          "heading": "Что руководителю запросить у бухгалтера?",
+          "paragraphs": [
+            "Сначала уточните, применяется ли послабление. Если да, запросите сверку собственного капитала на 31 декабря 2026 года по прежнему балансу и на 1 января 2027 года по вступительному балансу НСФО. Существенные корректировки показываются отдельно (п. 46, подп. 4). Послабление не отменяет требования подготовить вступительный баланс и отчётность за 2027 год по НСФО."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Uzbekistan’s NFRS No. 5: must companies restate their 2026 figures when transitioning in 2027?",
+      "category": "Accounting news",
+      "excerpt": "Eligible companies can present their 2026 comparatives under their previous accounting basis. The opening balance sheet at 1 January 2027 still follows the national standards.",
+      "blocks": [
+        {
+          "heading": "Who is covered?",
+          "paragraphs": [
+            "Order No. 410 of 19 November was registered on 10 December as No. 3989 and takes effect on 1 January 2027. NFRS No. 5 sets the rules for first-time national-standard reporting by legal entities operating in Uzbekistan, excluding public-interest entities and budget organisations. The standard does not itself require an entity to report under NFRS (paragraph 2)."
+          ]
+        },
+        {
+          "heading": "Do 2026 figures have to be restated?",
+          "paragraphs": [
+            "An entity that used a different accounting basis in 2026 and prepares its first NFRS statements for a period beginning on 1 January 2027 may use the full package of one-time relief in paragraph 8. It presents the 2026 comparatives in a separate table or the notes, identifying its previous basis, without restating them under NFRS. Errors in the 2026 statements are still corrected under the previous rules."
+          ]
+        },
+        {
+          "heading": "What should a business owner ask for?",
+          "paragraphs": [
+            "First confirm whether the relief is being used. If it is, ask for a reconciliation of equity from the 31 December 2026 balance sheet under the previous basis to the NFRS opening balance sheet at 1 January 2027. Material adjustments are shown separately (paragraph 46(4)). The relief does not remove the obligation to prepare the opening balance sheet and the 2027 financial statements under NFRS."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "乌兹别克斯坦第5号国家财务报告准则：2027年过渡时需要重述2026年数据吗？",
+      "category": "会计新闻",
+      "excerpt": "符合条件的企业可以按原会计基础列报2026年比较数据，但2027年1月1日的期初资产负债表仍须按照国家财务报告准则编制。",
+      "blocks": [
+        {
+          "heading": "适用对象是谁？",
+          "paragraphs": [
+            "11月19日签发的第410号命令于12月10日登记，登记号为3989，自2027年1月1日起生效。第5号准则规定在乌兹别克斯坦经营的法人首次按国家财务报告准则编制报表的方式，但不包括公众利益实体和预算单位。该准则本身不设定按国家财务报告准则编报的义务（第2段）。"
+          ]
+        },
+        {
+          "heading": "2026年数据需要重述吗？",
+          "paragraphs": [
+            "企业如果在2026年采用其他会计基础，并首次为自2027年1月1日起开始的期间编制符合国家财务报告准则的财务报表，可以整套采用第8段规定的一次性简化措施。2026年比较数据可在单独表格或附注中按原会计基础列报，并注明所用基础，无需按新准则重述。2026年报表中的差错仍按原会计基础的规定更正。"
+          ]
+        },
+        {
+          "heading": "企业负责人应向会计人员了解什么？",
+          "paragraphs": [
+            "先确认是否采用简化措施。如采用，请核对按原基础编制的2026年12月31日资产负债表与按国家财务报告准则编制的2027年1月1日期初资产负债表中的所有者权益，并单独列示重大调整（第46段第4项）。简化措施不免除按准则编制期初资产负债表和2027年度财务报表的要求。"
+          ]
+        }
+      ]
+    }
+  }
+}
