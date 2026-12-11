@@ -397,3 +397,30 @@ body:has(.site-header) .footer::after{
   .site-header::after,body:has(.site-header) .footer::before,
   body:has(.site-header) .footer::after{display:none!important}
 }
+
+/* New Year tree: use the wide-screen gutter, or an unobstructed hero corner. */
+@media screen and (min-width:1410px){
+  html:has(body .site-header)::after{
+    content:"";position:fixed;right:max(9px,env(safe-area-inset-right));
+    bottom:max(12px,env(safe-area-inset-bottom));width:92px;aspect-ratio:156/192;
+    background:url("../img/holiday-tree-2026.svg") center/contain no-repeat;
+    pointer-events:none;z-index:8;
+  }
+}
+@media screen and (max-width:1409px){
+  body:has(.site-header) main > :is(.hero,.page-hero):first-child{
+    padding-top:max(70px,1.25em);
+  }
+  body:has(.site-header) main > :is(.hero,.page-hero):first-child::after{
+    content:"";position:absolute;inset:4px max(16px,env(safe-area-inset-right)) auto auto;
+    width:52px;aspect-ratio:156/192;pointer-events:none;
+    background:url("../img/holiday-tree-2026.svg") center/contain no-repeat;
+  }
+  body:has(.site-header):not(:has(main > :is(.hero,.page-hero):first-child)) .footer{
+    padding-top:71px;
+  }
+  body:has(.site-header):not(:has(main > :is(.hero,.page-hero):first-child)) .footer > .shell::before{
+    content:"";position:absolute;top:7px;right:18px;width:49px;aspect-ratio:156/192;
+    pointer-events:none;background:url("../img/holiday-tree-2026.svg") center/contain no-repeat;
+  }
+}
