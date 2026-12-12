@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-12-elektron-tijorat-hisob-kitob",
+  "date": "2026-12-12",
+  "topics": [
+    "tax",
+    "briefing"
+  ],
+  "sources": [
+    {
+      "url": "https://lex.uz/docs/-8468724",
+      "appliesOn": "2026-12-12",
+      "label": {
+        "uz": "O‘RQ-1173, 2-modda 14-band: elektron tijoratda tölovlar",
+        "ru": "Закон № ЗРУ-1173, пункт 14 статьи 2: расчёты в электронной коммерции",
+        "en": "Law No. O‘RQ-1173, Article 2(14): e-commerce payments",
+        "zh": "第 O‘RQ-1173 号法律第2条第14项：电子商务结算"
+      }
+    },
+    {
+      "url": "https://lex.uz/uz/mact/-7282643",
+      "appliesOn": "2025-07-01",
+      "label": {
+        "uz": "885-son qaror, 5 va 6-bandlar",
+        "ru": "Постановление № 885, пункты 5 и 6",
+        "en": "Resolution No. 885, paragraphs 5 and 6",
+        "zh": "第885号决议第5和第6项"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "Onlayn savdo tölovlari: alohida hisobvaraq va naqd pul tartibi",
+      "category": "Biznes yangiliklari",
+      "excerpt": "12-dekabrdan elektron tijoratda alohida hisobvaraq orqali hisob-kitob qiliş qoidasi qonunda mustahkamlandi. Naqd tölov taqiqlanmadi.",
+      "blocks": [
+        {
+          "heading": "Alohida hisobvaraq kimga kerak?",
+          "paragraphs": [
+            "Elektron tijorat operatorlari, onlayn sotuvçi yuridik şaxslar va YATTlar, şuningdek qonunda körsatilgan özini özi band qilgan sotuvçi, yetkazib beruvçi va haydovçilar elektron tijorat hisob-kitoblarini alohida bank hisobvaraği orqali yuritadi. YATTlar va özini özi band qilgan şaxslar elektron hamyondan ham foydalanişi mumkin. Asosiy talab 2025-yil 1-iyuldan amalda; 12-dekabrda u qonun darajasida mustahkamlandi va töldirildi."
+          ]
+        },
+        {
+          "heading": "Kuryer naqd tölov olishi mumkinmi?",
+          "paragraphs": [
+            "Ha. Özini özi band qilgan kuryer sotuvçi uçun xaridordan naqd pul olishi mumkin. U yetkazib beruvçiga alohida hisobvaraği yoki elektron hamyonidan ötkazgan summaga teng naqd pulni bankka topşirmasdan özida qoldirişi mumkin. Bu ruxsat olgan naqd pulning hammasini har qanday holatda özida qoldiriş degani emas."
+          ]
+        },
+        {
+          "heading": "Rahbar nimani tekşirsin?",
+          "paragraphs": [
+            "Platforma yoki yetkazib beriş şartnomasida xaridor pulini kim qabul qilişini va u qaysi hisobvaraqqa tuşişini tekşiring. Masalan, bitta buyurtmani olib, platforma hisoboti, bank köçirmasi va, naqd tölov bölgan bölsa, kuryer yozuvini soliştiring. Agar alohida hisobvaraq allaqaçon işlayotgan bölsa, qonunning kuçga kirişi öz-özidan yana bitta hisobvaraq oçiş kerakligini anglatmaydi."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "Расчёты в онлайн-торговле: отдельный счёт и оплата наличными",
+      "category": "Новости бизнеса",
+      "excerpt": "С 12 декабря правило об отдельных счетах в электронной коммерции закреплено в законе. Оплата наличными не запрещена.",
+      "blocks": [
+        {
+          "heading": "Кому нужен отдельный счёт",
+          "paragraphs": [
+            "Операторы электронной коммерции, юридические лица и ИП, продающие онлайн, а также указанные в законе самозанятые продавцы, доставщики и водители проводят расчёты по электронной коммерции через отдельный банковский счёт. ИП и самозанятые также могут использовать электронный кошелёк. Основное требование действует с 1 июля 2025 года; 12 декабря его закрепили и дополнили на уровне закона."
+          ]
+        },
+        {
+          "heading": "Может ли курьер принять наличные?",
+          "paragraphs": [
+            "Да. Самозанятый курьер может принять деньги покупателя за продавца. Он вправе оставить у себя без инкассации наличные в пределах суммы, которую перечислил поставщику с отдельного счёта или электронного кошелька. Это не даёт права оставлять себе всю полученную наличность в любой ситуации."
+          ]
+        },
+        {
+          "heading": "Что проверить руководителю",
+          "paragraphs": [
+            "Сверьте, кто принимает деньги покупателя и на какой счёт они поступают, с договором площадки или службы доставки. По одному заказу сопоставьте отчёт площадки, банковскую выписку и при наличной оплате запись курьера. Если отдельный счёт уже используется по назначению, вступление поправок в силу само по себе не означает, что нужен ещё один."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Online sales payments: separate accounts and cash on delivery",
+      "category": "Business news",
+      "excerpt": "From 12 December, the separate-account rule for e-commerce is set out in law. Cash payments are not banned.",
+      "blocks": [
+        {
+          "heading": "Who needs a separate account?",
+          "paragraphs": [
+            "E-commerce operators, corporate and individual online sellers, and covered self-employed sellers, delivery workers and drivers must use separate bank accounts for e-commerce settlements. Individual entrepreneurs and self-employed workers can also use electronic wallets. The core requirement has applied since 1 July 2025; the 12 December amendment puts it into law and expands it."
+          ]
+        },
+        {
+          "heading": "Can a courier accept cash?",
+          "paragraphs": [
+            "Yes. A self-employed courier may accept a buyer’s payment on behalf of the seller. They can keep cash without depositing it only up to the amount they transferred to the supplier from their separate account or electronic wallet. This is not a blanket right to keep all cash collected."
+          ]
+        },
+        {
+          "heading": "What managers should check",
+          "paragraphs": [
+            "Use your platform or delivery agreement to check who collects the buyer’s payment and which account receives it. Pick one order and match the platform report against the bank statement and, for cash, the courier’s record. If you already use a qualifying separate account, the amendment taking effect does not, on its own, mean you need another one."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "线上交易结算：专用账户与货到付现",
+      "category": "商业资讯",
+      "excerpt": "自12月12日起，电子商务使用专用账户结算的要求上升为法律规定。现金付款并未被禁止。",
+      "blocks": [
+        {
+          "heading": "哪些主体需要专用账户？",
+          "paragraphs": [
+            "电子商务运营商、在线销售的法人及个体经营者，以及法律规定的自雇卖家、配送人员和司机，应通过专用银行账户进行电商结算。个体经营者和自雇人员也可使用电子钱包。基本要求自2025年7月1日起已实施，12月12日生效的修订将其纳入法律并作了补充。"
+          ]
+        },
+        {
+          "heading": "配送员可以收取现金吗？",
+          "paragraphs": [
+            "可以。自雇配送员可代卖家收取买家的付款。对于已从专用账户或电子钱包转给供应商的金额，配送员可保留等额现金而不必缴存。这并不意味着在任何情况下都可保留所收的全部现金。"
+          ]
+        },
+        {
+          "heading": "企业负责人应核对什么？",
+          "paragraphs": [
+            "根据平台或配送合同，确认由谁向买家收款以及款项进入哪个账户。选一笔订单，核对平台结算单、银行流水；如为现金付款，再核对配送员的收款记录。已按规定使用专用账户的企业，不因本次修订生效而当然需要再开一个账户。"
+          ]
+        }
+      ]
+    }
+  }
+}
