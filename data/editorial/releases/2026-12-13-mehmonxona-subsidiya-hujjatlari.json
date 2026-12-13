@@ -1,0 +1,153 @@
+{
+  "id": "2026-12-13-mehmonxona-subsidiya-hujjatlari",
+  "date": "2026-12-13",
+  "topics": [
+    "finance",
+    "audit",
+    "briefing"
+  ],
+  "sources": [
+    {
+      "url": "https://gov.uz/oz/uzbektourism/news/view/259436",
+      "publishedOn": "2026-12-12",
+      "label": {
+        "uz": "Turizm qömitasi: mehmonxona sohasini qöllab-quvvatlaş",
+        "ru": "Комитет по туризму: поддержка гостиничной отрасли",
+        "en": "Tourism Committee: support for the hotel sector",
+        "zh": "旅游委员会：酒店业扶持措施"
+      }
+    },
+    {
+      "url": "https://lex.uz/uz/docs/-8442717",
+      "publishedOn": "2026-08-28",
+      "label": {
+        "uz": "PF-175, 5-ilova, 10-band: hujjatlar röyxatidagi özgariş",
+        "ru": "УП-175, приложение 5, пункт 10: изменение перечня документов",
+        "en": "PF-175, Annex 5, item 10: amended document list",
+        "zh": "PF-175号总统令附件5第10项：申请材料变更"
+      }
+    },
+    {
+      "url": "https://lex.uz/uz/acts/-7104874",
+      "publishedOn": "2024-09-17",
+      "label": {
+        "uz": "550-son qaror, 1-ilova, 8–9-bandlar: amaldagi ariza tartibi",
+        "ru": "Постановление № 550, приложение 1, пункты 8–9: действующий порядок подачи",
+        "en": "Resolution 550, Annex 1, paragraphs 8–9: current application rules",
+        "zh": "第550号决议附件1第8–9项：现行申请规则"
+      }
+    },
+    {
+      "url": "https://lex.uz/uz/docs/-6549286",
+      "publishedOn": "2023-07-29",
+      "label": {
+        "uz": "PQ-238, 2-band: foydalanishga topşiriş va royalti şartlari",
+        "ru": "ПП-238, пункт 2: ввод в эксплуатацию и условия по роялти",
+        "en": "PQ-238, item 2: commissioning and royalty conditions",
+        "zh": "PQ-238号总统决议第2项：投入使用和特许权使用费条件"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "Yangi mehmonxona subsidiyasi: Big Four xulosasiga pul sarflaşdan oldin tekşiring",
+      "category": "Biznes yangiliklari",
+      "excerpt": "Amaldagi nizomda yangi mehmonxona qurilişi subsidiyasi arizasiga Big Four xulosasini ilova qiliş talabi olib taşlangan. Davlat xizmatining oçiq röyxatida esa u hali körsatilgan.",
+      "blocks": [
+        {
+          "heading": "Qaysi talab özgardi?",
+          "paragraphs": [
+            "Turizm qömitasi 12-dekabrdagi xabarida PF-175 bilan belgilangan qöllab-quvvatlaş çoralarini eslatdi. Farmon 550-son qarorning 1-ilovasidagi 8-banddan Big Four tashkilotining ijobiy xulosasi nusxasini talab qilgan xatboshini çiqargan. Bu aynan yangi mehmonxona qurilişi va jihozlaş xarajatlari subsidiyasiga tegişli; boshqa audit yoki royalti talablarini avtomatik bekor qilmaydi."
+          ]
+        },
+        {
+          "heading": "Ikki sanani aralaştirmang",
+          "paragraphs": [
+            "Mazkur yöl böyiça PQ-238 obyektni 2029-yil 1-yanvarga qadar foydalanishga topşirişni nazarda tutadi. Nizomning amaldagi 8-bandida ariza topşiriş sanasi 2030-yil 1-martga qadar deb körsatilgan. my.gov.uz dagi 1120-xizmatning oçiq tavsifida Big Four xulosasi va 2027-yil 1-mart sanasi hamon bor. Bu tafovut arizani keyinga suriş uçun asos emas."
+          ]
+        },
+        {
+          "heading": "Investor nima qilsin?",
+          "paragraphs": [
+            "Avval toifa sertifikati, xonalar soni va hududiy quriliş organining bino yangi qurilganini hamda kamida beş qavatli ekanini tasdiqlovçi ma’lumotnomasini tekşiring. Söng ariza shaklini körib çiqing: unda eski hujjat yoki sana saqlangan bölsa, xulosaga buyurtma berişdan oldin Turizm qömitasidan yozma aniqlik oling. Şartlarga moslik subsidiyaning avtomatik tasdiqlanişini anglatmaydi."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "Субсидия на новую гостиницу: проверьте требования, прежде чем оплачивать заключение Big Four",
+      "category": "Новости бизнеса",
+      "excerpt": "Действующая редакция правил больше не требует заключения Big Four для этой заявки. В открытом перечне документов госуслуги оно по-прежнему указано.",
+      "blocks": [
+        {
+          "heading": "Что изменилось",
+          "paragraphs": [
+            "В сообщении от 12 декабря Комитет по туризму напомнил о мерах по УП-175. Указ исключил из пункта 8 приложения 1 к постановлению № 550 абзац о положительном заключении Big Four для субсидии на строительство и оснащение новой гостиницы. Это не отменяет иные аудиторские требования или правила по роялти."
+          ]
+        },
+        {
+          "heading": "Два разных срока",
+          "paragraphs": [
+            "Для этого порядка ПП-238 предусматривает ввод объекта в эксплуатацию до 1 января 2029 года. Действующий пункт 8 предусматривает подачу заявки до 1 марта 2030 года. Открытое описание услуги 1120 на my.gov.uz по-прежнему упоминает и заключение, и 1 марта 2027 года. Расхождение не повод откладывать подачу."
+          ]
+        },
+        {
+          "heading": "Что проверить инвестору",
+          "paragraphs": [
+            "Проверьте сертификат категории, количество номеров и справку территориального строительного органа о новом здании высотой не менее пяти этажей. Если в действующей форме сохранились старое требование или дата, запросите письменное разъяснение Комитета по туризму до заказа заключения. Выполнение условий не гарантирует субсидию."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "New hotel subsidy: check the rules before paying for a Big Four opinion",
+      "category": "Business news",
+      "excerpt": "The current rules no longer list a Big Four opinion for this application, but the public government service checklist still does.",
+      "blocks": [
+        {
+          "heading": "What changed",
+          "paragraphs": [
+            "In its December 12 notice the Tourism Committee highlighted measures under PF-175. That decree deleted the Big Four opinion attachment from paragraph 8 of Annex 1 to Resolution 550 for the subsidy for building and equipping a new hotel. It does not waive other audit requirements or the separate franchise royalty rules."
+          ]
+        },
+        {
+          "heading": "Two dates, different purposes",
+          "paragraphs": [
+            "For this route, PQ-238 provides for commissioning before January 1, 2029. The current paragraph 8 sets an application cutoff of March 1, 2030. The public description of government service 1120 on my.gov.uz still refers to the opinion and March 1, 2027. The discrepancy is not a reason to delay an application."
+          ]
+        },
+        {
+          "heading": "What investors can do",
+          "paragraphs": [
+            "Check the category certificate, room count and regional construction authority certificate confirming that the building is newly built and at least five storeys. If the live application still shows the older requirement or date, seek written clarification from the Tourism Committee before paying for the opinion. Meeting the criteria does not guarantee a grant."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "新建酒店补贴：支付四大会计师事务所意见费用前，先核对要求",
+      "category": "商业资讯",
+      "excerpt": "现行规定已删除这类申请的四大会计师事务所意见附件，但政府服务公开材料清单仍列有该项。",
+      "blocks": [
+        {
+          "heading": "哪项要求变了？",
+          "paragraphs": [
+            "旅游委员会在12月12日的公告中提到PF-175号总统令的行业扶持措施。该法令删除了第550号决议附件1第8项中关于提交四大会计师事务所肯定意见的条款，适用于新建酒店建设和配置设备费用的补贴。不影响其他审计要求或另行规定的特许权使用费支持。"
+          ]
+        },
+        {
+          "heading": "不要混淆两个日期",
+          "paragraphs": [
+            "按此渠道申请，PQ-238号总统决议要求项目在2029年1月1日前投入使用。现行第8项规定在2030年3月1日前提交申请。my.gov.uz上第1120号服务的公开说明仍提到该意见和2027年3月1日。这个差异并不意味着可以推迟申请。"
+          ]
+        },
+        {
+          "heading": "投资者应核对什么？",
+          "paragraphs": [
+            "先核对酒店等级证书、客房数量，以及地方建设主管部门出具的新建且不少于五层的证明。如实际申请表仍显示旧要求或日期，应在委托出具意见之前向旅游委员会取得书面说明。符合条件并不代表一定获得补贴。"
+          ]
+        }
+      ]
+    }
+  }
+}
