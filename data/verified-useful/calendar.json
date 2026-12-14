@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10",
+  "checked": "2026-12-14",
   "entries": [
     {
       "date": "2026-08-05",
@@ -1623,7 +1623,7 @@
     },
     {
       "date": "2026-12-15",
-      "source": "https://lex.uz/uz/docs/-4674902",
+      "source": "https://gov.uz/oz/soliq/news/view/258852",
       "title": {
         "uz": "Qişloq xöjaligida suv soliği: yillik hisobot",
         "ru": "Водный налог в сельском хозяйстве: годовой отчёт",
@@ -1631,10 +1631,10 @@
         "zh": "农业用水税：年度申报"
       },
       "note": {
-        "uz": "Qişloq xöjaligi korxonalari uçun yillik hisobot muddati. Soliq kabinetida «Suv hisobi» ma’lumotlari asosida şakllangan hisobotni tekşiring. Soliq kodeksi: 447.",
-        "ru": "Срок годового отчёта для сельхозпредприятий. Проверьте отчёт, сформированный в кабинете по данным «Suv hisobi». НК: 447.",
-        "en": "Annual return deadline for agricultural enterprises. Review the taxpayer-account return prepared using “Suv hisobi” data. Tax Code: 447.",
-        "zh": "农业企业年度申报期限。请核对纳税账户中依据“Suv hisobi”数据生成的申报表。 《税法典》：447。"
+        "uz": "Qişloq xöjaligi korxonalari: 2026-yilgi suv soliği hisobotini my.soliq.uz dagi 10601_19 şaklida, suvdan foydalanilgan yoki suv iste’mol qilingan joy böyiça taqdim eting. «Suv hisobi»dan olingan hajmni tekşiring. Soliq kodeksi: 447.",
+        "ru": "Сельхозпредприятия подают годовой отчёт по водному налогу за 2026 год по форме 10601_19 в кабинете my.soliq.uz по месту водопользования или водопотребления. Проверьте объём воды по данным «Suv hisobi». НК: ст. 447.",
+        "en": "Agricultural enterprises file the 2026 annual water-use tax return using form 10601_19 in my.soliq.uz, with the tax office for the location where water is used or consumed. Check the volume drawn from “Suv hisobi”. Tax Code: Article 447.",
+        "zh": "农业企业通过 my.soliq.uz 使用 10601_19 表申报2026年度用水税，向用水或耗水所在地的税务机关提交。请核对来自“Suv hisobi”系统的用水量。《税法典》第447条。"
       },
       "type": "hisobot",
       "id": "agri-water-file-2026-12-15"
