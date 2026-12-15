@@ -1,0 +1,123 @@
+{
+  "id": "2026-12-15-mhms-22-asosiy-vositalar",
+  "date": "2026-12-15",
+  "topics": [
+    "accounting",
+    "briefing"
+  ],
+  "sources": [
+    {
+      "url": "https://lex.uz/uz/docs/8660861",
+      "publishedOn": "2026-12-12",
+      "label": {
+        "uz": "LexUZ: 413-son buyruq, 22-son MHMSning 12–13, 41–45 va 80–82-bandlari",
+        "ru": "LexUZ: приказ № 413, пункты 12–13, 41–45 и 80–82 НСФО № 22",
+        "en": "LexUZ: Order No. 413, Standard No. 22 paragraphs 12–13, 41–45 and 80–82",
+        "zh": "LexUZ：第413号命令，第22号准则第12–13、41–45及80–82段"
+      },
+      "appliesOn": "2028-01-01"
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "Asosiy vositalar: 2028-yilgi standartga hozirdan qanday tayyorlaniş mumkin?",
+      "category": "Buxgalteriya yangiliklari",
+      "excerpt": "22-son MHMS 2028-yil 1-yanvardan kuçga kiradi. Ungacha asosiy vositalar reyestrida muhim qismlar, xizmat muddati va tugatiş qiymatini tekşirib çiqiş foydali.",
+      "blocks": [
+        {
+          "heading": "Qaysi tartib özgarmoqda?",
+          "paragraphs": [
+            "413-son buyruq 11-dekabrda 3990-raqam bilan röyxatdan ötkazildi va 12-dekabrda e’lon qilindi. 2028-yil 1-yanvardan asosiy vositalarga oid 22-son MHMS kuçga kiradi, 5-son BHMSni tasdiqlagan buyruq esa bekor böladi. Yangi standart jamoat ahamiyatiga ega taşkilotlar va budjet taşkilotlariga tatbiq etilmaydi. Bu 2026-yil hisobini yangi standart böyiça qayta yopiş talabi emas."
+          ]
+        },
+        {
+          "heading": "Bitta uskuna, bir neçta amortizatsiya hisobi",
+          "paragraphs": [
+            "Masalan, liftning muhim qiymatga ega qismi boshqa qismlaridan farqli xizmat muddatiga ega bölişi mumkin. Standart muhim qismlarni alohida amortizatsiya qilişni nazarda tutadi; xizmat muddati va usuli bir xil bölsa, ularni birlaştiriş mumkin. Joriy ta’mir davr xarajati, alohida qismni almaştiriş esa tan oliş mezonlari bajarilganda aktiv qiymatida aks ettiriladi. Bunda eski qismning balans qiymati hisobdan çiqariladi."
+          ]
+        },
+        {
+          "heading": "Hozir nimani tekşiriş kerak?",
+          "paragraphs": [
+            "Yirik aktivlar kartalarida inventar raqami, muhim qismlar, xizmat muddati va tugatiş qiymati böyiça asoslovçi hujjatlarni jamlang. Yangi standart böyiça xizmat muddati va tugatiş qiymati kamida har moliyaviy yil oxirida qayta körib çiqiladi. Oçiliş qoldiqlari va qiyosiy ma’lumotlar esa tegishli ötiş qoidalari böyiça belgilanadi; buyruqning kuçga kiriş sanasidan oldin avtomatik tuzatiş kiritmang."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "Основные средства: как подготовиться к стандарту 2028 года",
+      "category": "Новости бухгалтерского учета",
+      "excerpt": "НСФО № 22 вступает в силу 1 января 2028 года. До перехода полезно проверить в реестре существенные компоненты, сроки службы и ликвидационную стоимость.",
+      "blocks": [
+        {
+          "heading": "Что меняется",
+          "paragraphs": [
+            "Приказ № 413 зарегистрирован 11 декабря под № 3990 и опубликован 12 декабря. С 1 января 2028 года вступает в силу НСФО № 22 по основным средствам, а приказ об утверждении НСБУ № 5 утрачивает силу. Новый стандарт не распространяется на общественно значимые и бюджетные организации. Закрывать 2026 год по новому стандарту не требуется."
+          ]
+        },
+        {
+          "heading": "Один объект, несколько расчетов амортизации",
+          "paragraphs": [
+            "Например, у существенного по стоимости компонента лифта срок службы может отличаться от остальных частей. Существенные компоненты амортизируют отдельно; части с одинаковым сроком и методом можно объединить. Текущий ремонт признается расходом периода. Замену отдельной части включают в стоимость актива при выполнении критериев признания, а балансовую стоимость старой части списывают."
+          ]
+        },
+        {
+          "heading": "Что проверить сейчас",
+          "paragraphs": [
+            "Соберите подтверждающие документы по инвентарным номерам, существенным компонентам, срокам службы и ликвидационной стоимости крупных активов. Новый стандарт предусматривает пересмотр срока службы и ликвидационной стоимости как минимум на конец каждого финансового года. Вступительные остатки и сравнительные данные определяют по применимым правилам перехода; не проводите автоматические корректировки до вступления приказа в силу."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Fixed assets: how to prepare for the 2028 reporting standard",
+      "category": "Accounting news",
+      "excerpt": "National Financial Reporting Standard No. 22 takes effect on 1 January 2028. Use the lead time to review significant components, useful lives and residual values in your asset register.",
+      "blocks": [
+        {
+          "heading": "What changes",
+          "paragraphs": [
+            "Order No. 413 was registered on 11 December under No. 3990 and published on 12 December. National Financial Reporting Standard No. 22 on fixed assets takes effect on 1 January 2028, when the order approving National Accounting Standard No. 5 is repealed. The new standard excludes public-interest entities and budgetary organisations. It does not require closing 2026 under the new standard."
+          ]
+        },
+        {
+          "heading": "One asset, more than one depreciation calculation",
+          "paragraphs": [
+            "A significant lift component, for example, may have a different useful life from the rest. Significant components are depreciated separately; those with the same useful life and method may be grouped. Routine repairs are period expenses. A replacement component is capitalised if it meets the recognition criteria, and the old component’s carrying amount is derecognised."
+          ]
+        },
+        {
+          "heading": "What to check now",
+          "paragraphs": [
+            "Collect supporting records for inventory numbers, significant components, useful lives and residual values of major assets. The new standard requires a review of useful lives and residual values at least at each financial year-end. Opening balances and comparative information follow applicable transition requirements; do not post automatic adjustments before the order takes effect."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "固定资产：如何为2028年新准则做好准备",
+      "category": "会计新闻",
+      "excerpt": "第22号国家财务报告准则于2028年1月1日起施行。企业可提前核对固定资产台账中的重要组成部分、使用寿命及残值。",
+      "blocks": [
+        {
+          "heading": "哪些规定将发生变化",
+          "paragraphs": [
+            "第413号命令于12月11日登记，登记号为3990，并于12月12日公布。固定资产第22号国家财务报告准则于2028年1月1日起施行，届时批准第5号国家会计准则的命令废止。新准则不适用于公众利益实体和预算单位。2026年无需按新准则结账。"
+          ]
+        },
+        {
+          "heading": "同一项资产可以分别计提折旧",
+          "paragraphs": [
+            "例如，电梯中价值重大的组成部分，其使用寿命可能与其他部件不同。重要组成部分应单独计提折旧；使用寿命和折旧方法相同的部分可以合并。日常维修列为当期费用。更换部件符合确认条件时计入资产价值，同时终止确认旧部件的账面价值。"
+          ]
+        },
+        {
+          "heading": "现在可以检查什么",
+          "paragraphs": [
+            "整理主要资产的资产编号、重要组成部分、使用寿命及残值的支持文件。新准则要求至少在每个财务年度末复核使用寿命和残值。期初余额和比较信息按适用的过渡规定处理；不要在命令生效前自动入账调整。"
+          ]
+        }
+      ]
+    }
+  }
+}
