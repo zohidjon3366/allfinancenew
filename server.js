@@ -4,6 +4,7 @@ const path = require('path');
 const crypto = require('crypto');
 const consultSecurity = require('./consult-security');
 const editorial = require('./editorial-releases');
+const covers = require('./editorial-covers');
 const { publicBrandHtml } = require('./site-brand');
 const telegramCrosspost = require('./telegram-crosspost');
 const {createRatesStore} = require('./fx-rates');
@@ -80,6 +81,7 @@ installIkkinchiImkonArticle();
 // on receipt/storage failure so editorial deletion cannot silently be undone.
 const editorialDay = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Tashkent', dateStyle: 'short' }).format(new Date());
 const editorialItems = editorial.loadReleases(ROOT);
+const editorialCoverDefaults = new Map(editorialItems.map(x=>[x.id,x.image]));
 const editorialCount = editorial.installReleases({
   items: editorialItems, newsFile: NEWS_FILE,
   receiptDir: EDITORIAL_RECEIPTS, writeNews, today: editorialDay
@@ -453,7 +455,7 @@ function localizedNewsItem(item,lang){
   const normalized=normalizeNewsItem(item);
   const selected=normalized.translations?.[lang]||{};
   const {translations,...meta}=normalized;
-  const localized = {...meta,title:String(selected.title||'').trim(),category:String(selected.category||'').trim(),excerpt:String(selected.excerpt||'').trim(),content:String(selected.content||'').trim()};
+  const localized = {...meta,image:covers.effectiveCover(normalized,editorialCoverDefaults),title:String(selected.title||'').trim(),category:String(selected.category||'').trim(),excerpt:String(selected.excerpt||'').trim(),content:String(selected.content||'').trim()};
   if (lang === 'uz') {
     for (const key of ['title', 'category', 'excerpt']) localized[key] = uzDisplay(localized[key]);
     localized.content = uzArticleHtml(localized.content);
@@ -503,6 +505,30 @@ function saveImage(dataUrl, originalName = '') {
   const filename = `${Date.now()}-${crypto.randomBytes(5).toString('hex')}-${base.slice(0, 35)}${ext}`;
   fs.writeFileSync(path.join(MEDIA_DIR, filename), buffer);
   return `/media/${filename}`;
+}
+
+function persistNewsCover(data,item,news,old){
+  if(!data.imageData){
+    const image=data.removeImage?'':(old?.image||'');
+    if(item.status==='published'&&!covers.readCover(covers.effectiveCover({...item,image},editorialCoverDefaults),{root:ROOT,mediaDir:MEDIA_DIR})){
+      const error=new Error('E’lon qiliş uçun mavzuga mos muqova yuklang.');error.status=400;throw error;
+    }
+    return image;
+  }
+  const match=String(data.imageData).match(/^data:(image\/(?:png|jpeg|webp));base64,([A-Za-z0-9+/=]+)$/);
+  const bytes=match&&Buffer.from(match[2],'base64');
+  if(!bytes||bytes.length>3_000_000||covers.imageType(bytes)!==match[1]){
+    const error=new Error('Muqova haqiqiy JPG, PNG yoki WEBP va 3 MB gacha bölsin.');error.status=400;throw error;
+  }
+  const hash=covers.digest(bytes);
+  const duplicate=new Set([...news.filter(x=>x.id!==item.id).map(x=>covers.effectiveCover(x,editorialCoverDefaults)),...editorialItems.filter(x=>x.id!==item.id).map(x=>x.image)]);
+  for(const cover of duplicate){
+    const found=covers.readCover(cover,{root:ROOT,mediaDir:MEDIA_DIR});
+    if(found&&covers.digest(found.photoBytes)===hash){
+      const error=new Error('Bu muqova başqa maqolada işlatilgan. Yangi rasm yuklang.');error.status=400;throw error;
+    }
+  }
+  return saveImage(data.imageData,data.imageName);
 }
 
 function deleteManagedImage(imagePath) {
@@ -1243,7 +1269,7 @@ const server = http.createServer(async (req, res) => {
       while (news.some(x => x.id === id)) id = `${item.id}-${suffix++}`;
       item.id = id;
       item.createdAt = new Date().toISOString();
-      item.image = data.imageData ? saveImage(data.imageData, data.imageName) : '';
+      item.image = persistNewsCover(data,item,news);
       news.unshift(item);
       writeNews(news);
       return sendJson(res, 201, item);
@@ -1260,17 +1286,10 @@ const server = http.createServer(async (req, res) => {
       const old = news[index];
       const item = validateNewsInput(data, id);
       item.createdAt = old.createdAt || new Date().toISOString();
-      item.image = old.image || '';
-      if (data.removeImage) {
-        deleteManagedImage(item.image);
-        item.image = '';
-      }
-      if (data.imageData) {
-        deleteManagedImage(item.image);
-        item.image = saveImage(data.imageData, data.imageName);
-      }
+      item.image = persistNewsCover(data,item,news,old);
       news[index] = item;
       writeNews(news);
+      if(old.image!==item.image)deleteManagedImage(old.image);
       return sendJson(res, 200, item);
     }
 
@@ -1305,11 +1324,11 @@ const server = http.createServer(async (req, res) => {
     console.error(error);
     const message = error.message === 'REQUEST_TOO_LARGE' ? 'Fayl yoki sörov hajmi juda katta' :
       error.message === 'INVALID_JSON' ? 'Notöğri sörov formati' : error.message || 'Server xatosi';
-    return sendJson(res, error.message === 'REQUEST_TOO_LARGE' ? 413 : 500, { message });
+    return sendJson(res, error.status===400 ? 400 : error.message === 'REQUEST_TOO_LARGE' ? 413 : 500, { message });
   }
 });
 
-server.listen(PORT, '0.0.0.0', () => { console.log(`ALL FINANCE running on port ${PORT}`); scheduleBackups(); fxRates.schedule(); telegramCrosspost.start({dataDir: DATA_DIR, readPublishedEditorial: () => readNews()
+server.listen(PORT, '0.0.0.0', () => { console.log(`ALL FINANCE running on port ${PORT}`); scheduleBackups(); fxRates.schedule(); telegramCrosspost.start({dataDir: DATA_DIR, mediaDir: MEDIA_DIR, readPublishedEditorial: () => readNews()
   .filter(item => item?.status === 'published' && hasLangTranslation(item,'uz'))
   .map(item => localizedNewsItem(item,'uz'))
 }); });

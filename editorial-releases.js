@@ -1,6 +1,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const {createHash} = require('node:crypto');
+const covers = require('./editorial-covers');
 
 const LANGS = ['uz','ru','en','zh'];
 const TOPICS = new Set(['tax','finance','banking','accounting','audit','economy','briefing']);
@@ -47,11 +48,10 @@ function buildRelease(value, name, root) {
     if (source.publishedOn && source.publishedOn > value.date) throw new Error('Source publication is later than the edition date: ' + url);
     return {...source,url};
   });
-  let image = '';
-  if (value.image !== undefined) {
-    if (typeof value.image !== 'string' || !/^\/assets\/img\/(?:news|og)\/[a-z0-9-]+\.(?:jpg|png|webp)$/.test(value.image) ||
-        !fs.existsSync(path.join(root, value.image.slice(1)))) throw new Error('Invalid local editorial image: ' + name);
-    image = value.image;
+  const image = value.image;
+  if (image !== '/assets/img/news/' + value.id + '.jpg' ||
+      covers.readCover(image,{root})?.photoMime !== 'image/jpeg') {
+    throw new Error('A dedicated topic JPG is required for ' + name);
   }
   const translations = {};
   for (const lang of LANGS) {
@@ -76,8 +76,14 @@ function buildRelease(value, name, root) {
 }
 function loadReleases(root) {
   const dir = path.join(root, 'data', 'editorial', 'releases');
-  return fs.readdirSync(dir).filter(name => name.endsWith('.json')).sort().map(name =>
-    buildRelease(JSON.parse(fs.readFileSync(path.join(dir,name),'utf8')), name, root));
+  const seen=new Set();
+  return fs.readdirSync(dir).filter(name => name.endsWith('.json')).sort().map(name => {
+    const item=buildRelease(JSON.parse(fs.readFileSync(path.join(dir,name),'utf8')),name,root);
+    const hash=covers.digest(covers.readCover(item.image,{root}).photoBytes);
+    if(seen.has(hash))throw new Error('An editorial cover is reused: '+name);
+    seen.add(hash);
+    return item;
+  });
 }
 function installReleases({items, newsFile, receiptDir, writeNews, today}) {
   const current = JSON.parse(fs.readFileSync(newsFile,'utf8'));

@@ -33,7 +33,9 @@ test('reject untrusted source, foreign filename, nonexistent date or missing tra
     d => {d.id='../../index';},
     d => {d.date='2026-02-30';},
     d => {d.sources[0].publishedOn='2026-12-03';},
-    d => {delete d.translations.zh;}
+    d => {delete d.translations.zh;},
+    d => {delete d.image;},
+    d => {d.image='/assets/img/og/og-uz.jpg';}
   ]) {
     const row = record();mutate(row);
     assert.throws(() => buildRelease(row,path.basename(releasePath),root));
@@ -90,4 +92,18 @@ test('scoped correction changes only the known old edition and preserves draft a
   assert.deepEqual(saved,[other,{...adminOld,translations:copy.translations}]);
   assert.equal(reviseRelease({...args,items:saved}),false);
   assert.equal(reviseRelease({...args,items:[other]}),false);
+});
+
+test('archive cover resolution preserves custom CMS choices and does not mutate records',()=>{
+ const {effectiveCover}=require('../editorial-covers');
+ const rows=loadReleases(root);
+ const defaults=new Map(rows.map(x=>[x.id,x.image]));
+ assert.equal(new Set(rows.map(x=>x.image)).size,rows.length);
+ for(const row of rows){
+  const old={id:row.id,image:'',status:'published'};
+  assert.equal(effectiveCover(old,defaults),row.image);
+  assert.equal(old.image,'');
+  assert.equal(effectiveCover({...old,image:'/media/keep.jpg'},defaults),'/media/keep.jpg');
+ }
+ assert.equal(effectiveCover({id:'unmatched',image:'../private.jpg'},defaults),'');
 });

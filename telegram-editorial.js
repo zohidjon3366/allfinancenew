@@ -2,6 +2,7 @@
 
 const fs = require('node:fs/promises');
 const path = require('node:path');
+const {isCoverPath,readCover} = require('./editorial-covers');
 const dayFormat = new Intl.DateTimeFormat('sv-SE', {timeZone:'Asia/Tashkent', dateStyle:'short'});
 const validId = id => typeof id === 'string' && /^[a-z0-9](?:[a-z0-9-]{0,159})$/.test(id);
 const validDay = date => typeof date === 'string' && /^\d{4}-\d\d-\d\d$/.test(date) &&
@@ -46,8 +47,11 @@ function editorialCommand(article, {startedDay, now = Date.now()} = {}) {
       }
     };
   }
+  const imagePath=isCoverPath(article.image)?article.image:null;
+  const legacyCover=(!imagePath&&replacement)?COVERS.get(article.id):null;
+  if(!imagePath&&!legacyCover)return null;
   return {id:(replacement ? 'site-cover-v2.' : 'site.')+article.id,method:'sendPhoto',articleUrl:url,
-    coverFile:COVERS.get(article.id)||'maqola.jpg',payload:{
+    ...(imagePath?{imagePath}:{coverFile:legacyCover}),payload:{
       caption:label + '\n\n' + title + '\n\n' + excerpt + '\n\nTo‘liq o‘qish: ' + url,
       reply_markup:{inline_keyboard:[[{text:'Saytda o‘qish',url}]]}
     }
@@ -90,11 +94,12 @@ async function verifiedPublicArticle(job,{request=fetch}={}) {
       return metas.find(tag=>tag.match(/\bproperty=(["'])([^"']+)\1/i)?.[2]===name)
         ?.match(/\bcontent=(["'])([^"']+)\1/i)?.[2];
     }
+    if(job.imagePath&&property('og:image')!=='https://allfinance.uz'+job.imagePath)return false;
     return exactCanonical || (property('og:type') === 'article' && property('og:url') === url);
   } catch {return false;}
 }
 
-async function publishEditorial({items,dir,api,deliver,verifiedChat,log,request,now=Date.now()}) {
+async function publishEditorial({items,dir,mediaDir,api,deliver,verifiedChat,log,request,now=Date.now()}) {
   if (!Array.isArray(items) || !items.length) return;
   const baseline = await loadBaseline(path.join(dir,'site-baseline.json'),items,now);
   if (baseline.created) { log('[telegram-crosspost] editorial ready: baseline '+baseline.ids.length); return; }
@@ -112,8 +117,9 @@ async function publishEditorial({items,dir,api,deliver,verifiedChat,log,request,
       if (++attempts>=3) break;
       continue;
     }
-    const photoBytes = await fs.readFile(path.join(__dirname,'assets','img','telegram',job.coverFile));
-    await deliver({job:{...job,photoBytes},verifiedChat,dir,api,log});
+    const cover = job.imagePath ? readCover(job.imagePath,{mediaDir}) : {photoBytes:await fs.readFile(path.join(__dirname,'assets','img','telegram',job.coverFile)),photoMime:'image/jpeg'};
+    if(!cover){log('[telegram-crosspost] article cover missing: '+job.id);continue;}
+    await deliver({job:{...job,...cover},verifiedChat,dir,api,log});
     if (++attempts>=3) break;
   }
 }

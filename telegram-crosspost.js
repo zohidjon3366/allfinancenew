@@ -109,7 +109,10 @@ async function deliver({job, verifiedChat, dir, api, log}) {
       if (job.videoBytes) {
         for (const k of ['duration','width','height','supports_streaming']) if (payload[k] !== undefined) form.set(k,String(payload[k]));
         form.set('video',new Blob([job.videoBytes],{type:'video/mp4'}),'ALL_FINANCE.mp4');
-      } else form.set('photo',new Blob([job.photoBytes],{type:'image/jpeg'}),'all-finance.jpg');
+      } else {
+        const type=job.photoMime||'image/jpeg';
+        form.set('photo',new Blob([job.photoBytes],{type}),'all-finance.'+({'image/jpeg':'jpg','image/png':'png','image/webp':'webp'}[type]||'jpg'));
+      }
       payload = form;
     }
     const result = await api(job.method,payload);
@@ -125,7 +128,7 @@ async function deliver({job, verifiedChat, dir, api, log}) {
   return entry.state;
 }
 
-function start({dataDir, readPublishedEditorial, env = process.env, log = console.log} = {}) {
+function start({dataDir,mediaDir, readPublishedEditorial, env = process.env, log = console.log} = {}) {
   const token = env.ALLFINANCE_TELEGRAM_BOT_TOKEN;
   if (!token) { if (env.RENDER === 'true') log('[telegram-crosspost] token_missing'); return; }
   if (!/^\d{5,16}:[A-Za-z0-9_-]{20,100}$/.test(token) || typeof dataDir !== 'string' || !dataDir.startsWith('/var/data/')) {
@@ -149,7 +152,7 @@ function start({dataDir, readPublishedEditorial, env = process.env, log = consol
       try { await sendScheduledCard({dir,api,log,verifiedChat}); }
       catch { log('[telegram-crosspost] holiday_card_check_unavailable'); }
       if (typeof readPublishedEditorial === 'function') {
-        try { await publishEditorial({items:readPublishedEditorial(),dir,api,deliver,verifiedChat,log}); }
+        try { await publishEditorial({items:readPublishedEditorial(),dir,mediaDir,api,deliver,verifiedChat,log}); }
         catch { status('editorial_check_unavailable'); }
       }
       const res = await fetch(QUEUE + '?slot=' + Math.floor(Date.now()/90000), {signal:AbortSignal.timeout(8000),redirect:'error',cache:'no-store'});
