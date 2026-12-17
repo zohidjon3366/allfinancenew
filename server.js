@@ -149,6 +149,8 @@ function serveArticleHtml(req, res, filePath, url, lang) {
     html = replaceHtmlMeta(html, 'ogDescription', article.excerpt);
     html = replaceHtmlMeta(html, 'ogUrl', publicUrl);
     html = replaceHtmlMeta(html, 'ogImage', image);
+    // Custom covers vary in size and subject. Do not reuse default-image metadata.
+    if (article.image) html = html.replace(/<meta[^>]+property="og:image:(?:width|height|alt)"[^>]*>/gi, '');
     html = replaceHtmlMeta(html, 'ogType', 'article');
     html = replaceHtmlMeta(html, 'twitterTitle', pageTitle);
     html = replaceHtmlMeta(html, 'twitterDescription', article.excerpt);

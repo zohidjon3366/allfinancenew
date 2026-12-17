@@ -1,0 +1,153 @@
+{
+  "id": "2026-12-17-mhms-10-pul-oqimlari",
+  "date": "2026-12-17",
+  "image": "/assets/img/news/2026-12-17-mhms-10-pul-oqimlari.jpg",
+  "topics": [
+    "accounting",
+    "briefing"
+  ],
+  "sources": [
+    {
+      "url": "https://lex.uz/uz/docs/8668849",
+      "appliesOn": "2027-01-01",
+      "label": {
+        "uz": "LexUZ: MHMS 10 (3996)",
+        "ru": "LexUZ: НСФО № 10 (3996)",
+        "en": "LexUZ: NFRS No. 10 (3996)",
+        "zh": "LexUZ: 国家财务报告准则第 10 (3996)"
+      }
+    },
+    {
+      "url": "https://lex.uz/uz/docs/8668829",
+      "appliesOn": "2027-01-01",
+      "label": {
+        "uz": "LexUZ: MHMS 7 (3994)",
+        "ru": "LexUZ: НСФО № 7 (3994)",
+        "en": "LexUZ: NFRS No. 7 (3994)",
+        "zh": "LexUZ: 国家财务报告准则第 7 (3994)"
+      }
+    },
+    {
+      "url": "https://lex.uz/uz/docs/8667967",
+      "appliesOn": "2027-01-01",
+      "label": {
+        "uz": "LexUZ: MHMS 53 (3993)",
+        "ru": "LexUZ: НСФО № 53 (3993)",
+        "en": "LexUZ: NFRS No. 53 (3993)",
+        "zh": "LexUZ: 国家财务报告准则第 53 (3993)"
+      }
+    },
+    {
+      "url": "https://lex.uz/uz/docs/8130039",
+      "appliesOn": "2027-01-01",
+      "label": {
+        "uz": "LexUZ: 2-son MHMS, 9–10-bandlar",
+        "ru": "LexUZ: НСФО № 2, пункты 9–10",
+        "en": "LexUZ: NFRS No. 2, paragraphs 9–10",
+        "zh": "LexUZ：第2号国家财务报告准则，第9–10段"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "Pul oqimi foyda emas: 2027-yil hisobotiga qanday tayyorlaniş kerak?",
+      "category": "Buxgalteriya yangiliklari",
+      "excerpt": "Pul oqimlari böyiça 10-son MHMS 2027-yil 1-yanvardan kuçga kiradi. Yil yakunida avans, xizmat daromadi va öz hisobvaraqlaringiz orasidagi ötkazmalarni ajratib çiqing.",
+      "blocks": [
+        {
+          "heading": "Qaysi standartlar yanvardan amal qiladi?",
+          "paragraphs": [
+            "15-dekabrda pul oqimlari töğrisidagi hisobotga oid 10-son MHMS (3996), haqqoniy qiymatni baholaşga oid 7-son MHMS (3994) va qarzlar böyiça xarajatlarga oid 53-son MHMS (3993) davlat röyxatidan ötkazildi. Har üçalasi 2027-yil 1-yanvardan kuçga kiradi."
+          ]
+        },
+        {
+          "heading": "Mehmonxona misoli: 20 mln söm tushdi, lekin xizmat hali körsatilmadi",
+          "paragraphs": [
+            "Mehmonxona yanvardagi bron uçun dekabrda 20 mln söm avans oldi, deylik. Pul dekabrda kelib tuşgan, lekin tushumning özi xona xizmati dekabrda körsatilganini yoki şunça foyda olinganini anglatmaydi. Xuddi şunday, bankdan öz kassangizga pul oliş korxonaga yangi pul kelib tuşganini bildirmaydi."
+          ]
+        },
+        {
+          "heading": "Yil yakunida nimani tekşiriş foydali?",
+          "paragraphs": [
+            "Bank va kassa qoldiqlarini hisob registrlari bilan soliştiring. Avanslarni körsatilgan xizmatlar va qaytarilgan summalardan ajrating, ichki ötkazmalarning ikkala tomonini boğlang. Keyin korxonaga qaysi hisobot standartlari va qaysi davrga tatbiq etilişini tekşiring. Kuçga kiriş sanasining özi 2026-yil yozuvlarini qayta tuziş uçun asos emas."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "Денежный поток не равен прибыли: как подготовиться к отчетности за 2027 год",
+      "category": "Новости бухгалтерского учета",
+      "excerpt": "НСФО № 10 об отчете о движении денежных средств вступает в силу 1 января 2027 года. При закрытии года отделите авансы от выручки за оказанные услуги и переводов между собственными счетами.",
+      "blocks": [
+        {
+          "heading": "Какие стандарты вступают в силу в январе?",
+          "paragraphs": [
+            "15 декабря зарегистрированы НСФО № 10 об отчете о движении денежных средств (3996), № 7 об оценке справедливой стоимости (3994) и № 53 о затратах по заимствованиям (3993). Все три вступают в силу 1 января 2027 года."
+          ]
+        },
+        {
+          "heading": "Пример гостиницы: поступило 20 млн сумов, но услуга еще не оказана",
+          "paragraphs": [
+            "Допустим, в декабре гостиница получила аванс 20 млн сумов за бронирование на январь. Деньги поступили в декабре, но сам платеж не означает, что проживание было предоставлено в декабре или что гостиница получила такую прибыль. Снятие денег с банковского счета в собственную кассу также не приносит предприятию новых денег."
+          ]
+        },
+        {
+          "heading": "Что проверить при закрытии года?",
+          "paragraphs": [
+            "Сверьте остатки банка и кассы с регистрами учета. Отделите авансы от оплаты оказанных услуг и возвратов, сопоставьте обе стороны внутренних переводов. Затем определите, какие стандарты и за какой период применяются к предприятию. Дата вступления в силу сама по себе не служит основанием пересоставлять учетные записи за 2026 год."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Cash flow is not profit: how to prepare for 2027 reporting",
+      "category": "Accounting news",
+      "excerpt": "National Financial Reporting Standard No. 10 on cash flow statements takes effect on 1 January 2027. At year-end, separate customer advances from earned revenue and transfers between your own accounts.",
+      "blocks": [
+        {
+          "heading": "Which standards take effect in January?",
+          "paragraphs": [
+            "On 15 December, Uzbekistan registered National Financial Reporting Standard No. 10 on cash flow statements (3996), No. 7 on fair value measurement (3994), and No. 53 on borrowing costs (3993). All three take effect on 1 January 2027."
+          ]
+        },
+        {
+          "heading": "Hotel example: UZS 20 million received before the stay",
+          "paragraphs": [
+            "Suppose a hotel receives a UZS 20 million advance in December for a January booking. Cash arrived in December, but payment alone does not show that the hotel provided the stay in December or earned that amount in profit. Likewise, withdrawing money from the company bank account into its own cash till does not bring new cash into the business."
+          ]
+        },
+        {
+          "heading": "What to check at year-end",
+          "paragraphs": [
+            "Reconcile bank and cash balances against the accounting records. Separate advances from payments for services delivered and refunds, and match both sides of internal transfers. Then check which reporting standards apply to your entity and for which periods. The effective date alone is not a reason to rewrite the 2026 ledger."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "现金流不等于利润：如何为2027年财务报告做准备",
+      "category": "会计动态",
+      "excerpt": "现金流量表第10号国家财务报告准则将于2027年1月1日生效。年末对账时，应区分预收款、已提供服务的收入和自有账户之间的资金划转。",
+      "blocks": [
+        {
+          "heading": "哪些准则从1月开始生效？",
+          "paragraphs": [
+            "12月15日，乌兹别克斯坦完成三项国家财务报告准则的登记：第10号现金流量表（登记号3996）、第7号公允价值计量（3994）和第53号借款费用（3993）。三项准则均于2027年1月1日生效。"
+          ]
+        },
+        {
+          "heading": "酒店示例：收到2,000万苏姆，但尚未提供住宿",
+          "paragraphs": [
+            "假设酒店12月收到次年1月预订的2,000万苏姆预付款。虽然现金在12月到账，但到账本身并不意味着酒店在12月已提供住宿服务或获得了同等金额的利润。同样，从公司银行账户取现转入自有库存现金，也不会给企业带来新的现金。"
+          ]
+        },
+        {
+          "heading": "年末应核对什么？",
+          "paragraphs": [
+            "将银行存款和库存现金余额与会计记录核对。分别记录预收款、已提供服务的收款及退款，并匹配内部划转的转出与转入。随后确认本企业适用的报告准则和期间。生效日期本身并不是重做2026年账务记录的依据。"
+          ]
+        }
+      ]
+    }
+  }
+}
