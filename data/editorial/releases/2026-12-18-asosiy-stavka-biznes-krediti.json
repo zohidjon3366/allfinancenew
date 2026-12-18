@@ -1,0 +1,148 @@
+{
+  "id": "2026-12-18-asosiy-stavka-biznes-krediti",
+  "date": "2026-12-18",
+  "image": "/assets/img/news/2026-12-18-asosiy-stavka-biznes-krediti.jpg",
+  "topics": [
+    "banking",
+    "finance",
+    "briefing"
+  ],
+  "sources": [
+    {
+      "url": "https://cbu.uz/uz/monetary-policy/publications/press-releases/5204267/",
+      "publishedOn": "2026-12-16",
+      "label": {
+        "uz": "Markaziy bank: 16-dekabrdagi qaror",
+        "ru": "Центральный банк: решение от 16 декабря",
+        "en": "Central Bank: 16 December rate decision",
+        "zh": "央行：12月16日利率决议"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "Asosiy stavka 14%: biznes krediti narxini qanday soliştiriş kerak?",
+      "category": "Bank yangiliklari",
+      "excerpt": "Markaziy bank 16-dekabrda asosiy stavkani özgartirmadi. Bu korxonaga kredit 14 foizdan beriladi degani emas. Ikki taklifni jami tölov va pul oqimi böyiça soliştiring.",
+      "blocks": [
+        {
+          "heading": "16-dekabrda nima qaror qilindi?",
+          "paragraphs": [
+            "Markaziy bank asosiy stavkani yillik 14% darajasida saqladi. Bank bayonotiga köra, noyabrda yillik umumiy inflyatsiya 7%, xizmatlar narxining yillik ösişi 10,2% böldi. Navbatdagi stavka yiğilişi 2027-yil 17-fevralga rejalashtirilgan."
+          ]
+        },
+        {
+          "heading": "14% va şartnomadagi foiz nega boshqa?",
+          "paragraphs": [
+            "Asosiy stavka pul-kredit siyosati körsatkiçi. Biznes krediti narxi esa tijorat bankining yozma taklifi va şartnomasi bilan belgilanadi. Amaldagi kredit böyiça stavka özgarişini ham aynan şartnomadan tekşiring: qatʼiy stavkami yoki indeksga boğlanganmi, qayta hisoblaş qachon va qanday amalga oshiriladi?"
+          ]
+        },
+        {
+          "heading": "200 mln sömlik kredit misoli",
+          "paragraphs": [
+            "Asosiy qarz yil oxirida bir marta qaytariladigan şartli misol: A taklif 22% va majburiy 4 mln söm komissiya, B taklif 23% va komissiyasiz. Boşqa xarajatlar yöq deb olsak, A xarajati 48 mln (44 + 4), B xarajati 46 mln söm. Asosiy qarz bilan jami tölov mos ravishda 248 va 246 mln söm. Bu bank kotirovkasi emas. Qarz oyma-oy kamaysa yoki komissiya oldindan ushlansa, aniq taqqoslaş uçun tölov jadvali va qölga tegadigan sof summani oling."
+          ]
+        },
+        {
+          "heading": "Bankdan nimani sörang?",
+          "paragraphs": [
+            "Bir xil summa va muddatda yozma jadvalni oling: foiz, komissiya, majburiy suğurta yoki garovni baholaş xarajatlari, muddatidan oldin yopiş şartlari. Har oygi tölovni korxonaning kutilayotgan pul oqimi bilan taqqoslang."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "Ключевая ставка 14%: как сравнить стоимость бизнес-кредитов",
+      "category": "Банковские новости",
+      "excerpt": "16 декабря Центральный банк сохранил ключевую ставку. Это не означает, что компания получит кредит под 14%. Сравнивайте общую сумму платежей и нагрузку на денежный поток.",
+      "blocks": [
+        {
+          "heading": "Какое решение принято 16 декабря?",
+          "paragraphs": [
+            "Центральный банк сохранил ключевую ставку на уровне 14% годовых. По его сообщению, годовая инфляция в ноябре составила 7%, а годовой рост цен на услуги — 10,2%. Следующее заседание по ставке запланировано на 17 февраля 2027 года."
+          ]
+        },
+        {
+          "heading": "Почему договорная ставка отличается?",
+          "paragraphs": [
+            "Ключевая ставка — показатель денежно-кредитной политики. Стоимость бизнес-кредита определяется письменным предложением коммерческого банка и договором. По действующему кредиту проверьте, фиксирована ли ставка или привязана к индексу, когда и как она пересматривается."
+          ]
+        },
+        {
+          "heading": "Пример кредита на 200 млн сумов",
+          "paragraphs": [
+            "Условие примера: вся основная сумма погашается в конце года. Предложение А — 22% и обязательная комиссия 4 млн сумов, Б — 23% без комиссии. При отсутствии иных расходов стоимость А — 48 млн (44 + 4), Б — 46 млн сумов. Общая выплата с учётом основного долга — 248 и 246 млн сумов соответственно. Это не банковские котировки. Если долг погашается ежемесячно или комиссия удерживается при выдаче, запросите график платежей и чистую сумму к получению."
+          ]
+        },
+        {
+          "heading": "Что запросить у банка?",
+          "paragraphs": [
+            "Получите письменный график для одинаковой суммы и срока: проценты, комиссии, обязательное страхование или оценка залога, условия досрочного погашения. Сопоставьте ежемесячные платежи с прогнозом денежного потока компании."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Policy rate stays at 14%: How to compare business loans",
+      "category": "Banking news",
+      "excerpt": "Uzbekistan’s Central Bank held its policy rate on 16 December. That is not a 14% loan offer. Compare total payments and their effect on cash flow.",
+      "blocks": [
+        {
+          "heading": "What did the Central Bank decide?",
+          "paragraphs": [
+            "The Central Bank kept its annual policy rate at 14%. Its release reported November annual inflation of 7%, with services prices up 10.2% year on year. The next rate review is scheduled for 17 February 2027."
+          ]
+        },
+        {
+          "heading": "Why is a commercial loan rate different?",
+          "paragraphs": [
+            "The policy rate is a monetary policy benchmark. Business borrowing costs are set by the commercial bank’s written offer and contract. For an existing loan, check whether its rate is fixed or linked to an index, and when and how it resets."
+          ]
+        },
+        {
+          "heading": "Example: a UZS 200 million loan",
+          "paragraphs": [
+            "Assume principal is repaid in full at the end of the year. Offer A charges 22% plus a mandatory UZS 4 million fee; B charges 23% with no fee. With no other costs, A costs UZS 48 million (44 + 4) and B costs UZS 46 million. Total payments including principal are UZS 248 million and 246 million, respectively. These are illustrations, not quotes. If principal amortises monthly or fees are deducted upfront, request the full payment schedule and net proceeds."
+          ]
+        },
+        {
+          "heading": "What to ask your bank for",
+          "paragraphs": [
+            "Request written schedules for the same amount and term, covering interest, fees, mandatory insurance or collateral valuation costs, and early repayment terms. Compare monthly payments with the company’s cash-flow forecast."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "政策利率维持在14%：如何比较企业贷款成本",
+      "category": "银行业动态",
+      "excerpt": "乌兹别克斯坦央行于12月16日维持政策利率不变。这并不意味着企业可以按14%的利率贷款。应比较总还款额及其对现金流的影响。",
+      "blocks": [
+        {
+          "heading": "12月16日央行作出了什么决定？",
+          "paragraphs": [
+            "央行将政策年利率维持在14%。根据央行公告，11月总体通胀率为同比7%，服务价格同比上涨10.2%。下一次利率审议会议定于2027年2月17日举行。"
+          ]
+        },
+        {
+          "heading": "为什么贷款合同利率不同？",
+          "paragraphs": [
+            "政策利率是货币政策指标。企业贷款成本由商业银行的书面报价和合同决定。对于已有贷款，应核对利率是否固定或与指数挂钩，以及调整时间和方式。"
+          ]
+        },
+        {
+          "heading": "示例：2亿苏姆贷款",
+          "paragraphs": [
+            "假设本金在年末一次性偿还。方案A年利率22%，另收400万苏姆的必付手续费；方案B年利率23%，不收手续费。若无其他费用，A的成本为4800万苏姆（4400万加400万），B为4600万苏姆。含本金的总还款额分别为2.48亿和2.46亿苏姆。这是示例而非银行报价。若按月还本或放款时扣费，应索取还款计划和实际到账净额。"
+          ]
+        },
+        {
+          "heading": "向银行索取哪些资料？",
+          "paragraphs": [
+            "按相同的贷款金额和期限索取书面还款计划，核对利息、手续费、强制保险或抵押物评估费及提前还款条件。将每月还款额与企业预测现金流比较。"
+          ]
+        }
+      ]
+    }
+  }
+}
