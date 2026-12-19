@@ -1,0 +1,134 @@
+{
+  "id": "2026-12-19-mhms-53-kredit-foizi",
+  "date": "2026-12-19",
+  "image": "/assets/img/news/2026-12-19-mhms-53-kredit-foizi.jpg",
+  "topics": [
+    "accounting",
+    "finance",
+    "briefing"
+  ],
+  "sources": [
+    {
+      "url": "https://lex.uz/uz/docs/8667967",
+      "appliesOn": "2027-01-01",
+      "label": {
+        "uz": "LexUZ: 53-son MHMS (3993)",
+        "ru": "LexUZ: НСФО № 53 (3993)",
+        "en": "LexUZ: NFRS No. 53 (3993)",
+        "zh": "LexUZ：第53号国家财务报告准则（3993）"
+      }
+    },
+    {
+      "url": "https://gov.uz/oz/imv/news/view/261602",
+      "publishedOn": "2026-12-17",
+      "label": {
+        "uz": "Vazirlik: yangi standartlar va amal qiliş sanalari",
+        "ru": "Министерство: новые стандарты и сроки вступления в силу",
+        "en": "Ministry: new standards and effective dates",
+        "zh": "经济和财政部：新准则及施行日期"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "53-son MHMS: kredit foizi qachon quriliş tannarxiga kiradi?",
+      "category": "Buxgalteriya yangiliklari",
+      "excerpt": "2027-yil 1-yanvardan 53-son MHMS amal qiladi. Qurilişga olingan kredit foizi bilan kundalik faoliyat krediti foizining hisobdagi farqini misolda köring.",
+      "blocks": [
+        {
+          "heading": "Qaysi qoida amal qiladi?",
+          "paragraphs": [
+            "53-son MHMS 15-dekabrda 3993-raqam bilan röyxatdan ötkazildi va 2027-yil 1-yanvardan 24-son BHMS örnini egallaydi. Standart tatbiq doirasidagi yuridik şaxslar kvalifikatsiyalanadigan aktivni xarid qiliş, quriş yoki işlab çiqarişga bevosita tegişli qarz xarajatlarini uning tannarxiga kiritadi. Bunday aktivni foydalanişga yoki sotişga tayyorlaş ança vaqt oladi. Boşqa qarz xarajatlari yuzaga kelgan davrda xarajat sifatida tan olinadi."
+          ]
+        },
+        {
+          "heading": "Quriliş va aylanma mablağ: 20 mln sömlik misol",
+          "paragraphs": [
+            "Korxona özi foydalanadigan binoni qurmoqda. Barcha talablar bajarilgan deb olsak, qurilişga bevosita tegişli 18 mln söm foiz bino tannarxiga qöşiladi. Kundalik xarajatlarni moliyalaştirgan va bu aktivga boğliq bölmagan kreditning 2 mln söm foizi esa davr xarajatiga kiradi. Foizlarning jami 20 mln söm: farq ularning hisobda qayerda aks etişida. Bu şartli misol, soliq hisobi böyiça xulosa emas."
+          ]
+        },
+        {
+          "heading": "Buxgalter nimalarni ajratsin?",
+          "paragraphs": [
+            "Kredit şartnomasi, bankning foiz hisob-kitobi va mablağ qayerga sarflanganini körsatuvçi hujjatlarni obyekt böyiça jamlang. Kredit nomida «quriliş» yozilgani foizning hammasini avtomatik tannarxga qöşiş uçun yetarli emas. 2026-yil yozuvlarini faqat yangi standart eʼlon qilingani uçun qayta tuzmang; davom etayotgan obyektga ötiş qoidalarini alohida tekşiring."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "НСФО № 53: когда проценты по кредиту входят в стоимость строительства?",
+      "category": "Новости бухгалтерского учёта",
+      "excerpt": "С 1 января 2027 года действует НСФО № 53. На примере показываем, чем проценты по займу на строительство отличаются от процентов по кредиту на текущие нужды.",
+      "blocks": [
+        {
+          "heading": "Какое правило применяется?",
+          "paragraphs": [
+            "НСФО № 53 зарегистрирован 15 декабря под номером 3993 и с 1 января 2027 года заменяет НСБУ № 24. Юридические лица, на которых распространяется стандарт, включают в стоимость квалифицируемого актива затраты по займам, напрямую связанные с его приобретением, строительством или производством. Подготовка такого актива к использованию или продаже занимает значительное время. Прочие затраты по займам признаются расходами периода их возникновения."
+          ]
+        },
+        {
+          "heading": "Строительство и оборотные средства: пример на 20 млн сумов",
+          "paragraphs": [
+            "Компания строит здание для собственного использования. При выполнении всех условий 18 млн сумов процентов, напрямую связанных со строительством, включаются в стоимость здания. Ещё 2 млн сумов процентов по кредиту на текущие нужды, не связанному с этим активом, относятся на расходы периода. Сумма процентов остаётся 20 млн сумов: меняется их отражение в учёте. Это условный пример, не вывод о налоговом учёте."
+          ]
+        },
+        {
+          "heading": "Что разделить бухгалтеру?",
+          "paragraphs": [
+            "Соберите по объекту кредитный договор, расчёты процентов банка и документы о расходовании средств. Одного упоминания строительства в названии кредита недостаточно, чтобы включить все проценты в стоимость объекта. Не пересчитывайте записи за 2026 год только из-за публикации стандарта; отдельно проверьте переходные правила для незавершённых проектов."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Uzbekistan NFRS 53: When does loan interest become part of construction cost?",
+      "category": "Accounting news",
+      "excerpt": "NFRS 53 takes effect on 1 January 2027. This example shows why interest on construction funding and interest on routine working capital can be recorded differently.",
+      "blocks": [
+        {
+          "heading": "What is the rule?",
+          "paragraphs": [
+            "NFRS 53 was registered on 15 December as No. 3993 and replaces National Accounting Standard No. 24 from 1 January 2027. Entities within scope include in a qualifying asset’s cost the borrowing costs directly attributable to its acquisition, construction or production. A qualifying asset takes a substantial time to get ready for use or sale. Other borrowing costs are recognised as expenses in the period incurred."
+          ]
+        },
+        {
+          "heading": "Construction and working capital: a UZS 20 million example",
+          "paragraphs": [
+            "A company is building premises for its own use. Assuming all criteria are met, UZS 18 million of interest directly attributable to construction goes into the building’s cost. A further UZS 2 million of interest on a loan for routine operations unrelated to the asset is a period expense. Total interest remains UZS 20 million; what differs is where it is recorded. This is an illustration, not a tax conclusion."
+          ]
+        },
+        {
+          "heading": "What should the accountant track separately?",
+          "paragraphs": [
+            "Keep the loan agreement, the bank’s interest calculations and documents showing how funds were used by project. Calling a loan a construction facility does not establish that all interest belongs in asset cost. Do not rewrite the 2026 records solely because the standard has been published; check the transition rules for projects already under way."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "乌兹别克斯坦第53号国家财务报告准则：借款利息何时计入建造成本？",
+      "category": "会计资讯",
+      "excerpt": "第53号准则自2027年1月1日起施行。通过一个例子了解建造项目借款与日常运营借款的利息如何分别入账。",
+      "blocks": [
+        {
+          "heading": "适用什么规则？",
+          "paragraphs": [
+            "第53号国家财务报告准则于12月15日登记，编号为3993，自2027年1月1日起取代第24号国家会计准则。适用该准则的法人应将可直接归属于符合条件资产的购置、建造或生产的借款费用计入资产成本。符合条件的资产需要相当长的时间才能达到预定可使用或可销售状态。其他借款费用在发生当期确认为费用。"
+          ]
+        },
+        {
+          "heading": "建造与营运资金：2,000万苏姆的示例",
+          "paragraphs": [
+            "假设一家企业建造自用楼宇，并满足全部条件，则直接归属于建造的1,800万苏姆利息计入楼宇成本。另有200万苏姆利息来自与该资产无关的日常运营贷款，计入当期费用。利息总额仍为2,000万苏姆，区别在于会计列报。此为假设示例，不是税务结论。"
+          ]
+        },
+        {
+          "heading": "会计人员应分别记录什么？",
+          "paragraphs": [
+            "按项目归集借款合同、银行利息计算资料和资金用途凭证。贷款名称中有“建造”字样，不代表所有利息都可计入资产成本。不要仅因新准则发布而重做2026年账目；对在建项目，应另行核对过渡规定。"
+          ]
+        }
+      ]
+    }
+  }
+}
