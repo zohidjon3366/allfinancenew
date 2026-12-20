@@ -1,0 +1,124 @@
+{
+  "id": "2026-12-20-ishlab-chiqarish-tannarxi",
+  "date": "2026-12-20",
+  "image": "/assets/img/news/2026-12-20-ishlab-chiqarish-tannarxi.jpg",
+  "topics": [
+    "audit",
+    "finance",
+    "economy"
+  ],
+  "sources": [
+    {
+      "url": "https://ach.gov.uz/ru/events-nav/news/detail/6b2396051ea5e6d1fb66dcc2",
+      "publishedOn": "2026-12-17",
+      "label": {
+        "uz": "Hisob palatasi: yirik davlat korxonalari xarajatlari tahlili",
+        "ru": "Счётная палата: анализ расходов крупных госпредприятий",
+        "en": "Chamber of Accounts: review of costs at major state enterprises",
+        "zh": "审计署：大型国有企业费用分析"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "Xarajat oşdi: sabab hajmdami yoki tannarxdami?",
+      "category": "Audit va moliya",
+      "excerpt": "Hisob palatasi 20 ta yirik davlat korxonasini tahlil qildi. Rejadan ortiq xarajatni baholaşda işlab çiqariş hajmi va bir birlik tannarxini ajrating.",
+      "blocks": [
+        {
+          "heading": "Hisob palatasi nimani aniqladi?",
+          "paragraphs": [
+            "17-dekabrdagi xabarga köra, 20 ta strategik davlat korxonasining yanvar–oktabrdagi sof tuşumi 420,1 trln söm, sof foydasi 87 trln söm böldi. Şu bilan birga, 9 korxonada işlab çiqariş xarajatlari rejadan jami 7,4 trln söm oşgan. Xabarda xomashyo va yoqilği qimmatlaşuvi, ayrim korxonalarda esa işlab çiqariş hajmi ösişi kabi sabablar keltirilgan."
+          ]
+        },
+        {
+          "heading": "100 mln sömlik reja: şartli misol",
+          "paragraphs": [
+            "Reja: 10 000 dona × 10 000 söm = 100 mln söm. Amalda: 12 000 dona × 9 500 söm = 114 mln söm. Jami xarajat 14 mln söm oşgan, lekin bir dona tannarxi 5% kamaygan. Rejadagi birlik tannarxida qöşimça hajm 20 mln sömga tuşardi; amaldagi hajmda birlik tannarxining pasayişi 6 mln sömni qopladi."
+          ]
+        },
+        {
+          "heading": "Rahbar nimani sörasin?",
+          "paragraphs": [
+            "Reja va amaldagi hajm, jami xarajat va birlik tannarxini bir jadvalda köring. Keyin narx özgarişi, resurs sarfi va mahsulot tarkibi taʼsirini ajrating. Bu boşqaruv tahlili misoli, xabarda tilga olingan korxonalar hisob-kitobi yoki yangi majburiyat emas."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "Расходы выросли: из-за объёма или себестоимости единицы?",
+      "category": "Аудит и финансы",
+      "excerpt": "Счётная палата проанализировала 20 крупных госпредприятий. Чтобы объяснить превышение плана, разделите влияние объёма и себестоимости единицы.",
+      "blocks": [
+        {
+          "heading": "Что сообщила Счётная палата?",
+          "paragraphs": [
+            "По сообщению от 17 декабря, за январь–октябрь чистая выручка 20 стратегических госпредприятий составила 420,1 трлн сумов, чистая прибыль — 87 трлн. При этом на девяти предприятиях производственные расходы в сумме превысили план на 7,4 трлн сумов. Среди причин названы подорожание сырья и топлива, а в отдельных компаниях — рост объёма производства."
+          ]
+        },
+        {
+          "heading": "Условный пример: план на 100 млн сумов",
+          "paragraphs": [
+            "План: 10 000 единиц × 10 000 сумов = 100 млн. Факт: 12 000 единиц × 9 500 сумов = 114 млн. Общие расходы выросли на 14 млн, хотя себестоимость единицы снизилась на 5%. Дополнительный объём по плановой себестоимости дал бы 20 млн, а снижение себестоимости на фактическом объёме компенсировало 6 млн сумов."
+          ]
+        },
+        {
+          "heading": "Что запросить руководителю?",
+          "paragraphs": [
+            "Сведите плановый и фактический объём, общую сумму расходов и себестоимость единицы в одну таблицу. Затем отдельно оцените влияние закупочных цен, расхода ресурсов и ассортимента. Это пример управленческого анализа, а не расчёт по упомянутым предприятиям или новая обязанность."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Costs rose: was it higher output or higher unit cost?",
+      "category": "Audit and finance",
+      "excerpt": "Uzbekistan’s Chamber of Accounts reviewed 20 major state enterprises. Separate output and unit-cost effects before judging an overrun.",
+      "blocks": [
+        {
+          "heading": "What did the Chamber report?",
+          "paragraphs": [
+            "In its 17 December notice, the Chamber reported UZS 420.1 trillion in net revenue and UZS 87 trillion in net profit for 20 strategic state enterprises in January–October. At nine enterprises, production costs exceeded plan by a combined UZS 7.4 trillion. The notice cited, among other causes, more expensive raw materials and fuel and, at some firms, higher production volumes."
+          ]
+        },
+        {
+          "heading": "Illustrative plan: UZS 100 million",
+          "paragraphs": [
+            "Plan: 10,000 units × UZS 10,000 = UZS 100 million. Actual: 12,000 units × UZS 9,500 = UZS 114 million. Total cost rose by UZS 14 million, while cost per unit fell 5%. At planned unit cost, higher volume added UZS 20 million; lower unit cost at actual output offset UZS 6 million."
+          ]
+        },
+        {
+          "heading": "What should managers ask for?",
+          "paragraphs": [
+            "Put planned and actual output, total cost and unit cost in one table. Then separate input prices, resource usage and product mix. This is an illustrative management analysis, not a calculation for the enterprises mentioned or a new requirement."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "生产费用增加：是产量上升，还是单位成本上涨？",
+      "category": "审计与财务",
+      "excerpt": "乌兹别克斯坦审计署分析了20家大型国有企业。解释费用超预算之前，应区分产量和单位成本的影响。",
+      "blocks": [
+        {
+          "heading": "审计署公布了什么？",
+          "paragraphs": [
+            "根据12月17日发布的通报，20家战略性国有企业1至10月的净营业收入为420.1万亿苏姆，净利润为87万亿苏姆。与此同时，9家企业的生产费用合计超计划7.4万亿苏姆。通报列举的原因包括原料和燃料涨价，以及部分企业产量增加。"
+          ]
+        },
+        {
+          "heading": "示例：计划成本1亿苏姆",
+          "paragraphs": [
+            "计划为10,000件，每件10,000苏姆，合计1亿苏姆。实际生产12,000件，每件9,500苏姆，合计1.14亿苏姆。总费用增加1,400万苏姆，但单位成本下降5%。按计划单位成本衡量，增产增加2,000万苏姆成本；按实际产量计算，单位成本下降抵消了600万苏姆。"
+          ]
+        },
+        {
+          "heading": "管理者应查看哪些数据？",
+          "paragraphs": [
+            "将计划及实际产量、总费用和单位成本列在同一张表中，再分别分析采购价格、资源耗用和产品结构的变化。这是管理分析示例，并非上述企业的实际计算结果，也不构成新的义务。"
+          ]
+        }
+      ]
+    }
+  }
+}
