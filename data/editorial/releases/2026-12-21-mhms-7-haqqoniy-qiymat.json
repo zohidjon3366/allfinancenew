@@ -1,0 +1,134 @@
+{
+  "id": "2026-12-21-mhms-7-haqqoniy-qiymat",
+  "date": "2026-12-21",
+  "image": "/assets/img/news/2026-12-21-mhms-7-haqqoniy-qiymat.jpg",
+  "topics": [
+    "accounting",
+    "finance"
+  ],
+  "sources": [
+    {
+      "url": "https://lex.uz/docs/8668829",
+      "publishedOn": "2026-12-16",
+      "label": {
+        "uz": "7-son MHMS: 3994-son rasmiy matn",
+        "ru": "НСФО № 7: официальный текст № 3994",
+        "en": "NFRS No. 7: official text No. 3994",
+        "zh": "第7号国家财务报告准则：第3994号正式文本"
+      },
+      "appliesOn": "2027-01-01"
+    },
+    {
+      "url": "https://gov.uz/oz/imv/news/view/261602",
+      "publishedOn": "2026-12-17",
+      "label": {
+        "uz": "Iqtisodiyot va moliya vazirligi: yangi standartlar",
+        "ru": "Минэкономфин: новые стандарты",
+        "en": "Ministry of Economy and Finance: new standards",
+        "zh": "经济与财政部：新准则"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "7-son MHMS: haqqoniy qiymat uçun eng yuqori narx olinadimi?",
+      "category": "Buxgalteriya hisobi",
+      "excerpt": "2027-yil 1-yanvardan 7-son MHMS haqqoniy qiymatni qanday ölçaşni belgilaydi. Bu barça aktivlarni qayta baholaş talabi emas.",
+      "blocks": [
+        {
+          "heading": "Avval asosni tekşiring",
+          "paragraphs": [
+            "7-son MHMS 15-dekabrda 3994-raqam bilan röyxatga olindi. U boşqa MHMS haqqoniy qiymatni talab qilgan yoki unga ruxsat bergan holatda qöllanadi. Bozorda qimmatroq e’lon köringani balansni özgartiriş uçun özi yetarli emas."
+          ]
+        },
+        {
+          "heading": "Ikkita bozor, ikkita narx: şartli misol",
+          "paragraphs": [
+            "Taşkilot kira oladigan asosiy bozorda soliştiriladigan uskuna uçun asoslangan narx 120 mln söm, boşqa bozorda esa 125 mln söm. Asosiy bozor mavjud ekan, baholaş 120 mln sömdan boşlanadi. Şartli 2 mln söm savdo komissiyasi haqqoniy qiymatdan ayrilmaydi. Agar joylaşuv uskunaning xususiyati bölsa va uni asosiy bozorga olib boriş 3 mln söm tursa, misolda haqqoniy qiymat 117 mln söm chiqadi."
+          ]
+        },
+        {
+          "heading": "Buxgalter nimani saqlasin?",
+          "paragraphs": [
+            "Qaysi standart bu bahoni talab qilişi yoki unga ruxsat berişini, baholaş sanasini, uskunaning holatini, asosiy bozorga kiriş imkonini va narx dalillarini qayd eting. Komissiya va taşiş xarajatini alohida körsating. 117 mln söm faqat baholaş misoli; u avtomatik ravishda balansga yoziladigan summa yoki daromad emas."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "НСФО № 7: брать ли самую высокую цену для справедливой стоимости?",
+      "category": "Бухгалтерский учёт",
+      "excerpt": "С 1 января 2027 года НСФО № 7 определяет, как оценивать справедливую стоимость, но не требует переоценки всех активов.",
+      "blocks": [
+        {
+          "heading": "Сначала проверьте основание",
+          "paragraphs": [
+            "НСФО № 7 зарегистрирован 15 декабря под № 3994. Он применяется, когда другой НСФО требует или разрешает оценку по справедливой стоимости. Одного объявления с более высокой ценой недостаточно, чтобы изменить баланс."
+          ]
+        },
+        {
+          "heading": "Два рынка, две цены: условный пример",
+          "paragraphs": [
+            "На доступном компании основном рынке обоснованная цена сопоставимого оборудования составляет 120 млн сумов, на другом рынке — 125 млн. При наличии основного рынка оценку начинают со 120 млн. Условная комиссия за сделку в 2 млн из справедливой стоимости не вычитается. Если местоположение — характеристика оборудования, а доставка на основной рынок стоит 3 млн, справедливая стоимость в примере составит 117 млн сумов."
+          ]
+        },
+        {
+          "heading": "Что сохранить бухгалтеру?",
+          "paragraphs": [
+            "Зафиксируйте стандарт, разрешающий или требующий такую оценку, дату оценки, состояние оборудования, доступ к основному рынку и подтверждение цены. Отдельно покажите комиссию и транспортные расходы. 117 млн сумов — только пример оценки, а не автоматическая сумма проводки или дохода."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "NFRS No. 7: does fair value use the highest price?",
+      "category": "Accounting",
+      "excerpt": "Effective January 1, 2027, Uzbekistan’s NFRS No. 7 explains how to measure fair value. It does not require a revaluation of all assets.",
+      "blocks": [
+        {
+          "heading": "Check the basis first",
+          "paragraphs": [
+            "NFRS No. 7 was registered on December 15 as No. 3994. It applies when another NFRS requires or permits fair value measurement. One listing with a higher price is not enough to change the carrying amount."
+          ]
+        },
+        {
+          "heading": "Two markets, two prices: an example",
+          "paragraphs": [
+            "Supported prices for comparable equipment are UZS 120 million in the principal market the entity can access and UZS 125 million in another market. If the principal market exists, start at UZS 120 million. An illustrative UZS 2 million transaction commission is not deducted from fair value. If location is a characteristic of the equipment and transport to the principal market costs UZS 3 million, fair value in the example is UZS 117 million."
+          ]
+        },
+        {
+          "heading": "What should the accountant retain?",
+          "paragraphs": [
+            "Document the standard permitting or requiring the measurement, measurement date, equipment condition, access to the principal market, and price evidence. Identify transaction commission and transport separately. UZS 117 million is a measurement example, not an automatic posting amount or income."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "第7号国家财务报告准则：公允价值要选最高价吗？",
+      "category": "会计核算",
+      "excerpt": "自2027年1月1日起，乌兹别克斯坦第7号国家财务报告准则规范公允价值计量，但并不要求重估所有资产。",
+      "blocks": [
+        {
+          "heading": "先确认计量依据",
+          "paragraphs": [
+            "第7号准则于12月15日登记，登记号3994。其他国家财务报告准则要求或允许以公允价值计量时，才适用本准则。市场上一条更高的挂牌价，不足以据此调整账面价值。"
+          ]
+        },
+        {
+          "heading": "两个市场，两种价格：假设示例",
+          "paragraphs": [
+            "在企业能够进入的主要市场，同类设备有依据的价格为1.20亿苏姆，在另一市场为1.25亿苏姆。存在主要市场时，以1.20亿苏姆为计量起点。假设交易佣金为200万苏姆，不从公允价值中扣除。如果所在地属于设备的特征，而运往主要市场的运费为300万苏姆，则本例公允价值为1.17亿苏姆。"
+          ]
+        },
+        {
+          "heading": "会计应保留哪些资料？",
+          "paragraphs": [
+            "记录要求或允许公允价值计量的适用准则、计量日期、设备状况、进入主要市场的条件及价格依据。分别列明交易佣金和运费。1.17亿苏姆仅为计量示例，不是可以自动入账的金额或收入。"
+          ]
+        }
+      ]
+    }
+  }
+}
