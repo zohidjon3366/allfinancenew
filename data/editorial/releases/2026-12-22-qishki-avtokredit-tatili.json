@@ -1,0 +1,124 @@
+{
+  "id": "2026-12-22-qishki-avtokredit-tatili",
+  "date": "2026-12-22",
+  "image": "/assets/img/news/2026-12-22-qishki-avtokredit-tatili.jpg",
+  "topics": [
+    "banking",
+    "finance",
+    "briefing"
+  ],
+  "sources": [
+    {
+      "url": "https://cbu.uz/uz/press_center/releases/5222866/",
+      "publishedOn": "2026-12-18",
+      "label": {
+        "uz": "Markaziy bankning 18-dekabrdagi xabari",
+        "ru": "Сообщение Центрального банка от 18 декабря",
+        "en": "Central Bank announcement of 18 December",
+        "zh": "乌兹别克斯坦央行12月18日公告"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "Qişki avtokredit ta’tili: qaysi tölovlar keyinga köçiriladi?",
+      "category": "Bank yangiliklari",
+      "excerpt": "Markaziy bank avtomobilda daromad topadigan va avtokredit tölovida vaqtinça qiynalayotgan mijozlar uçun qişki ta’til imkoniyatini e’lon qildi. Qarz bekor qilinmaydi.",
+      "blocks": [
+        {
+          "heading": "Kimga tegishli?",
+          "paragraphs": [
+            "18-dekabrdagi xabarda taksi, yölovçi taşiş va kuryerlikda işlaydigan mijozlarga alohida e’tibor berilgan. Gap daromadi kamaygan yoki xarajati oşgan va maşina xaridi uçun olgan kreditini tölaşda vaqtinça qiynalayotgan mijozlar haqida. Bu barça avtokreditlarga avtomatik tatbiq etilmaydi."
+          ]
+        },
+        {
+          "heading": "Tölov qayerga köçadi?",
+          "paragraphs": [
+            "Bank ta’til bersa, ta’til davridagi tölovlar dastlabki jadvalning oxirgi sanasidan keyinga köçiriladi. Söndiriş muddati ta’tilga mos ravişda bir, ikki yoki uç oyga uzayadi. Masalan, dastlabki jadval iyunda tugasa, ikki oylik ta’tilda yakuniy muddat avgustga suriladi. Bu faqat muddat misoli, aniq summalar bank jadvalidan olinadi."
+          ]
+        },
+        {
+          "heading": "Bankdan nimani yozma oling?",
+          "paragraphs": [
+            "Muvofiqlik şartlari, ariza tartibi, yangi jadval va jami tölovni sörang. Foiz qanday hisoblanishi va qöşimça xarajatlar bor-yöqligini aniqlang. Bank tasdiğini va yangilangan jadvalni olmagunça amaldagi jadval böyiça tölovni özboşimçalik bilan töxtatmang."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "Зимние каникулы по автокредиту: какие платежи переносятся",
+      "category": "Банковские новости",
+      "excerpt": "Центробанк объявил о возможности зимних каникул для тех, кто зарабатывает с помощью автомобиля и временно испытывает трудности с выплатами. Долг не списывается.",
+      "blocks": [
+        {
+          "heading": "Кого это касается?",
+          "paragraphs": [
+            "В сообщении от 18 декабря особое внимание уделено такси, пассажирским перевозкам и курьерской работе. Речь о заёмщиках, которым временно трудно платить по кредиту на покупку автомобиля из-за снижения доходов или роста расходов. Каникулы не действуют автоматически для всех автокредитов."
+          ]
+        },
+        {
+          "heading": "На какой срок переносят платежи?",
+          "paragraphs": [
+            "Если банк одобрит каникулы, платежи за этот период перенесут за исходную дату окончания графика. Срок погашения продлят на один, два или три месяца соответственно. Например, если исходный график заканчивался в июне, при двухмесячных каникулах срок сдвинется на август. Суммы определяются графиком банка."
+          ]
+        },
+        {
+          "heading": "Что запросить у банка письменно?",
+          "paragraphs": [
+            "Уточните критерии, порядок подачи заявки, новый график и общую сумму выплат. Попросите объяснить начисление процентов и возможные дополнительные расходы. Не прекращайте платить по действующему графику, пока не получите подтверждение и обновлённый график от банка."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Winter auto loan holidays: which payments move?",
+      "category": "Banking News",
+      "excerpt": "Uzbekistan’s Central Bank announced a winter payment holiday option for borrowers who earn income using vehicles and are temporarily struggling to repay their auto loan. The debt is not forgiven.",
+      "blocks": [
+        {
+          "heading": "Who is affected?",
+          "paragraphs": [
+            "The 18 December notice focuses on taxi, passenger transport and courier work. It concerns borrowers struggling temporarily with a loan taken to buy a vehicle after their income fell or expenses rose. It is not automatic for all auto loans."
+          ]
+        },
+        {
+          "heading": "When do payments move?",
+          "paragraphs": [
+            "If the bank grants a holiday, payments for that period move to after the original schedule ends. The term extends by one, two or three months, matching the holiday. For example, an original June end date would shift to August after a two-month holiday. This illustrates timing only; use the bank’s schedule for amounts."
+          ]
+        },
+        {
+          "heading": "What should borrowers get in writing?",
+          "paragraphs": [
+            "Ask for eligibility criteria, how to apply, the new schedule and the total amount payable. Ask how interest is calculated and whether any additional costs apply. Keep following the current schedule until the bank confirms the holiday and issues the new schedule."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "冬季车贷还款宽限：哪些还款会延期？",
+      "category": "银行新闻",
+      "excerpt": "乌兹别克斯坦央行公布了冬季车贷还款宽限安排，适用于依靠车辆获得收入、暂时遇到还款困难的借款人。宽限不等于免除债务。",
+      "blocks": [
+        {
+          "heading": "涉及哪些借款人？",
+          "paragraphs": [
+            "12月18日公告重点关注出租车、客运和快递从业者。适用对象是因收入减少或开支增加、暂时难以偿还购车贷款的借款人，并非所有车贷自动适用。"
+          ]
+        },
+        {
+          "heading": "还款延期到何时？",
+          "paragraphs": [
+            "银行批准宽限后，宽限期间应付的款项将移至原还款计划结束之后。贷款期限相应延长一个、两个或三个月。例如，原计划6月到期，获批两个月宽限后，到期时间将推至8月。此例仅说明期限，实际金额以银行还款计划为准。"
+          ]
+        },
+        {
+          "heading": "应向银行索取哪些书面信息？",
+          "paragraphs": [
+            "请确认适用条件、申请流程、新还款计划和应付总额，并询问利息如何计算及是否有额外费用。在银行确认并提供新还款计划前，请继续按现有计划还款。"
+          ]
+        }
+      ]
+    }
+  }
+}
