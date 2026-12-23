@@ -358,6 +358,55 @@
           }
         }
       ]
+    },
+    {
+      "id": "ijara-daromadi-tugashi",
+      "title": {
+        "uz": "Ijara daromadi tugasa, soliq organiga xabar bering",
+        "ru": "Куда сообщить о прекращении дохода от аренды",
+        "en": "Where to report the end of rental income",
+        "zh": "租赁收入终止后应通知哪个税务机关？"
+      },
+      "preview": {
+        "uz": "Xabar beriş tartibi va soliq hisobini tekşiriş",
+        "ru": "Порядок уведомления и проверка налогового счёта",
+        "en": "Notice procedure and tax account check",
+        "zh": "通知程序与税务账户核对"
+      },
+      "paragraphs": [
+        {
+          "uz": "2026-yil 14-dekabrdan jismoniy şaxs ijara daromadi tugaganida yozma yoki elektron xabar beradi. Köçmas mulk böyiça xabar obyekt joylaşgan hududdagi soliq organiga, boşqa mol-mulk böyiça esa yaşaş joyidagi soliq organiga yuboriladi.",
+          "ru": "С 14 декабря 2026 года физлицо сообщает о прекращении дохода от аренды письменно или в электронной форме. По недвижимости уведомляют налоговый орган по месту нахождения объекта, по другому имуществу — по месту жительства.",
+          "en": "From 14 December 2026, individuals must notify the tax office in writing or electronically when rental income ends. For real estate, notify the office where the property is located. For other property, notify the office at your place of residence.",
+          "zh": "自2026年12月14日起，个人在租赁收入终止后，应以书面或电子方式通知税务机关。不动产租赁应通知不动产所在地税务机关；其他财产租赁应通知个人居住地税务机关。"
+        },
+        {
+          "uz": "Xabar qabul qilinganini tasdiqlovçi hujjatni saqlang va soliq hisobini tekşiring. Xabar beriş avval hisoblangan soliqni avtomatik bekor qilmaydi va ijara uçun eng kam stavkalarni özgartirmaydi.",
+          "ru": "Сохраните подтверждение получения уведомления и проверьте налоговый счёт. Уведомление само по себе не отменяет ранее начисленный налог и не меняет минимальные ставки аренды.",
+          "en": "Keep evidence of receipt and check your tax account. Filing the notice does not automatically cancel previously assessed tax or change minimum rental rates.",
+          "zh": "保留通知已被接收的证明，并核对税务账户。提交该通知不会自动取消此前核定的税款，也不会改变最低租赁计税标准。"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://lex.uz/uz/docs/-4674902",
+          "label": {
+            "uz": "Soliq kodeksi: 397-modda",
+            "ru": "Налоговый кодекс: ст. 397",
+            "en": "Tax Code: Article 397",
+            "zh": "《税法典》第397条"
+          }
+        },
+        {
+          "url": "https://lex.uz/uz/acts/-8663065",
+          "label": {
+            "uz": "O‘RQ-1205: 3-modda 16-band, 6-modda",
+            "ru": "Закон O‘RQ-1205: ст. 3 п. 16, ст. 6",
+            "en": "Law O‘RQ-1205: Article 3(16), Article 6",
+            "zh": "O‘RQ-1205号法律第3条第16项、第6条"
+          }
+        }
+      ]
     }
   ],
   "laws": [
