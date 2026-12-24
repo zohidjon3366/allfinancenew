@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-23-mhms-1-foyda-korsatkichlari",
+  "date": "2026-12-23",
+  "image": "/assets/img/news/2026-12-23-mhms-1-foyda-korsatkichlari.jpg",
+  "topics": [
+    "accounting",
+    "finance"
+  ],
+  "sources": [
+    {
+      "url": "https://lex.uz/uz/docs/8405084",
+      "publishedOn": "2026-08-13",
+      "appliesOn": "2027-01-01",
+      "label": {
+        "uz": "1-son MHMS, 3923-son, 106–108-bandlar",
+        "ru": "НСФО № 1, рег. № 3923, пункты 106–108",
+        "en": "NFRS No. 1, registration No. 3923, paragraphs 106–108",
+        "zh": "第1号国家财务报告准则，登记号3923，第106–108段"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "2027-yildan foyda körsatkiçlari: 24 mln va 30 mln farqini qanday izohlaş kerak?",
+      "category": "Buxgalteriya hisobi",
+      "excerpt": "1-son MHMS moliyaviy natijalar böyiça ommaga taqdim etilgan nostandart körsatkiçlarni izohlaşni talab qiladi. Hisobdagi foyda bilan tahliliy foyda bir xil emas.",
+      "blocks": [
+        {
+          "heading": "Qaysi korxonalarga va qachondan?",
+          "paragraphs": [
+            "2026-yil 13-avgustda 3923-raqam bilan röyxatga olingan 1-son MHMS 2027-yil 1-yanvardan amal qiladi. Standart qamroviga kiruvçi taşkilotlar uçun yangi taqdim etiş va izohlaş qoidalari belgilangan; jamoat ahamiyatiga ega va budjet taşkilotlari bundan mustasno."
+          ]
+        },
+        {
+          "heading": "24 mln va 30 mln: şartli misol",
+          "paragraphs": [
+            "Işlab çiqaruvçi korxonaning tuşumi 100 mln söm, tannarxi 60 mln, boşqa operatsion xarajati 10 mln va hisobda tan olingan bir martalik köçiş xarajati 6 mln söm. Operatsion foyda: 100 − 60 − 10 − 6 = 24 mln söm.",
+            "Rahbariyat köçiş xarajatisiz odatiy faoliyat natijasini ommaga alohida körsatmoqçi bölsa, tuzatilgan operatsion foydani 30 mln söm deb taqdim etişi mumkin. Moslaştiriş: 24 + 6 = 30 mln söm. Bu sof foyda emas; 6 mln sömlik xarajat hisobdan çiqarilmaydi."
+          ]
+        },
+        {
+          "heading": "Izohlarda nima bölişi kerak?",
+          "paragraphs": [
+            "106–107-bandlarga köra, ommaga yoki foydalanuvçilarga oçiq materiallarda e’lon qilingan nostandart körsatkiçning nomi, mazmuni, formulasi, foydaliligi va hisobotdagi körsatkiçga raqamli moslaştirişini tuşuntiring. Usulni izçil qöllang; özgariş bölsa, sababini va taqqoslanuvçanlikka ta’sirini izohlang. 108-band muhim daromad va xarajatlarning turi hamda summasini alohida yoritişni talab qiladi.",
+            "Faqat ichki KPI jadvali 106-band talabini öz-özidan yuzaga keltirmaydi. Bu taqdim etiş talabi: soliq, pul oqimi yoki buxgalteriya ötkazmasini avtomatik özgartirmaydi."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "Показатели прибыли с 2027 года: как объяснить разницу между 24 и 30 млн сумов?",
+      "category": "Бухгалтерский учёт",
+      "excerpt": "НСФО № 1 требует раскрывать нестандартные показатели финансовых результатов, представленные публично. Отчётная и аналитическая прибыль — не одно и то же.",
+      "blocks": [
+        {
+          "heading": "Кому и с какого срока?",
+          "paragraphs": [
+            "НСФО № 1, зарегистрированный 13 августа 2026 года под № 3923, вступает в силу 1 января 2027 года. Правила относятся к организациям в сфере применения стандарта; организации общественного интереса и бюджетные организации исключены."
+          ]
+        },
+        {
+          "heading": "24 млн и 30 млн: условный пример",
+          "paragraphs": [
+            "Выручка производителя — 100 млн сумов, себестоимость — 60 млн, прочие операционные расходы — 10 млн, признанные разовые расходы на переезд — 6 млн. Операционная прибыль: 100 − 60 − 10 − 6 = 24 млн сумов.",
+            "Если руководство публично показывает результат обычной деятельности без разовых расходов на переезд, скорректированная операционная прибыль составляет 30 млн сумов. Сверка: 24 + 6 = 30 млн. Это не чистая прибыль; 6 млн расходов остаются признанными в учёте."
+          ]
+        },
+        {
+          "heading": "Что раскрыть в примечаниях?",
+          "paragraphs": [
+            "По пунктам 106–107 для нестандартного показателя, публикуемого в открытых материалах, объясняют название, смысл, метод расчёта, его полезность и числовую сверку с отчётностью. Метод применяют последовательно; при изменении объясняют причину и влияние на сопоставимость. Пункт 108 требует отдельно раскрывать характер и сумму существенных доходов и расходов.",
+            "Только внутренний KPI сам по себе не создаёт обязанность по пункту 106. Это правила представления информации, а не автоматическое изменение налогов, денежных потоков или проводок."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Profit measures from 2027: explaining the gap between UZS 24m and 30m",
+      "category": "Accounting",
+      "excerpt": "NFRS No. 1 requires disclosures for non-standard financial performance measures presented publicly. Reported and analytical profit are not the same.",
+      "blocks": [
+        {
+          "heading": "Who is covered, and when?",
+          "paragraphs": [
+            "NFRS No. 1, registered on 13 August 2026 as No. 3923, takes effect on 1 January 2027. Its presentation and disclosure rules apply to organisations within its scope, excluding public-interest and budget organisations."
+          ]
+        },
+        {
+          "heading": "UZS 24m versus 30m: an illustration",
+          "paragraphs": [
+            "A manufacturer has revenue of UZS 100m, cost of sales of 60m, other operating expenses of 10m and a recognised one-off relocation expense of 6m. Operating profit is 100 − 60 − 10 − 6 = UZS 24m.",
+            "If management presents a public analytical measure excluding that relocation expense to illustrate ordinary performance, adjusted operating profit is UZS 30m. Reconciliation: 24 + 6 = 30m. This is not net profit; the UZS 6m expense remains recognised."
+          ]
+        },
+        {
+          "heading": "What belongs in the notes?",
+          "paragraphs": [
+            "Under paragraphs 106–107, explain a publicly presented non-standard measure’s name, meaning, calculation, usefulness and numerical reconciliation to the financial statements. Apply methods consistently and explain changes and their effects on comparability. Paragraph 108 requires separate disclosures of the nature and amount of significant income and expenses.",
+            "An internal KPI alone does not trigger paragraph 106. These are presentation requirements, not automatic changes to tax, cash flows or accounting entries."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "2027年起的利润指标：如何解释2400万与3000万苏姆的差额？",
+      "category": "会计",
+      "excerpt": "第1号国家财务报告准则要求披露对外公布的非标准财务业绩指标。报表利润与分析性利润并不相同。",
+      "blocks": [
+        {
+          "heading": "适用对象及生效日期",
+          "paragraphs": [
+            "第1号国家财务报告准则于2026年8月13日以3923号登记，自2027年1月1日起生效。新列报和披露规则适用于准则范围内的机构，不包括公众利益实体和预算机构。"
+          ]
+        },
+        {
+          "heading": "2400万与3000万苏姆：假设示例",
+          "paragraphs": [
+            "某制造企业收入为1亿苏姆，销售成本6000万，其他经营费用1000万，已确认的一次性搬迁费用600万。经营利润为10000−6000−1000−600=2400万苏姆。",
+            "如果管理层对外公布剔除搬迁费用的分析性指标，以说明正常经营业绩，则调整后经营利润为3000万苏姆。调节过程为2400+600=3000万苏姆。这不是净利润，600万苏姆费用仍保留在会计账簿中。"
+          ]
+        },
+        {
+          "heading": "财务报表附注应披露什么？",
+          "paragraphs": [
+            "依据第106至107段，对公开材料中列示的非标准指标，应说明名称、含义、计算方法、用途以及与财务报表数据的量化调节。计算方法应保持一致；如发生变化，应解释原因及对可比性的影响。第108段要求单独披露重大收入及费用的性质和金额。",
+            "仅在内部使用KPI本身不会触发第106段的要求。这是列报与披露要求，并不自动改变税额、现金流量或会计分录。"
+          ]
+        }
+      ]
+    }
+  }
+}
