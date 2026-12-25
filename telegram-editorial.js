@@ -8,6 +8,9 @@ const validId = id => typeof id === 'string' && /^[a-z0-9](?:[a-z0-9-]{0,159})$/
 const validDay = date => typeof date === 'string' && /^\d{4}-\d\d-\d\d$/.test(date) &&
   Number.isFinite(Date.parse(date)) && new Date(date).toISOString().slice(0,10) === date;
 const localDay = time => dayFormat.format(new Date(time));
+// Owner requested website-only editions from 25 through 31 December 2026.
+// Preserve the pause for those edition dates after January; never backfill them.
+const siteOnlyDay = day => validDay(day) && day >= '2026-12-25' && day <= '2026-12-31';
 
 // One-time instruction to send these two live 2 December articles.
 const SAME_DAY_SEND = new Map([['2026-12-02',new Set([
@@ -29,6 +32,7 @@ function plain(value) {
 
 function editorialCommand(article, {startedDay, now = Date.now()} = {}) {
   if (!article || article.status !== 'published' || !validId(article.id) || !validDay(article.date) ||
+      siteOnlyDay(localDay(now)) || siteOnlyDay(article.date) ||
       !validDay(startedDay) || article.date < startedDay || article.date > localDay(now) ||
       article.date < localDay(now - 48*3600*1000)) return null;
   const title = plain(article.title), excerpt = plain(article.excerpt), category = plain(article.category);

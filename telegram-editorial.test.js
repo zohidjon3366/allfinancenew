@@ -30,6 +30,18 @@ test('exclude drafts, missing publication, invalid slugs, backdated and future a
   for (const delta of [{status:'draft'},{status:undefined},{date:'2026-12-02'},{date:'2026-12-04'},{date:'2026-11-31'},{id:'..%2Fforeign'},{excerpt:''}])
     assert.equal(editorialCommand({...fresh,...delta},options),null);
 });
+test('website-only interval stops December sends and excludes December pause editions after January reset',()=>{
+  const at=(iso)=>({startedDay:'2026-12-03',now:Date.parse(iso)});
+  const entry=date=>({...fresh,date});
+  assert.ok(editorialCommand(entry('2026-12-24'),at('2026-12-24T18:59:59Z')));
+  assert.equal(editorialCommand(entry('2026-12-24'),at('2026-12-24T19:00:00Z')),null);
+  assert.equal(editorialCommand(entry('2026-12-25'),at('2026-12-25T10:00:00Z')),null);
+  assert.equal(editorialCommand(entry('2026-12-31'),at('2026-12-31T18:59:59Z')),null);
+  assert.equal(editorialCommand(entry('2026-12-31'),at('2026-12-31T19:00:00Z')),null);
+  assert.ok(editorialCommand(entry('2027-01-01'),at('2026-12-31T19:00:00Z')));
+  assert.equal(editorialCommand(entry('2026-12-31'),at('2027-01-02T06:00:00Z')),null);
+  assert.ok(editorialCommand(entry('2027-01-02'),at('2027-01-02T06:00:00Z')));
+});
 test('require the live canonical article and do not accept redirected or placeholder pages',async()=>{
   const job=editorialCommand(fresh,options);
   const cover=(asset=image)=>'<meta property="og:image" content="https://allfinance.uz'+asset+'">';
