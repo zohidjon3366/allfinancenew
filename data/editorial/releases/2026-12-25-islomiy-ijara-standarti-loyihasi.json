@@ -1,0 +1,124 @@
+{
+  "id": "2026-12-25-islomiy-ijara-standarti-loyihasi",
+  "date": "2026-12-25",
+  "image": "/assets/img/news/2026-12-25-islomiy-ijara-standarti-loyihasi.jpg",
+  "topics": [
+    "banking",
+    "finance",
+    "briefing"
+  ],
+  "sources": [
+    {
+      "url": "https://cbu.uz/uz/press_center/releases/5250420/",
+      "publishedOn": "2026-12-23",
+      "label": {
+        "uz": "Markaziy bank: 23-dekabrdagi loyiha haqidagi xabar",
+        "ru": "Центральный банк: сообщение о проекте от 23 декабря",
+        "en": "Central Bank: 23 December draft announcement",
+        "zh": "乌兹别克斯坦央行12月23日关于草案的公告"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "Islomiy ijara standarti loyihasi: tadbirkor nimalarni tekşirişi kerak?",
+      "category": "Bank yangiliklari",
+      "excerpt": "Markaziy bank islomiy ijara böyiça yangi standart loyihasini muhokamaga qöydi. Takliflar 2027-yil 2-yanvargacha qabul qilinadi. Hozirça bu amaldagi yangi qoida emas.",
+      "blocks": [
+        {
+          "heading": "Loyihada nimalar taklif etilgan?",
+          "paragraphs": [
+            "23-dekabrdagi rasmiy xabarga köra, islomiy bank operatsiyalarida aktivni mijoz qabul qilgan sana ijara haqini hisoblaşning boşlanğiç nuqtasi bölişi taklif etilgan. Kapital ta’mir bank zimmasida, joriy ta’mir va muntazam texnik xizmat esa mijoz zimmasida bölişi nazarda tutilgan. Ötgan davrdagi tölanmagan ijara haqi summasini oşirişga yöl berilmasligi ham közda tutilgan. Mulkni ijara oxirida alohida bitim bilan mijozga ötkaziş turi ham keltirilgan."
+          ]
+        },
+        {
+          "heading": "Şartnomani soliştiriş misoli",
+          "paragraphs": [
+            "Faraz qilaylik, korxona uskunani 10-yanvarda oladi. Agar taklif etilgan qoida yakuniy tahrirda kuchga kirsa va uşbu bitimga tatbiq etilsa, ijara hisobini uskunani qabul qiliş sanasi bilan soliştiriş muhim. Bu faqat faraziy misol, bank taklifi yoki tasdiqlangan tölov jadvali emas."
+          ]
+        },
+        {
+          "heading": "Tadbirkor uçun amaliy tekşiruv",
+          "paragraphs": [
+            "Bank taklifini olayotganda uskunani qabul qiliş dalolatnomasi, ijara haqining boşlaniş sanasi, ta’mir mas’uliyati, keçikkan tölov va yakuniy mulk huquqi bandlarini yozma ravişda aniqlang. 2-yanvargacha fikr bildiriş tartibi Markaziy bank xabaridagi muhokama portalida. Qabul qilingan yakuniy hujjat va uning kuchga kiriş sanasi tasdiqlanmagunça bu takliflar asosida amaldagi şartnoma, buxgalteriya yoki soliq hisobini özgartirmang."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "Проект стандарта исламской аренды: что проверить предпринимателю",
+      "category": "Банковские новости",
+      "excerpt": "Центробанк вынес на обсуждение проект стандарта исламской аренды. Предложения принимаются до 2 января 2027 года. Это ещё не вступившее в силу правило.",
+      "blocks": [
+        {
+          "heading": "Что предлагается?",
+          "paragraphs": [
+            "Из официального сообщения от 23 декабря следует, что для исламских банковских операций предлагается начислять арендную плату с даты передачи актива клиенту. Капитальный ремонт предполагается возложить на банк, текущий ремонт и регулярное обслуживание — на клиента. Проект также предусматривает запрет увеличивать непогашенную арендную плату за прошлые периоды и вариант передачи собственности клиенту по отдельной сделке в конце срока аренды."
+          ]
+        },
+        {
+          "heading": "Пример проверки договора",
+          "paragraphs": [
+            "Допустим, предприятие получает оборудование 10 января. Если предлагаемая норма вступит в силу в окончательной редакции и будет применима к этой сделке, важно сопоставить начало начисления платы с датой приёмки оборудования. Это условный пример, не банковское предложение и не утверждённый график платежей."
+          ]
+        },
+        {
+          "heading": "Что уточнить предпринимателю?",
+          "paragraphs": [
+            "Запросите письменно акт передачи, дату начала начисления платы, распределение расходов на ремонт, условия просрочки и перехода собственности. Порядок подачи замечаний до 2 января указан на портале обсуждений по ссылке в сообщении Центробанка. До подтверждения окончательного документа и даты его вступления в силу не меняйте действующие договоры, бухгалтерский или налоговый учёт на основании проекта."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Draft Islamic leasing standard: what businesses should check",
+      "category": "Banking News",
+      "excerpt": "Uzbekistan’s Central Bank has put a draft Islamic leasing standard out for consultation. Comments are invited until 2 January 2027. The proposed rules are not yet in force.",
+      "blocks": [
+        {
+          "heading": "What is proposed?",
+          "paragraphs": [
+            "In its 23 December announcement the Central Bank describes a draft for Islamic banking transactions: rental charges would begin from the date the asset is delivered to the customer. The bank would cover major repairs while the customer would pay for routine repairs and maintenance. The draft would prohibit increasing unpaid rent for past periods and provides an option for a separate ownership transfer at the end of the lease."
+          ]
+        },
+        {
+          "heading": "An illustrative contract check",
+          "paragraphs": [
+            "Suppose a business receives equipment on 10 January. If the proposed rule is adopted and applies to that transaction, compare the rent commencement date with the equipment acceptance date. This is a hypothetical example, not a bank offer or an approved payment schedule."
+          ]
+        },
+        {
+          "heading": "A practical checklist",
+          "paragraphs": [
+            "Ask for the handover record, rent commencement date, repair responsibilities, overdue payment terms and ownership transfer provisions in writing. The consultation portal linked in the Central Bank announcement explains how to submit comments until 2 January. Do not change existing contracts, accounting or taxes on the basis of the proposal before the final rule and effective date are confirmed."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "伊斯兰租赁标准草案：企业应重点核查什么？",
+      "category": "银行新闻",
+      "excerpt": "乌兹别克斯坦央行已发布伊斯兰租赁标准草案征求意见，意见提交截止日期为2027年1月2日。拟议规则尚未生效。",
+      "blocks": [
+        {
+          "heading": "草案提出哪些安排？",
+          "paragraphs": [
+            "根据央行12月23日公告，伊斯兰银行租赁业务拟自资产交付客户之日起计收租金。大修费用拟由银行承担，日常维修和定期维护费用由客户承担。草案还提出不得提高以前期间的未付租金，并提供租赁期满后通过独立交易向客户转移所有权的方式。"
+          ]
+        },
+        {
+          "heading": "合同核查示例",
+          "paragraphs": [
+            "假设企业在1月10日收到设备。如果拟议规则最终生效且适用该交易，应核对租金起算日与设备验收日。此例仅为假设，不是银行报价，也不是经批准的付款计划。"
+          ]
+        },
+        {
+          "heading": "企业实务核查清单",
+          "paragraphs": [
+            "请以书面形式确认资产交接记录、租金起算日、维修责任、逾期付款条款及所有权转移条款。可通过央行公告所链接的征求意见平台在1月2日前提交意见。在最终规则及生效日期得到确认之前，不应仅依据草案变更现有合同、会计或税务处理。"
+          ]
+        }
+      ]
+    }
+  }
+}
