@@ -407,6 +407,55 @@
           }
         }
       ]
+    },
+    {
+      "id": "mening-soliq-taqvimim",
+      "title": {
+        "uz": "Korxonangizning hisobot muddatlarini qayerdan tekşiriş mumkin?",
+        "ru": "Где проверить сроки отчётности своей компании?",
+        "en": "Where to check your company’s reporting deadlines",
+        "zh": "在哪里核对本企业的税务申报期限？"
+      },
+      "preview": {
+        "uz": "Şaxsiy soliq kabinetidagi «Mening taqvimim» bölimi",
+        "ru": "Раздел «Мой календарь» в налоговом кабинете",
+        "en": "The My Calendar section of the taxpayer account",
+        "zh": "纳税人账户中的“我的日历”"
+      },
+      "paragraphs": [
+        {
+          "uz": "Soliq qömitasining 2026-yil 25-noyabrdagi axborotiga köra, yuridik şaxslar uçun my.soliq.uz kabinetida korxonaga tegişli hisobotlar muddatlari aks etadigan interaktiv taqvim mavjud. «Mening taqvimim» bölimidan öz vaqtida taqdim etilgan, muddati yaqinlaşayotgan va topşirilmagan hisobotlarni köriş mumkin.",
+          "ru": "По сообщению Налогового комитета от 25 ноября 2026 года, юридическим лицам в кабинете my.soliq.uz доступен интерактивный календарь с персональными сроками отчётности. В разделе «Мой календарь» можно увидеть отчёты, поданные в срок, предстоящие и не представленные отчёты.",
+          "en": "The Tax Committee announced on 25 November 2026 that legal entities have an interactive calendar in my.soliq.uz tailored to their reporting obligations. My Calendar identifies reports submitted on time, upcoming deadlines and reports that have not been submitted.",
+          "zh": "根据税务委员会2026年11月25日的公告，法人可在 my.soliq.uz 纳税人账户中使用按本企业申报义务设置的互动日历。“我的日历”显示按时提交的申报、临近的申报期限以及尚未提交的申报。"
+        },
+        {
+          "uz": "Korxonaning soliq rejimi, hisobot turi, davri va aniq sanasini tekşiring. Yanvar uçun umumiy röyxatda muddat körinmasa ham, bu majburiyat yöqligini anglatmaydi. Hisobotni qabul qiliş tasdiğini saqlang, soliq tölovlarini esa alohida şaxsiy kartochka va bank hujjatlari bilan soliştiring.",
+          "ru": "Проверьте режим налогообложения компании, вид отчёта, период и конкретную дату. Отсутствие срока в общем январском календаре не означает отсутствия обязанности. Сохраняйте подтверждение приёма отчёта, а уплату налогов отдельно сверяйте с лицевым счётом и банковскими документами.",
+          "en": "Check the company’s tax regime, report type, period and exact date. A missing date in the general January calendar does not mean there is no obligation. Retain evidence of report acceptance and reconcile tax payments separately with the tax account and bank records.",
+          "zh": "请核对企业适用的税制、申报种类、所属期间及具体截止日。通用一月日历未显示某一日期，并不意味着没有申报义务。应保留申报受理凭证，并将缴税情况与税务账户及银行凭证单独核对。"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://gov.uz/oz/soliq/news/view/252303",
+          "label": {
+            "uz": "Soliq qömitasi: 25.11.2026",
+            "ru": "Налоговый комитет: 25.11.2026",
+            "en": "Tax Committee: 25 Nov 2026",
+            "zh": "税务委员会：2026年11月25日"
+          }
+        },
+        {
+          "url": "https://my.soliq.uz/",
+          "label": {
+            "uz": "Şaxsiy soliq kabineti",
+            "ru": "Личный налоговый кабинет",
+            "en": "Taxpayer account",
+            "zh": "纳税人账户"
+          }
+        }
+      ]
     }
   ],
   "laws": [
