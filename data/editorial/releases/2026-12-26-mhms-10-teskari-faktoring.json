@@ -1,0 +1,143 @@
+{
+  "id": "2026-12-26-mhms-10-teskari-faktoring",
+  "date": "2026-12-26",
+  "image": "/assets/img/news/2026-12-26-mhms-10-teskari-faktoring.jpg",
+  "topics": [
+    "accounting",
+    "finance",
+    "briefing"
+  ],
+  "sources": [
+    {
+      "url": "https://lex.uz/uz/docs/8668849",
+      "publishedOn": "2026-12-16",
+      "appliesOn": "2027-01-01",
+      "label": {
+        "uz": "LexUZ: 10-son MHMS (3996), 31–32-bandlar",
+        "ru": "LexUZ: НСФО № 10 (3996), пункты 31–32",
+        "en": "LexUZ: NFRS No. 10 (3996), paragraphs 31–32",
+        "zh": "LexUZ：国家财务报告准则第10号（3996），第31–32段"
+      }
+    },
+    {
+      "url": "https://cbu.uz/upload/iblock/289/f5w75nlibuoi18d4xezom97g0ynlbq9p/Faktoring_xizmatlari_bozori_sharhi_2026_III_chorak_lotin.pdf#page=2",
+      "publishedOn": "2026-11-25",
+      "label": {
+        "uz": "Markaziy bank: 2026-yil III çorak faktoring şarhi",
+        "ru": "ЦБ: обзор рынка факторинга за III квартал 2026 г.",
+        "en": "Central Bank: Q3 2026 factoring market review",
+        "zh": "央行：2026年第三季度保理市场回顾"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "Yetkazib beruvçiga pul tuşdi. Nega xaridorning 100 mln söm qarzi hali yopilmadi?",
+      "category": "Ekspert maqolasi",
+      "excerpt": "2027-yildan 10-son MHMS yetkazib beruvçilarni moliyalaştiriş kelişuvlarini moliyaviy hisobotda alohida yoritişni talab qiladi.",
+      "blocks": [
+        {
+          "heading": "Teskari faktoring nima uçun muhim?",
+          "paragraphs": [
+            "Markaziy bankning 25-noyabrda e’lon qilingan şarhiga köra, 2026-yil yanvar–sentabrda faktoring hajmi 8,9 trln söm bölib, 41,4 foizi teskari faktoring hissasiga töğri kelgan. 2027-yil 1-yanvardan kuchga kiradigan 10-son MHMSning 31–32-bandlari jamoat ahamiyatiga ega va budjet taşkilotlaridan taşqari, standartni qöllaydigan yuridik şaxslar uçun bunday moliyalaştirişni yoritib beriş tartibini belgilaydi. Faqat kafolat beriş yoki bevosita karta orqali tölaş bu tartibga kirmaydi."
+          ]
+        },
+        {
+          "heading": "100 mln sömlik misol",
+          "paragraphs": [
+            "Faraz qilaylik, 2027-yil oxirida korxona 100 mln sömlik tovar oladi, odatiy tölov muddati 30 kun. Moliyalaştiruvçi yetkazib beruvçiga 10-kuni tölaydi, xaridor esa moliyalaştiruvçiga 90-kuni tölashi kerak. Hisobot sanasi 10-kundan keyin, 90-kundan oldin; xaridor hali tölamagan. Soddalaştiriş uçun qöşimça haq yoki foiz hisobga olinmagan.",
+            "Xaridorning jami majburiyati 100 mln söm bölib qoladi; yetkazib beruvçiga tölangan 100 mln söm shu majburiyatning ichidagi qism, ikkinçi 100 mln sömlik qarz emas. Bu holatda uçinçi tomon tölovi xaridorning özida pul kirimi yoki çiqimini yuzaga keltirmaydi. Majburiyatning balansdagi aniq moddasi, tan olinişi yoki hisobdan çiqarilişi va keyingi tölovning pul oqimi tasnifi şartnoma hamda hujjatlar asosida aniqlanadi."
+          ]
+        },
+        {
+          "heading": "Buxgalter va rahbar nimalarni tekşiradi?",
+          "paragraphs": [
+            "Hisobot izohlarida kelişuv şartlari (muddat, ta’minot, kafolat), farqli şartlardagi kelişuvlar, davr boşidagi va oxiridagi balans qiymatlari hamda balans moddalari körsatiladi. Misolda davr boşida 0, oxirida 100 mln söm; shu jumladan moliyalaştiruvçi yetkazib beruvçiga tölagan qism ham 0 dan 100 mln sömgacha.",
+            "Kelişuvdagi 90 kunlik muddatni taqqoslanadigan odatiy qarzlarning faraziy 25–35 kunlik muddati bilan soliştiring; keng oraliqlarni izohlang. Pulsiz özgarişlarning mohiyati va ta’sirini ham körsating. Şartnoma, hisobvaraq-faktura, moliyalaştiruvçi tasdiği, kreditorlar reyestri va tölov jadvalini bir-biriga soliştiring. Bu tuşuntiriş soliq imtiyozi yoki faktoring oliş kafolati emas."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "Поставщик получил деньги. Почему долг покупателя в 100 млн сумов ещё не погашен?",
+      "category": "Экспертная статья",
+      "excerpt": "С 2027 года НСФО № 10 требует раскрывать информацию о соглашениях финансирования поставщиков.",
+      "blocks": [
+        {
+          "heading": "Почему важен обратный факторинг?",
+          "paragraphs": [
+            "По обзору ЦБ от 25 ноября, за январь–сентябрь 2026 года объём факторинга составил 8,9 трлн сумов, из них 41,4% пришлось на обратный факторинг. Пункты 31–32 НСФО № 10, вступающего в силу 1 января 2027 года, устанавливают требования к раскрытию таких соглашений для применяющих стандарт юридических лиц, за исключением общественно значимых и бюджетных организаций. Простая кредитная гарантия или прямой расчёт картой не относятся к ним."
+          ]
+        },
+        {
+          "heading": "Пример на 100 млн сумов",
+          "paragraphs": [
+            "Предположим, в конце 2027 года предприятие покупает товар на 100 млн сумов с обычным сроком оплаты 30 дней. Финансирующая организация платит поставщику на десятый день, покупатель должен заплатить ей на девяностый день. Отчётная дата наступила между этими датами, покупатель ещё не платил. Для упрощения комиссии и проценты не учитываются.",
+            "У покупателя остаётся обязательство 100 млн сумов, из которых все 100 млн уже перечислены поставщику финансирующей организацией. Это часть того же обязательства, а не второй долг. При таких обстоятельствах платёж третьего лица не создаёт денежного поступления или выплаты у покупателя. Статья баланса, признание или прекращение признания обязательства и классификация последующего денежного потока зависят от договора и документов."
+          ]
+        },
+        {
+          "heading": "Что сверить бухгалтеру и руководителю?",
+          "paragraphs": [
+            "В примечаниях раскрывают сроки, обеспечение и гарантии, отдельно описывают соглашения с разными условиями, балансовую стоимость и статьи баланса на начало и конец периода. В примере сумма изменяется с нуля до 100 млн сумов, в том числе оплаченная поставщику финансирующей организацией часть также с нуля до 100 млн.",
+            "Сравните 90-дневный срок с условным диапазоном обычных сопоставимых торговых долгов 25–35 дней; поясняйте широкие диапазоны. Раскройте характер и влияние неденежных изменений. Сверьте договор, счёт-фактуру, подтверждение финансирующей стороны, реестр кредиторов и график платежей. Это пояснение не является налоговой льготой или гарантией получения факторинга."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "The supplier was paid. Why is the buyer’s UZS 100m liability still outstanding?",
+      "category": "Expert Article",
+      "excerpt": "From 2027, national financial reporting standard No. 10 requires disclosures about supplier finance arrangements.",
+      "blocks": [
+        {
+          "heading": "Why reverse factoring matters",
+          "paragraphs": [
+            "The Central Bank’s 25 November review puts January–September 2026 factoring volume at UZS 8.9 trillion, with reverse factoring accounting for 41.4%. Paragraphs 31–32 of NFRS No. 10, effective 1 January 2027, establish disclosure requirements for legal entities applying the standard, excluding public-interest and budget organisations. A guarantee that merely provides credit support or direct payment by card is outside this definition."
+          ]
+        },
+        {
+          "heading": "A UZS 100m example",
+          "paragraphs": [
+            "Suppose a business buys goods for UZS 100m late in 2027, normally payable in 30 days. A finance provider pays the supplier on day 10; the buyer must pay the provider on day 90. The reporting date falls after day 10 and before day 90, and the buyer has paid nothing. Assume no additional fee or interest for simplicity.",
+            "The buyer still has a UZS 100m liability; the UZS 100m already paid to the supplier is a subset of that liability, not a second debt. On these facts the third-party payment creates no cash receipt or payment for the buyer. The specific balance sheet line, recognition or derecognition of the obligation, and classification of the eventual cash flow depend on the contract and supporting evidence."
+          ]
+        },
+        {
+          "heading": "A practical checklist",
+          "paragraphs": [
+            "Disclose payment terms, security and guarantees, separately explaining arrangements with differing terms. Show carrying amounts and corresponding balance sheet lines at the beginning and end of the period, including the paid-to-supplier subset. In this example both the total and that subset move from zero to UZS 100m.",
+            "Compare the 90-day arrangement with an illustrative 25–35 day range for comparable ordinary trade payables, explaining broad ranges. Disclose the nature and effect of noncash changes. Reconcile contracts, invoices, finance-provider confirmations, creditor records and payment schedules. This explanation is not a tax concession or a guarantee of financing."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "供应商已收到货款，为什么买方仍有1亿苏姆负债？",
+      "category": "专家文章",
+      "excerpt": "自2027年起，国家财务报告准则第10号要求披露供应商融资安排。",
+      "blocks": [
+        {
+          "heading": "反向保理的重要性",
+          "paragraphs": [
+            "根据央行11月25日发布的报告，2026年1月至9月保理业务规模为8.9万亿苏姆，其中反向保理占41.4%。自2027年1月1日起生效的国家财务报告准则第10号第31–32段规定，适用该准则的法人应披露供应商融资安排，公共利益实体和预算组织除外。仅提供信用担保或直接使用银行卡支付不属于这一定义。"
+          ]
+        },
+        {
+          "heading": "1亿苏姆的示例",
+          "paragraphs": [
+            "假设某企业在2027年末购买价值1亿苏姆的商品，正常付款期限为30天。融资机构在第10天向供应商付款，买方须在第90天向融资机构付款。报告日位于第10天之后、第90天之前，买方尚未付款。为简化示例，不考虑额外费用或利息。",
+            "买方仍有1亿苏姆的负债，融资机构已经向供应商支付的1亿苏姆属于该负债的一部分，而不是新增一笔同额债务。在这些假设下，第三方付款并不产生买方自身的现金收付。负债列报项目、确认或终止确认以及日后现金流分类，应依据合同及支持性凭证确定。"
+          ]
+        },
+        {
+          "heading": "会计人员和管理层应核对什么？",
+          "paragraphs": [
+            "附注应披露付款期限、抵押或担保等条款，不同条款的安排应分别说明；同时披露期初和期末账面价值及相应资产负债表项目，包括已由融资机构支付给供应商的部分。本例中总负债由零变为1亿苏姆，已支付给供应商的部分也由零变为1亿苏姆。",
+            "将90天的融资期限与假设的普通可比商业应付款25–35天区间比较，并解释较宽的期限区间。披露非现金变动的性质和影响。核对合同、发票、融资机构确认函、债权人台账及付款计划。本说明不代表税收优惠或获得融资的保证。"
+          ]
+        }
+      ]
+    }
+  }
+}
