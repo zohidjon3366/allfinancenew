@@ -1,0 +1,158 @@
+{
+  "id": "2026-12-28-soliq-tolovi-bank-haqi",
+  "date": "2026-12-28",
+  "image": "/assets/img/news/2026-12-28-soliq-tolovi-bank-haqi.jpg",
+  "topics": [
+    "tax",
+    "banking",
+    "accounting",
+    "briefing"
+  ],
+  "sources": [
+    {
+      "url": "https://lex.uz/uz/docs/-8663065",
+      "publishedOn": "2026-12-14",
+      "appliesOn": "2026-12-14",
+      "label": {
+        "uz": "ÖRQ-1205, 3-modda 6-band va 6-modda",
+        "ru": "ЗРУ-1205, пункт 6 статьи 3 и статья 6",
+        "en": "O‘RQ-1205, Article 3(6) and Article 6",
+        "zh": "O‘RQ-1205号法律第3条第6项及第6条"
+      }
+    },
+    {
+      "url": "https://lex.uz/uz/docs/-4674902?ONDATE=12.12.2026+00",
+      "label": {
+        "uz": "Soliq kodeksi, 90-modda: 12-dekabrda amaldagi tahrir",
+        "ru": "Налоговый кодекс, статья 90: редакция на 12 декабря",
+        "en": "Tax Code, Article 90: wording in force on 12 December",
+        "zh": "税法典第90条：12月12日有效文本"
+      },
+      "appliesOn": "2026-12-12"
+    },
+    {
+      "url": "https://lex.uz/uz/docs/-4674902?ONDATE=01.01.2027+00",
+      "appliesOn": "2026-12-14",
+      "label": {
+        "uz": "Soliq kodeksi, 90-modda 9-qism: yangilangan qoida",
+        "ru": "Налоговый кодекс, часть 9 статьи 90: обновлённое правило",
+        "en": "Tax Code, Article 90(9): amended rule",
+        "zh": "税法典第90条第9款：修订后规定"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "Soliq tölovida bank haqi: 14-dekabrdan nima özgardi?",
+      "category": "Soliq va bank yangiliklari",
+      "excerpt": "Soliq kodeksidagi haq undirmaslik qoidasi tölov taşkilotlari va tizim operatorlari orqali amalga oşirilgan soliq tölovlariga ham aniq tatbiq etildi. Bankdan yeçilgan summa va soliq hisobiga tuşgan mablağni soliştiring.",
+      "blocks": [
+        {
+          "heading": "Avvalgi va yangi tartib",
+          "paragraphs": [
+            "2026-yil 14-dekabrdan ÖRQ-1205 bilan Soliq kodeksining 90-moddasi 9-qismi yangilandi. Soliq tölovçining odatiy soliq tölov topşiriqnomasi hamda soliq organining inkasso topşiriqnomasini bajarişda bank xizmati uçun haq undirmaslik talabi oldin ham mavjud edi.",
+            "Endi mazkur qoida tölov taşkilotlari yoki tölov tizimi operatorlarining tizimlari orqali ötkazilgan soliq tölovlariga doir bank xizmatlarini ham aniq qamrab oladi. Bu loyiha emas, 14-dekabrdan kuçga kirgan özgariş."
+          ]
+        },
+        {
+          "heading": "Bankdan 2 020 000 söm yeçilsa, qança soliq tölangan?",
+          "paragraphs": [
+            "Şartli misol: soliq majburiyati 2 000 000 söm. Bank köçirmasida 2 020 000 söm yeçilgan, soliq şaxsiy kartochkasida esa 2 000 000 söm tölov aks etgan. Farq — 20 000 söm. Uni qoşimça tölangan soliq deb hisoblamang: farq kimga va qaysi xizmat uçun tölanganini tekşiring.",
+            "Agar hujjatlar farqning aynan yangilangan 90-modda 9-qismida nazarda tutilgan soliq operatsiyasini bajariş uçun bank undirgan haq ekanini körsatsa, bankdan uning asosini izohlaşni sörang. Har qanday farq avtomatik ravishda qonunga xilof haq yoki qaytariladigan summa degani emas."
+          ]
+        },
+        {
+          "heading": "Buxgalter uçun amaliy tekşiruv",
+          "paragraphs": [
+            "Tölov çekini, bank köçirmasidagi yeçimni va soliq şaxsiy kartochkasidagi yozuvni sana, soliq turi, summa va identifikator böyiça soliştiring. Alohida xizmat haqi bölsa, uni tasdiqlovçi hujjat va haqni olgan taşkilotni aniqlang. Farqni soliq majburiyatiga asossiz qoşmang.",
+            "Bu qoida banklarga qaratilgan. U barcha ilova xizmatlari, karta töldirişi, odatiy pul ötkazmalari yoki savdo terminali komissiyalarini avtomatik ravishda bekor qilmaydi. Ortiqça tölangan soliqlar, penya va jarimalarni qaytariş haqidagi bank topşiriqnomalari uçun avvalgi haq undirmaslik qoidasi ham saqlangan."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "Банковская комиссия при уплате налогов: что изменилось с 14 декабря?",
+      "category": "Налоговые и банковские новости",
+      "excerpt": "Правило об отсутствии платы за банковское обслуживание прямо охватывает и налоговые платежи через системы платёжных организаций и операторов. Сверяйте списание в банке с зачислением на налоговый лицевой счёт.",
+      "blocks": [
+        {
+          "heading": "Прежнее и новое правило",
+          "paragraphs": [
+            "С 14 декабря 2026 года ЗРУ-1205 изменил часть 9 статьи 90 Налогового кодекса. Запрет взимать плату за банковское исполнение обычного поручения налогоплательщика об уплате налога или инкассового поручения налогового органа существовал и ранее.",
+            "Теперь правило прямо охватывает банковские услуги по налоговым платежам через системы платёжных организаций и операторов платёжных систем. Это вступившее в силу изменение, а не проект."
+          ]
+        },
+        {
+          "heading": "Списано 2 020 000 сумов: сколько уплачено налога?",
+          "paragraphs": [
+            "Условный пример: налог к уплате — 2 000 000 сумов. В банковской выписке списано 2 020 000 сумов, на налоговом лицевом счёте отражено 2 000 000. Разница — 20 000 сумов. Не считайте её дополнительным налоговым платежом: установите получателя и назначение суммы.",
+            "Если документы подтверждают, что разница — именно банковская плата за исполнение налоговой операции, охваченной обновлённой частью 9 статьи 90, запросите у банка основание её взимания. Не всякая разница автоматически означает неправомерную комиссию или сумму к возврату."
+          ]
+        },
+        {
+          "heading": "Практическая проверка для бухгалтера",
+          "paragraphs": [
+            "Сопоставьте чек платежа, списание по банковской выписке и запись в налоговом лицевом счёте по дате, виду налога, сумме и идентификатору. Для отдельной платы за услугу установите подтверждающий документ и получателя. Не увеличивайте налоговое обязательство на необоснованную разницу.",
+            "Норма адресована банкам. Она сама по себе не отменяет все услуги приложений, пополнение карт, обычные переводы или торговый эквайринг. Сохраняется прежнее отсутствие платы за исполнение банком поручений о возврате излишне уплаченных налогов, пеней и штрафов."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Bank fees on tax payments: what changed on 14 December?",
+      "category": "Tax and banking news",
+      "excerpt": "The no-bank-service-charge rule now explicitly covers tax payments through payment organisation and payment-system operator systems. Reconcile the bank debit with the amount credited to the taxpayer account.",
+      "blocks": [
+        {
+          "heading": "Previous and amended rule",
+          "paragraphs": [
+            "Law O‘RQ-1205 amended Article 90(9) of the Tax Code effective 14 December 2026. Banks were already required to execute ordinary taxpayer tax-payment instructions and tax-authority collection orders without charging for those banking services.",
+            "The amended rule expressly includes banking services for tax payments made through payment organisations’ or payment-system operators’ systems. This is an enacted change, not a draft."
+          ]
+        },
+        {
+          "heading": "UZS 2,020,000 debited: how much tax was paid?",
+          "paragraphs": [
+            "Illustrative example: tax due is UZS 2,000,000. The bank statement shows UZS 2,020,000 debited, while the taxpayer account records a UZS 2,000,000 payment. The difference is UZS 20,000. Do not treat it as additional tax paid; identify the beneficiary and purpose of the extra amount.",
+            "If records confirm the difference is a bank charge for executing a tax operation covered by amended Article 90(9), ask the bank to explain the basis for the charge. A difference is not automatically an unlawful fee or refundable amount."
+          ]
+        },
+        {
+          "heading": "Practical reconciliation checklist",
+          "paragraphs": [
+            "Match the payment receipt, bank statement debit and taxpayer account entry using the date, tax type, amount and identifier. For a separate service charge, identify the supporting document and recipient. Do not add an unexplained difference to the tax liability.",
+            "The provision addresses banks. It does not itself abolish every app service fee, card top-up fee, ordinary transfer charge or merchant acquiring fee. The existing no-charge rule for banks executing orders to refund overpaid taxes, late interest and fines remains in place."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "缴税时的银行手续费：12月14日起有何变化？",
+      "category": "税务与银行新闻",
+      "excerpt": "银行不得收取服务费的规定已明确涵盖通过支付机构及支付系统运营商系统缴纳的税款。应将银行扣款与纳税人账户实际入账金额进行核对。",
+      "blocks": [
+        {
+          "heading": "旧规定与新规定",
+          "paragraphs": [
+            "O‘RQ-1205号法律自2026年12月14日起修订税法典第90条第9款。此前，银行执行纳税人的普通缴税指令以及税务机关的扣收指令时，已不得就相关银行服务收取费用。",
+            "新条文明确将通过支付机构或支付系统运营商的系统缴税所涉及的银行服务也纳入该规定。该修订已经生效，并非草案。"
+          ]
+        },
+        {
+          "heading": "银行扣款202万苏姆：实际缴税多少？",
+          "paragraphs": [
+            "假设应纳税额为200万苏姆，银行流水扣款202万苏姆，纳税人账户记录入账税款200万苏姆，差额为2万苏姆。不要将差额视为额外缴纳的税款，应查明该笔金额的收款人及用途。",
+            "如果凭证确认差额确为银行办理修订后第90条第9款所涵盖的缴税业务而收取的费用，可要求银行说明收费依据。任何金额差异并不当然意味着违法收费或可自动退款。"
+          ]
+        },
+        {
+          "heading": "会计人员的实务核对",
+          "paragraphs": [
+            "按日期、税种、金额及交易识别号，核对缴款凭证、银行流水扣款和纳税人账户记录。如果存在单独的服务费，请确认相应凭证及收款方。不要在没有依据的情况下将差额计入应纳税额。",
+            "该条规定的对象是银行，并不意味着所有应用服务费、银行卡充值费、普通转账费或商户收单手续费均被取消。银行执行退还多缴税款、滞纳金和罚款的指令时，原有的不收费规定继续有效。"
+          ]
+        }
+      ]
+    }
+  }
+}
