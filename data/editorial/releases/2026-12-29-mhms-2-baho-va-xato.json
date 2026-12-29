@@ -1,0 +1,79 @@
+{
+  "id": "2026-12-29-mhms-2-baho-va-xato",
+  "date": "2026-12-29",
+  "image": "/assets/img/news/2026-12-29-mhms-2-baho-va-xato.jpg",
+  "topics": ["accounting", "audit", "briefing"],
+  "sources": [
+    {"url":"https://lex.uz/docs/8130039","publishedOn":"2026-04-13","appliesOn":"2027-01-01","label":{"uz":"2-son MHMS, 3810-son, 1, 37, 40–46, 47–56-bandlar","ru":"НСФО № 2, рег. № 3810, пункты 1, 37, 40–46, 47–56","en":"NFRS 2, registration 3810, paragraphs 1, 37, 40–46, 47–56","zh":"国家财务报告准则第2号（登记号3810），第1、37、40–46、47–56段"}}
+  ],
+  "translations": {
+    "uz": {
+      "title": "2-son MHMS: 5 mln söm farq qaysi yil foydasiga taʼsir qiladi?",
+      "category": "Ekspert maqolasi",
+      "excerpt": "2027-yildan hisob bahosi özgarişi va oldingi davr xatosini ajratiş muhim. Yakuniy qoldiq bir xil bölsa ham, yillar böyiça moliyaviy natija farq qilişi mumkin.",
+      "blocks": [
+        {"heading":"Yangi standartda asosiy farq","paragraphs":[
+          "2027-yil 1-yanvardan kuçga kiradigan 2-son MHMS (3810-son bilan röyxatga olingan) Özbekistondagi yuridik şaxslarning moliyaviy hisobotlariga tatbiq etiladi; jamoat ahamiyatiga ega taşkilotlar va budjet taşkilotlari mustasno. 37 va 40–46-bandlar hisob baholari va ularning özgarişlarini belgilaydi.",
+          "Yangi işonçli maʼlumot yoki keyin yuz bergan holat avvalgi asosli bahoni özgartirsa, bu hisob bahosining özgarişidir. Avvalgi hisobot tasdiqlanayotganda mavjud va foydalaniş mumkin bölgan işonçli maʼlumot notöğri hisobga olingan bölsa, bu oldingi davr xatosi bölişi mumkin. Baholaş asosini özgartiriş esa hisob siyosatidagi özgariş sifatida alohida tahlil qilinadi."]},
+        {"heading":"Ikki vaziyat: bir xil 85 mln söm, turli natija","paragraphs":[
+          "Şartli misol: korxona MHMSni qöllamoqda. 2027-yil oxirida tovar tannarxi 100 mln söm, sof sotiş qiymati 90 mln söm; balansda 90 mln söm aks etgan. Tovarlar sotilmagan, soliq taʼsiri misolda hisobga olinmagan.",
+          "1. 2027-yil hisoboti tasdiqlanganidan keyin 2028-yilda yangi holat yuz beradi va sof sotiş qiymati 85 mln sömga tuşadi. Avvalgi 90 mln söm asosli bölgan. 2027-yil qiyosiy körsatkiçi 90 mln söm qoladi; 5 mln söm kamayiş 2028-yil moliyaviy natijasiga taʼsir qiladi.",
+          "2. 2027-yil hisobotini tasdiqlaşdan oldin mavjud va foydalaniş mumkin bölgan dalillar sof sotiş qiymati 85 mln söm ekanini körsatgan, ammo hisob-kitobdagi muhim xato sababli 90 mln söm yozilgan. 2028-yilda aniqlansa, amaliy jihatdan mumkin bölgan holda 2027-yil qiyosiy körsatkiçi 85 mln sömga qayta hisoblanadi va 2028-yil boşidagi kapital 5 mln sömga kamayadi. Bu 5 mln söm 2028-yil xarajatiga ikkinçi marta yozilmaydi."]},
+        {"heading":"Rahbar va buxgalter uçun nazorat","paragraphs":[
+          "Hisob-kitobning eski va yangi variantini, dalil qachon mavjud bölganini, hisobot tasdiqlangan sanani va muhimlik bahosini saqlang. 46-bandga köra hisob bahosi özgarişining xususiyati va summasi; 49–56-bandlarga köra muhim xatoning tavsifi, qiyosiy davrlar tuzatişlari va zarur hollarda qayta hisoblaş nega amaliy imkonsizligi izohlarda körsatiladi.",
+          "Bu moliyaviy hisobot misoli, birinçi MHMSga ötiş böyiça yozuv yoki soliq hisobotini avtomatik özgartiriş yöriqnomasi emas. Soliq oqibatlari, hujjatlar va amaldagi hisob siyosati alohida tekşiriladi."]}
+      ]
+    },
+    "ru": {
+      "title":"НСФО № 2: на прибыль какого года влияет разница в 5 млн сумов?",
+      "category":"Экспертная статья",
+      "excerpt":"С 2027 года важно различать изменение бухгалтерской оценки и ошибку прошлых периодов. При одинаковой конечной стоимости финансовый результат по годам может отличаться.",
+      "blocks":[
+        {"heading":"Основное различие","paragraphs":[
+          "НСФО № 2 (рег. № 3810) вступает в силу 1 января 2027 года и применяется к финансовой отчётности юридических лиц Узбекистана, кроме общественно значимых и бюджетных организаций. Пункты 37 и 40–46 регулируют бухгалтерские оценки и их изменения.",
+          "Если новая надёжная информация или последующее событие меняет прежнюю обоснованную оценку, это изменение оценки. Если надёжные данные, имевшиеся и доступные при утверждении прежней отчётности, были использованы неправильно, возможна ошибка прошлого периода. Изменение самой базы оценки отдельно анализируется как изменение учётной политики."]},
+        {"heading":"Два случая: одинаковые 85 млн сумов, разные результаты","paragraphs":[
+          "Условный пример: компания применяет НСФО. В конце 2027 года себестоимость запасов 100 млн сумов, чистая стоимость реализации 90 млн сумов, в балансе отражено 90 млн. Запасы не проданы; налоговые эффекты в примере не учитываются.",
+          "1. После утверждения отчётности за 2027 год в 2028 году происходит новое событие, и чистая стоимость реализации снижается до 85 млн сумов. Прежние 90 млн были обоснованы. Сравнительный показатель 2027 года остаётся 90 млн, снижение на 5 млн влияет на финансовый результат 2028 года.",
+          "2. Надёжные доступные доказательства до утверждения отчётности за 2027 год уже подтверждали 85 млн сумов, но существенная ошибка расчёта привела к отражению 90 млн. При выявлении в 2028 году, если это практически осуществимо, сравнительный показатель 2027 года пересчитывается до 85 млн, начальный капитал 2028 года уменьшается на 5 млн. Эти 5 млн не относятся повторно на расходы 2028 года."]},
+        {"heading":"Контроль для директора и бухгалтера","paragraphs":[
+          "Сохраните обе версии расчёта, сведения о доступности доказательств, дату утверждения отчётности и оценку существенности. По пункту 46 раскрывают характер и сумму изменения оценки; по пунктам 49–56 — характер существенной ошибки, корректировки сравнительных данных и, при необходимости, причины практической невозможности пересчёта.",
+          "Пример относится к финансовой отчётности, а не к проводкам первого применения НСФО или автоматическому исправлению налоговой отчётности. Налоговые последствия, документы и действующая учётная политика проверяются отдельно."]}
+      ]
+    },
+    "en":{
+      "title":"NFRS 2: which year's profit bears a UZS 5 million difference?",
+      "category":"Expert article",
+      "excerpt":"From 2027 it matters whether an accounting estimate changes or a prior-period error is found. The same closing carrying amount can mean different results by year.",
+      "blocks":[
+        {"heading":"The key distinction","paragraphs":[
+          "Uzbekistan's NFRS 2 (registration 3810) takes effect on 1 January 2027 and applies to financial statements of legal entities in Uzbekistan, excluding public-interest entities and budget organisations. Paragraphs 37 and 40–46 address accounting estimates and changes in them.",
+          "When reliable new information or a later event changes a previously reasonable estimate, that is a change in estimate. Misuse of reliable information available and usable when the previous statements were authorised may be a prior-period error. A change in the measurement basis itself is analysed separately as a change in accounting policy."]},
+        {"heading":"Two cases: same UZS 85 million, different results","paragraphs":[
+          "Illustrative example: a company applies NFRS. At the end of 2027 inventory costs UZS 100 million, net realisable value is UZS 90 million, and the carrying amount is UZS 90 million. The inventory remains unsold; tax effects are excluded.",
+          "1. After the 2027 statements are authorised, a new event in 2028 reduces net realisable value to UZS 85 million. The previous UZS 90 million was reasonable. The 2027 comparative remains UZS 90 million; the UZS 5 million reduction affects 2028 profit or loss.",
+          "2. Reliable usable evidence before authorisation of the 2027 statements already supported UZS 85 million, but a material calculation error produced UZS 90 million. If discovered in 2028 and practicable to restate, the 2027 comparative is restated to UZS 85 million, and opening equity for 2028 decreases by UZS 5 million. The UZS 5 million is not charged to 2028 expenses again."]},
+        {"heading":"A control for managers and accountants","paragraphs":[
+          "Retain the old and new calculations, when supporting evidence was available, the statement authorisation date and the materiality assessment. Paragraph 46 addresses disclosure of the nature and amount of estimate changes; paragraphs 49–56 address material error disclosures, comparative corrections and, where relevant, why restatement is impracticable.",
+          "This is a financial reporting illustration, not a first-time NFRS adoption entry or an instruction to amend tax returns automatically. Tax effects, supporting records and the applicable accounting policy require separate assessment."]}
+      ]
+    },
+    "zh":{
+      "title":"国家财务报告准则第2号：500万苏姆差额影响哪一年的利润？",
+      "category":"专家解读",
+      "excerpt":"自2027年起，应区分会计估计变更与前期差错。即使期末账面价值相同，不同年度的财务结果也可能不同。",
+      "blocks":[
+        {"heading":"核心区别","paragraphs":[
+          "乌兹别克斯坦国家财务报告准则第2号（登记号3810）自2027年1月1日起生效，适用于乌兹别克斯坦法人财务报表，但公共利益实体及预算单位除外。第37段及第40–46段规范会计估计及其变更。",
+          "新获得的可靠信息或后来发生的事项改变原本合理的估计，属于会计估计变更。如果以前财务报表批准时已经存在且可以使用的可靠信息被错误使用，则可能构成前期差错。计量基础本身的变更应另按会计政策变更分析。"]},
+        {"heading":"两种情况：同为8500万苏姆，财务结果不同","paragraphs":[
+          "假设某企业采用国家财务报告准则。2027年末存货成本为1亿苏姆，可变现净值9000万苏姆，账面价值9000万苏姆。存货尚未出售，例中不考虑税务影响。",
+          "1. 2027年度财务报表批准后，2028年发生新事项，可变现净值降至8500万苏姆。原先9000万苏姆的估计合理。2027年比较数据仍为9000万苏姆，500万苏姆减值影响2028年损益。",
+          "2. 2027年财务报表批准前已有可靠且可用的证据支持8500万苏姆，但重大计算差错导致列报9000万苏姆。2028年发现差错且追溯重述切实可行时，应将2027年比较数据重述为8500万苏姆，2028年期初权益减少500万苏姆。该500万苏姆不应再次计入2028年费用。"]},
+        {"heading":"管理者与会计人员的核查要点","paragraphs":[
+          "保留新旧计算版本、证据可取得的时间、报表批准日期及重要性判断。第46段规定会计估计变更性质及金额的披露；第49–56段涉及重大差错的性质、比较数据的更正及必要时无法切实追溯重述的原因。",
+          "本例仅说明财务报告处理，并非首次采用国家财务报告准则的分录，也不意味着应自动更正纳税申报表。税务影响、支持性凭证与适用的会计政策应另行核查。"]}
+      ]
+    }
+  }
+}
