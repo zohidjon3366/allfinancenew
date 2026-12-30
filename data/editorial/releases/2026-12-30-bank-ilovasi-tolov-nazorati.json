@@ -1,0 +1,146 @@
+{
+  "id": "2026-12-30-bank-ilovasi-tolov-nazorati",
+  "date": "2026-12-30",
+  "image": "/assets/img/news/2026-12-30-bank-ilovasi-tolov-nazorati.jpg",
+  "topics": [
+    "banking",
+    "accounting",
+    "briefing"
+  ],
+  "sources": [
+    {
+      "url": "https://cbu.uz/uz/press_center/releases/5287339/",
+      "publishedOn": "2026-12-29",
+      "label": {
+        "uz": "Markaziy bank: mobil ilovalardagi uzilişlar, 29-dekabr",
+        "ru": "ЦБ: сообщение о сбоях мобильных приложений, 29 декабря",
+        "en": "Central Bank: mobile app interruptions, 29 December",
+        "zh": "乌兹别克斯坦中央银行：移动应用服务中断说明，12月29日"
+      }
+    },
+    {
+      "url": "https://cbu.uz/uz/press_center/releases/5287653/",
+      "publishedOn": "2026-12-29",
+      "label": {
+        "uz": "Markaziy bank matbuot xizmati: 29-dekabr, 23:07",
+        "ru": "Пресс-служба ЦБ: 29 декабря, 23:07",
+        "en": "Central Bank press service: 29 December, 23:07",
+        "zh": "中央银行新闻办公室：12月29日23:07"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "Bank ilovasi işlamasa: tölovni takrorlaşdan oldin nimani tekşiriş kerak?",
+      "category": "Bank yangiliklari",
+      "excerpt": "29-dekabr kuni Markaziy bank ayrim bank ilovalaridagi uzilişlar haqida izoh berdi. Yil yakunida bir tölovni ikki marta ötkazib yubormaslik uçun bankdagi haqiqiy holatni aniqlang.",
+      "blocks": [
+        {
+          "heading": "Markaziy bank nimani maʼlum qildi?",
+          "paragraphs": [
+            "29-dekabrdagi ikki xabarda ayrim tijorat banklarida raqamli xizmatlar bilan boğliq texnik işlar muhokama qilindi. Ilovaning vaqtinça işlamasligi hisobvaraq bloklangani, karta bekor qilingani yoki kiberhujum yuz bergani haqidagi dalil emas.",
+            "Agar çeklov faqat ilovaga tegişli bölsa, boshqa bank ilovalari yoki mavjud tölov xizmatlari, jismoniy karta, bankomat va bank filiallaridan foydalaniş imkoni saqlanib qolgan bölişi mumkin. Xizmat körsatuvçi bankning rasmiy xabaridan aynan qaysi xizmat işlayotganini va filial iş vaqtini tekşiring. Mazkur xabarlar bütün banklarda uziliş davom etayotganini bildirmaydi."
+          ]
+        },
+        {
+          "heading": "Şartli misol: 5 mln sömlik tölov",
+          "paragraphs": [
+            "Korxona 5 mln söm yetkazib beruvçiga ötkazişni boshladi, ammo ilova yakuniy holatni körsatmadi. Bank köçirmasida bir marta 5 mln söm çiqim va oluvçi tasdiğida mos tushum aniqlansa, ikkinçi 5 mln sömni yuborişga asos yöq. Ilovada xatolik köringani bilan haqiqiy operatsiya bekor bölgan deb hisoblamang.",
+            "Aksinça, operatsiya bank tomonidan bajarilmagani yoki qaytarilgani aniq tasdiqlansa, qarzdorlik va haqiqiy pul harakatini hujjatlar asosida tekşirib, zarur tölovni yangi tartibda amalga oşiring. Holat nomaʼlum bölsa, bankdan aniqlik oling; ichki hisobda uni alohida soliştirişda qoldiring."
+          ]
+        },
+        {
+          "heading": "Yil yakuni uçun amaliy nazorat",
+          "paragraphs": [
+            "Tölov topşiriqnomasi yoki kvitansiya, tranzaksiya IDsi, bank köçirmasi va oluvçi tasdiğini bir-biriga soliştiring. Soliq tölovi bölsa, şaxsiy kartochkadagi aks etişini ham tekşiring. Ilova uzilişi tölov muddatini avtomatik uzaytirmaydi.",
+            "Avval öz bankingizning rasmiy aloqa kanaliga murojaat qiling. Markaziy bank 29-dekabrdagi xabarida bank orqali hal bölmagan masalalar uçun (+998 71) 200-00-44 raqamini körsatgan."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "Банковское приложение не работает: что проверить перед повторным платежом?",
+      "category": "Банковские новости",
+      "excerpt": "29 декабря Центробанк разъяснил ситуацию со сбоями в отдельных банковских приложениях. При закрытии года важно проверить реальный статус платежа и не отправить его дважды.",
+      "blocks": [
+        {
+          "heading": "Что сообщил Центральный банк",
+          "paragraphs": [
+            "В двух сообщениях от 29 декабря разъяснены технические работы, затрагивающие цифровые услуги отдельных коммерческих банков. Временная недоступность приложения сама по себе не доказывает блокировку счёта, прекращение действия карты или кибератаку.",
+            "Если ограничение касается только приложения, могут оставаться доступны физические карты, банкоматы, отделения, другие банковские приложения или платёжные сервисы. Уточняйте доступность конкретной услуги и часы работы отделения по официальным сообщениям обслуживающего банка. Эти сообщения не означают, что сбои продолжаются во всех банках."
+          ]
+        },
+        {
+          "heading": "Условный пример: платёж 5 млн сумов",
+          "paragraphs": [
+            "Компания начала перевод поставщику 5 млн сумов, но приложение не показало окончательный статус. Если выписка подтверждает одно списание 5 млн, а получатель подтверждает соответствующее поступление, оснований повторно отправлять ещё 5 млн нет. Ошибка на экране не означает отмену операции.",
+            "Если банк подтвердил, что операция не исполнена или деньги возвращены, проверьте задолженность и фактическое движение средств по документам, затем при необходимости проведите платёж заново. При неопределённом статусе уточните его у банка, оставив операцию в отдельном реестре сверки."
+          ]
+        },
+        {
+          "heading": "Контроль при закрытии года",
+          "paragraphs": [
+            "Сопоставьте платёжное поручение или квитанцию, ID операции, банковскую выписку и подтверждение получателя. Для налогового платежа проверьте также отражение в лицевой карточке. Сбой приложения сам по себе не продлевает срок уплаты.",
+            "Сначала обращайтесь по официальным каналам своего банка. В сообщении от 29 декабря ЦБ указал номер (+998 71) 200-00-44 для вопросов, которые не удалось решить через банк."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Banking app unavailable: what to check before repeating a payment",
+      "category": "Banking news",
+      "excerpt": "On 29 December the Central Bank explained interruptions in selected banking apps. At year-end, verify the actual payment status before sending money a second time.",
+      "blocks": [
+        {
+          "heading": "What the Central Bank said",
+          "paragraphs": [
+            "Two notices on 29 December addressed technical work affecting digital services at some commercial banks. An unavailable app alone is not evidence of a blocked bank account, a disabled card or a cyberattack.",
+            "If the restriction affects only an app, physical cards, ATMs, outlets, other banking apps or available payment services may still work. Consult your bank's official notices to check the precise service and branch hours. The notices do not mean disruptions continue at every bank."
+          ]
+        },
+        {
+          "heading": "Illustration: a UZS 5 million payment",
+          "paragraphs": [
+            "A company starts a UZS 5 million supplier payment, but the app shows no final status. If the bank statement shows one debit of UZS 5 million and the recipient confirms the matching credit, there is no basis to send another UZS 5 million. An error on screen does not establish that the transaction was cancelled.",
+            "If the bank confirms the transaction failed or funds were returned, reconcile the liability and actual money movement with the evidence, then make the necessary payment again if appropriate. If status remains uncertain, clarify it with the bank and keep it separately in the reconciliation register."
+          ]
+        },
+        {
+          "heading": "Year-end controls",
+          "paragraphs": [
+            "Match the payment order or receipt, transaction ID, bank statement and recipient confirmation. For tax payments, also check the taxpayer account. An app interruption does not automatically extend a payment deadline.",
+            "Contact your own bank through its official channels first. The Central Bank's 29 December notice listed (+998 71) 200-00-44 for issues that could not be resolved through the bank."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "银行应用暂时无法使用：重复付款前应核查什么？",
+      "category": "银行动态",
+      "excerpt": "12月29日，乌兹别克斯坦中央银行就部分银行应用服务中断作出说明。年末结账时，应先确认付款实际状态，避免重复汇款。",
+      "blocks": [
+        {
+          "heading": "中央银行说明了什么",
+          "paragraphs": [
+            "12月29日的两份公告涉及部分商业银行数字服务的技术维护工作。应用暂时不可用本身并不能证明银行账户被冻结、银行卡失效或发生网络攻击。",
+            "如果限制仅涉及应用，实体银行卡、ATM、银行网点、其他银行应用或可用的支付服务仍可能正常使用。请通过开户银行的官方通知核实具体服务及网点营业时间。这些公告并不意味着所有银行仍存在服务中断。"
+          ]
+        },
+        {
+          "heading": "假设案例：500万苏姆付款",
+          "paragraphs": [
+            "某企业发起向供应商支付500万苏姆的转账，但应用未显示最终状态。如银行流水显示仅扣款一次500万苏姆，收款方也确认收到相应款项，则没有依据再次汇出500万苏姆。屏幕上的错误提示并不代表实际交易已撤销。",
+            "如银行确认交易未执行或款项已退回，应依据凭证核对债务及实际资金变动，再视需要重新付款。状态不明确时，请向银行核实，并在内部对账登记中单独跟踪。"
+          ]
+        },
+        {
+          "heading": "年末结账的实务核查",
+          "paragraphs": [
+            "核对支付指令或回单、交易编号、银行流水与收款方确认记录。缴税时还应核查纳税人账户的入账信息。应用服务中断不会自动延长付款期限。",
+            "请先通过本行官方渠道联系银行。中央银行12月29日的公告公布了用于银行未能解决问题的联系电话：(+998 71) 200-00-44。"
+          ]
+        }
+      ]
+    }
+  }
+}
