@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14",
+  "checked": "2026-12-31",
   "entries": [
     {
       "date": "2026-08-05",
@@ -1944,6 +1944,24 @@
       },
       "type": "tartib",
       "id": "tour-operator-vat-2027-01-01"
+    },
+    {
+      "date": "2027-01-02",
+      "source": "https://lex.uz/docs/8705385",
+      "title": {
+        "uz": "Yangi yil: 31-dekabrdan 3-yanvargaça dam oliş",
+        "ru": "Новый год: отдых с 31 декабря по 3 января",
+        "en": "New Year: 31 December–3 January nonworking days",
+        "zh": "新年假期：12月31日至1月3日"
+      },
+      "note": {
+        "uz": "PF-286, 1-band «b»: 2-yanvar olti kunlik iş haftasida qöşimça dam oliş kuni. Odatdagi beş va olti kunlik jadvallarda 2026-yil 31-dekabr — 2027-yil 3-yanvar dam, 4-yanvar iş kuni. Asos: PF-257 va Mehnat kodeksi 208-modda. Maxsus smenalar farq qilişi mumkin. Bu hisobot yoki tölov muddati emas; soliq muddatini alohida tekşiring.",
+        "ru": "Пункт 1(б) Указа PF-286: 2 января — дополнительный выходной при шестидневке. При обычной пяти- и шестидневной неделе отдых с 31 декабря 2026 года по 3 января 2027 года, рабочий день — 4 января. Основания: PF-257 и ст. 208 ТК. Особые графики могут отличаться. Это не срок отчётности или уплаты; проверяйте налоговые сроки отдельно.",
+        "en": "Decree PF-286, paragraph 1(b), makes 2 January an additional day off for six-day working weeks. Under ordinary five- and six-day schedules, 31 December 2026 through 3 January 2027 are nonworking days; work resumes on 4 January. Basis: PF-257 and Labour Code Article 208. Special shift schedules may differ. This is not a filing or payment deadline; verify tax deadlines separately.",
+        "zh": "根据PF-286号总统令第1(b)款，1月2日为六天工作制的额外休息日。普通五天及六天工作制自2026年12月31日至2027年1月3日休息，1月4日恢复工作。依据还包括PF-257号令及《劳动法典》第208条。特殊轮班安排可能不同。这不是申报或缴款截止日；请另行核对税务期限。"
+      },
+      "type": "boshqa",
+      "id": "new-year-days-off-2027-01-02"
     }
   ]
 }
