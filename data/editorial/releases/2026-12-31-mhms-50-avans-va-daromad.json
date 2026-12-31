@@ -1,0 +1,161 @@
+{
+  "id": "2026-12-31-mhms-50-avans-va-daromad",
+  "date": "2026-12-31",
+  "image": "/assets/img/news/2026-12-31-mhms-50-avans-va-daromad.jpg",
+  "topics": ["accounting", "briefing"],
+  "sources": [
+    {
+      "url": "https://lex.uz/uz/docs/8685212",
+      "publishedOn": "2026-12-25",
+      "effectiveOn": "2028-01-01",
+      "label": {
+        "uz": "50-son MHMS, 4001-son röyxat raqami; 55–57, 60–61, 69 va 80–81-bandlar",
+        "ru": "НСФО № 50, регистрационный № 4001; пункты 55–57, 60–61, 69 и 80–81",
+        "en": "National financial reporting standard No. 50, registration No. 4001; paragraphs 55–57, 60–61, 69 and 80–81",
+        "zh": "第50号国家财务报告准则，登记号4001；第55–57、60–61、69及80–81段"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "50-son MHMS: 120 mln söm avansning qancha qismi daromad?",
+      "category": "Ekspert maqolasi",
+      "excerpt": "Xaridorlar bilan şartnomalardan tuşum va xarajatlar hisobi böyiça 50-son MHMS eʼlon qilindi. U 2028-yil 1-yanvardan amal qiladi. Oldindan tölangan pul bilan amalda bajarilgan xizmatni ajratişga hozirdan tayyorlaning.",
+      "blocks": [
+        {
+          "heading": "Yangi standart qaçon va kimga tatbiq etiladi?",
+          "paragraphs": [
+            "Iqtisodiyot va moliya vazirining 412-son buyruği bilan tasdiqlangan 50-son MHMS 24-dekabrda 4001-son bilan röyxatdan ötkazildi va 25-dekabrda eʼlon qilindi. Buyruq 2028-yil 1-yanvardan kuçga kiradi; şu sanadan 2-son BHMS (asosiy xöjalik faoliyatidan daromadlar) va 17-son BHMS (kapital quriliş pudrat şartnomalari) bekor böladi.",
+            "Standart Özbekistonda faoliyat yuritayotgan yuridik şaxslarga, jamoat ahamiyatiga ega va budjet taşkilotlari mustasno, tatbiq etiladi. Bu 2026–2027-yillar hisobotini aynan şu standart asosida qayta tuziş talabi emas."
+          ]
+        },
+        {
+          "heading": "Daromad qaçon tan olinadi?",
+          "paragraphs": [
+            "55 va 57-bandlar asosida korxona vaʼda qilingan tovar yoki xizmatni xaridorga muayyan vaqtda yoki davr mobaynida ötkazişini aniqlaydi. Masalan, mijoz xizmat körsatilayotgan davrning özidayoq undan iqtisodiy naf olsa va foydalanib borsa, xizmat davr mobaynida bajarilişi mumkin. 57-banddagi boshqa mezonlar ham ayrim buyurtmalarga tegişli.",
+            "Agar davr mobaynida bajariliş mezonlari bajarilmasa, 60–61-bandlar böyiça daromad nazorat xaridorga ötgan vaqtda tan olinadi. Tölov sanasi yoki hisobvaraq-faktura sanasining özi hamma holatda bu sanani belgilamaydi."
+          ]
+        },
+        {
+          "heading": "Şartli misol: 12 oylik xizmat",
+          "paragraphs": [
+            "2028-yil yanvarida mijoz 12 oy davomida binoga muntazam texnik xizmat körsatiş uçun 120 mln söm oldindan töladi. Misolda xizmat xaridorga bir maromda körsatiladi, har oy teng qiymatga ega; QQS, moliyalaştiriş, chegirma, qaytaruv va boshqa tuzatişlar hisobga olinmagan.",
+            "Pul kelganda: 120 mln söm pul mablaği va 120 mln söm şartnoma böyiça majburiyat. Uch oy töliq xizmat körsatilganda: 120 ÷ 12 × 3 = 30 mln söm jami tan olingan daromad, 90 mln söm bajarilmagan xizmatlar böyiça majburiyat. Pul harakati bundan boshqa sanada bölgan: 120 mln söm yanvarda kelgan. Bu 30 mln söm sof foyda ham, avtomatik soliq bazasi ham emas.",
+            "69-bandda bir maromda ötkaziladigan xizmatlar uçun ötgan vaqt asosida bajariliş darajasini baholaş mumkinligi, 80–81-bandlarda esa oldindan olingan haqni xizmat bajarilgunga qadar majburiyat sifatida aks ettiriş belgilangan. Xizmat bir maromda bölmasa, dalillar bilan asoslangan tegişli usulni tanlaş kerak."
+          ]
+        },
+        {
+          "heading": "2027-yilda nimalarni tayyorlaş kerak?",
+          "paragraphs": [
+            "Şartnomalar böyiça narx, avans, amalda bajarilgan xizmat yoki topshirilgan tovar, qabul qiliş hujjati, bajarilmagan qism va bekor qiliş şartlarini alohida röyxatga oling. Yil oxirida bank köçirmasi, avanslar qoldiği va bajariliş dalillarini soliştiring. Şartnomaga mos hisob usulini ishlab çiqing, lekin yangi standartning amal qiliş sanasidan oldin asossiz qayta provodka qilmang."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "НСФО № 50: какая часть аванса в 120 млн сумов является выручкой?",
+      "category": "Экспертная статья",
+      "excerpt": "Опубликован НСФО № 50 об учёте выручки и затрат по договорам с покупателями. Он действует с 1 января 2028 года. Уже сейчас полезно разделить полученные авансы и фактически оказанные услуги.",
+      "blocks": [
+        {
+          "heading": "Когда и для кого действует стандарт?",
+          "paragraphs": [
+            "НСФО № 50, утверждённый приказом министра экономики и финансов № 412, зарегистрирован 24 декабря под № 4001 и опубликован 25 декабря. Приказ вступает в силу 1 января 2028 года; с этой даты утрачивают силу НСБУ № 2 о доходах от основной деятельности и НСБУ № 17 о договорах подряда на капитальное строительство.",
+            "Стандарт применяется к юридическим лицам, действующим в Узбекистане, за исключением организаций общественного интереса и бюджетных организаций. Это не требование переделать отчётность за 2026–2027 годы именно по этому стандарту."
+          ]
+        },
+        {
+          "heading": "Когда признаётся выручка?",
+          "paragraphs": [
+            "В соответствии с пунктами 55 и 57 организация определяет, передаёт ли она обещанный товар или услугу покупателю в определённый момент или на протяжении периода. Например, когда клиент получает и потребляет экономические выгоды по мере оказания услуги, обязательство может выполняться в течение периода. Другие критерии пункта 57 также применимы к отдельным заказам.",
+            "Если критерии исполнения в течение периода не соблюдаются, по пунктам 60–61 выручка признаётся в момент перехода контроля к покупателю. Дата платежа или выставления счёта-фактуры сама по себе не во всех случаях определяет этот момент."
+          ]
+        },
+        {
+          "heading": "Условный пример: обслуживание в течение 12 месяцев",
+          "paragraphs": [
+            "В январе 2028 года клиент авансом заплатил 120 млн сумов за регулярное техническое обслуживание здания в течение 12 месяцев. Допустим, услуги оказываются равномерно и имеют одинаковую ценность каждый месяц. НДС, финансирование, скидки, возвраты и другие корректировки не учитываются.",
+            "При получении аванса: денежные средства 120 млн сумов и обязательство по договору 120 млн. После трёх полных месяцев оказания услуг: 120 ÷ 12 × 3 = 30 млн сумов накопленной признанной выручки; 90 млн — обязательство по ещё не оказанным услугам. Движение денег произошло иначе: все 120 млн поступили в январе. 30 млн — не чистая прибыль и не автоматически налоговая база.",
+            "Пункт 69 допускает оценку степени выполнения по истекшему времени при равномерной передаче услуг. Пункты 80–81 предусматривают отражение полученного аванса как обязательства до исполнения. При неравномерном оказании нужно выбрать обоснованный доказательствами подходящий метод."
+          ]
+        },
+        {
+          "heading": "Что подготовить в 2027 году?",
+          "paragraphs": [
+            "Ведите реестр по договорам: цена, аванс, фактическое оказание услуг или передача товара, документы приёмки, неисполненная часть и условия расторжения. На конец года сверяйте выписки, остатки авансов и доказательства исполнения. Подготовьте метод учёта для договоров, не проводя необоснованных исправлений до вступления стандарта в силу."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Standard No. 50: how much of a UZS 120 million advance is revenue?",
+      "category": "Expert article",
+      "excerpt": "Uzbekistan has published national financial reporting standard No. 50 on revenue and costs from customer contracts. It takes effect on 1 January 2028. Start separating advances received from services actually performed.",
+      "blocks": [
+        {
+          "heading": "When does the standard apply, and to whom?",
+          "paragraphs": [
+            "National financial reporting standard No. 50 was adopted by Ministry of Economy and Finance Order No. 412, registered on 24 December as No. 4001 and published on 25 December. The order takes effect on 1 January 2028, when National Accounting Standard No. 2 on operating revenue and No. 17 on capital construction contracts are repealed.",
+            "It applies to legal entities operating in Uzbekistan, excluding public-interest entities and budget organisations. It is not a requirement to restate 2026–2027 reports under this particular standard."
+          ]
+        },
+        {
+          "heading": "When is revenue recognised?",
+          "paragraphs": [
+            "Under paragraphs 55 and 57, an entity determines whether it transfers promised goods or services to the customer at a point in time or over a period. For example, if the customer receives and consumes economic benefits as a service is supplied, the obligation may be fulfilled over time. The other criteria in paragraph 57 can apply to particular arrangements.",
+            "If the over-time criteria are not met, paragraphs 60–61 require recognition when control passes to the customer. The payment or invoice date alone does not always determine that point."
+          ]
+        },
+        {
+          "heading": "Illustrative example: a 12-month service",
+          "paragraphs": [
+            "In January 2028 a customer prepays UZS 120 million for regular building maintenance over 12 months. Assume services are transferred evenly and provide equal value each month. The example excludes VAT, financing, discounts, refunds and other adjustments.",
+            "On receipt: UZS 120 million cash and UZS 120 million contract liability. After three full months of service: 120 ÷ 12 × 3 = UZS 30 million cumulative recognised revenue and UZS 90 million liability for remaining services. Cash moved differently: the full UZS 120 million arrived in January. The UZS 30 million is neither net profit nor automatically the tax base.",
+            "Paragraph 69 permits elapsed time as a progress measure when services are transferred evenly; paragraphs 80–81 address the liability for payment received before performance. If service transfer is uneven, choose an appropriate method supported by evidence."
+          ]
+        },
+        {
+          "heading": "What to prepare in 2027",
+          "paragraphs": [
+            "Maintain a contract register recording price, advance payments, services performed or goods transferred, acceptance records, outstanding obligations and cancellation terms. Reconcile bank statements, advance balances and performance evidence at year-end. Prepare an appropriate contract accounting method, without unsupported posting changes before the standard takes effect."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "第50号准则：1.2亿苏姆预收款中有多少属于收入？",
+      "category": "专家文章",
+      "excerpt": "乌兹别克斯坦已公布关于客户合同收入与成本核算的第50号国家财务报告准则，将于2028年1月1日起施行。企业可提前区分预收款与实际履行的服务。",
+      "blocks": [
+        {
+          "heading": "何时生效，适用于哪些主体？",
+          "paragraphs": [
+            "经济和财政部长第412号命令批准第50号国家财务报告准则，12月24日以4001号登记，12月25日公布。该命令自2028年1月1日起生效；届时原第2号《主要经营活动收入》和第17号《基本建设承包合同》国家会计准则废止。",
+            "该准则适用于在乌兹别克斯坦经营的法人，但公共利益组织和预算单位除外。这并不等于要求按照该项准则重新编制2026至2027年度报告。"
+          ]
+        },
+        {
+          "heading": "何时确认收入？",
+          "paragraphs": [
+            "根据第55及57段，企业须判断承诺的商品或服务是在某一时点转移，还是在一段时间内转移。例如，客户在服务提供过程中同时取得并消耗经济利益时，履约义务可能是在一段时间内履行的。第57段的其他条件也适用于特定合同。",
+            "如果不满足在一段时间内履约的条件，则按第60至61段在客户取得控制权时确认收入。付款日或开票日本身并非在所有情况下都决定收入确认时点。"
+          ]
+        },
+        {
+          "heading": "假设案例：12个月的维护服务",
+          "paragraphs": [
+            "2028年1月，客户预付1.2亿苏姆，购买为期12个月的建筑设施定期维护服务。假设服务均匀提供，每个月的价值相同。本例不考虑增值税、融资、折扣、退款及其他调整。",
+            "收到预付款时：现金增加1.2亿苏姆，合同负债为1.2亿苏姆。完成整三个月的服务后：1.2亿 ÷ 12 × 3 = 3000万苏姆累计确认收入，尚未提供服务的合同负债为9000万苏姆。现金的发生时间不同，全部1.2亿苏姆已于1月收到。3000万苏姆并非净利润，也不会自动成为计税依据。",
+            "第69段允许在服务均匀转移时按已过时间计量履约进度；第80至81段规定履约前收取的款项应作为合同负债列报。如果服务并非均匀提供，应选择有证据支持的适当计量方法。"
+          ]
+        },
+        {
+          "heading": "2027年可以提前准备什么？",
+          "paragraphs": [
+            "建立合同台账，记录价格、预收款、已履行服务或已交付商品、验收凭证、尚未履行部分以及解约条款。年末核对银行流水、预收款余额和履约证据。提前准备符合合同的核算方法，但不应在准则生效前进行无依据的账务调整。"
+          ]
+        }
+      ]
+    }
+  }
+}
