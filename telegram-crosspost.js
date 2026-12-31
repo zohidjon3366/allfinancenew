@@ -17,7 +17,17 @@ const CARD_INSTAGRAM_MEDIA = new Set(["https://static.metricool.com/planner/2026
 const CARD_SHA256 = '48153ce240dcbf5fb1cd986bbcfc3d1dae7c606cf6188e8d624c5826c8a311af';
 const CARD_CAPTION = "🇺🇿 8-dekabr, O‘zbekiston Respublikasi Konstitutsiyasi kuni muborak bo‘lsin!\n\nYurtimizga tinchlik, oilalaringizga farovonlik va ishlaringizga rivoj tilaymiz.\n\nHurmat bilan, ALL FINANCE jamoasi.";
 
+// Owner explicitly authorized the New Year card for Telegram on Dec 31.
+const NEW_YEAR_START = Date.parse('2026-12-31T04:15:00Z');
+const NEW_YEAR_END = Date.parse('2026-12-31T08:00:00Z');
+const NEW_YEAR_RECEIPT = 'holiday.new-year-2027';
+const NEW_YEAR_PHOTO = 'new-year-2027.jpg';
+const NEW_YEAR_SHA256 = '0b0236dcfc030d88eb7d0d42f57b3e2a94d925d1ea2f3c9ada483f8127a05a75';
+const NEW_YEAR_CAPTION = "🎄 2027-yil muborak!\n\nYangi yil xonadoningizga tinchlik va farovonlik, ishlaringizga baraka hamda ulkan muvaffaqiyatlar olib kelsin!\n\nHurmat bilan, ALL FINANCE jamoasi.";
+
 function scheduledCard(now = Date.now()) {
+  if (now >= NEW_YEAR_START && now < NEW_YEAR_END)
+    return {id:NEW_YEAR_RECEIPT, method:'sendPhoto', payload:{chat_id:CHANNEL,caption:NEW_YEAR_CAPTION}};
   if (now < CARD_TIME || now >= CARD_TIME + 10 * 60 * 1000) return null;
   return {id:CARD_RECEIPT, method:'sendPhoto', payload:{chat_id:CHANNEL,caption:CARD_CAPTION}};
 }
@@ -27,8 +37,9 @@ async function sendScheduledCard({dir,api,log,verifiedChat}) {
   if (!job) return;
   try { await fs.access(path.join(dir,job.id+'.json')); return; }
   catch (err) { if (err.code !== 'ENOENT') throw err; }
-  const photoBytes = await fs.readFile(path.join(__dirname,'assets','social',CARD_PHOTO));
-  if (createHash('sha256').update(photoBytes).digest('hex') !== CARD_SHA256)
+  const newYear = job.id === NEW_YEAR_RECEIPT;
+  const photoBytes = await fs.readFile(path.join(__dirname,'assets','social',newYear ? NEW_YEAR_PHOTO : CARD_PHOTO));
+  if (createHash('sha256').update(photoBytes).digest('hex') !== (newYear ? NEW_YEAR_SHA256 : CARD_SHA256))
     throw new Error('holiday_photo_mismatch');
   await deliver({job:{...job,photoBytes},dir,api,verifiedChat,log});
 }
