@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "entries": [
     {
       "date": "2026-08-05",
@@ -1962,6 +1962,24 @@
       },
       "type": "boshqa",
       "id": "new-year-days-off-2027-01-02"
+    },
+    {
+      "date": "2027-01-05",
+      "source": "https://lex.uz/uz/docs/-5115911",
+      "title": {
+        "uz": "Mol-mulk va yer soliği: qöşimça maʼlumotlarni kiritish",
+        "ru": "Налог на имущество и земельный налог: внесение дополнительных данных",
+        "en": "Property and land tax: enter supplementary data",
+        "zh": "财产税和土地税：补充信息录入"
+      },
+      "note": {
+        "uz": "5-yanvargaça tegishli yuridik şaxslar soliq kabinetida hududlarni körsatgan holda 2027-yilgi mol-mulk soliği böyicha bönak maʼlumotnomasi va qişloq xöjaligiga möljallanmagan yerlar böyicha hisobotni şakllantiriş uçun zarur qöşimça maʼlumotlarni kiritadi. Bu tayyor hisobotni topşiriş yoki soliq tölaş muddati emas. Asos: 736-son qaror, nizomning 4 va 15(a)-bandlari.",
+        "ru": "До 5 января включительно соответствующие юридические лица вносят необходимые дополнительные данные с указанием регионов через личный кабинет налогоплательщика для формирования справки об авансовых платежах по налогу на имущество и отчётности по земельному налогу за 2027 год по землям несельскохозяйственного назначения. Это не срок сдачи готового отчёта или уплаты налога. Основание: пункты 4 и 15(а) Положения к постановлению № 736.",
+        "en": "By 5 January, applicable legal entities enter the necessary supplementary data, identifying the relevant regions, in their taxpayer account for the 2027 property tax advance-payment certificate and the non-agricultural land tax return. This is not the deadline to file the completed return or pay tax. Basis: paragraphs 4 and 15(a) of the Regulation under Resolution No. 736.",
+        "zh": "适用的法人应在1月5日（含当日）前通过纳税人账户录入所需补充信息并注明相关地区，以便生成2027年财产税预缴税款证明及非农业用地土地税申报表。本日期并非提交已完成申报表或缴税的截止日。依据：第736号决议所附条例第4条及第15条(a)项。"
+      },
+      "type": "boshqa",
+      "id": "property-land-proactive-inputs-2027-01-05"
     }
   ]
 }
