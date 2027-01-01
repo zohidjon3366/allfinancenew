@@ -1,0 +1,168 @@
+{
+  "id": "2027-01-01-qqs-avtomatik-qoplash",
+  "date": "2027-01-01",
+  "image": "/assets/img/news/2027-01-01-qqs-avtomatik-qoplash.jpg",
+  "topics": ["tax", "finance"],
+  "sources": [
+    {
+      "url": "https://lex.uz/pdffile/-8707780#page=6",
+      "publishedOn": "2026-12-30",
+      "appliesOn": "2027-01-01",
+      "label": {
+        "uz": "ÖRQ-1216-son Qonun, 2-modda 15-band (6–7-betlar), 6-modda (38-bet)",
+        "ru": "Закон O‘RQ-1216, пункт 15 статьи 2 (стр. 6–7), статья 6 (стр. 38)",
+        "en": "Law O‘RQ-1216, Article 2(15) (pp. 6–7), Article 6 (p. 38)",
+        "zh": "O‘RQ-1216号法律第2条第15项（第6–7页）、第6条（第38页）"
+      }
+    },
+    {
+      "url": "https://lex.uz/uz/docs/-8283656",
+      "publishedOn": "2026-06-23",
+      "appliesOn": "2026-09-01",
+      "label": {
+        "uz": "PF-115, 3-band «b» (ii): bazaviy hisoblaş miqdori",
+        "ru": "Указ PF-115, пункт 3(b)(ii): базовая расчётная величина",
+        "en": "Decree PF-115, paragraph 3(b)(ii): base calculation value",
+        "zh": "PF-115号总统令第3款(b)(ii)项：基础计算金额"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "QQS salbiy farqi: 1-yanvardan 7 kunlik avtomatik qoplaş tartibi",
+      "category": "Soliq yangiliklari",
+      "excerpt": "ÖRQ-1216 bilan QQS salbiy farqini avtomatik qoplaşning ikki yangi asosi belgilandi: soliq davridagi salbiy farq 25 BHMgaça bölişi yoki QQS hisoboti va elektron hisobvaraq-fakturalarning xavf darajasi past bölişi.",
+      "blocks": [
+        {
+          "heading": "Loyiha qonunga aylandi",
+          "paragraphs": [
+            "29-dekabrda imzolangan ÖRQ-1216-son Qonun 30-dekabrda rasmiy eʼlon qilindi. Uning 2-moddasi 15-bandi Soliq kodeksining 274-moddasini özgartirdi; 6-moddaga muvofiq bu qoidalar 2027-yil 1-yanvardan amal qiladi. 10-dekabrdagi budjet loyihasi haqidagi maqolamizda mazkur taklif hali amaldagi norma emasligi aytilgan edi."
+          ]
+        },
+        {
+          "heading": "Ikki mustaqil asos",
+          "paragraphs": [
+            "274-moddaning törtinçi qismiga qöşilgan 10-band soliq davridagi salbiy QQS farqi 25 BHMdan oşmagan soliq tölovçilariga tegishli. 11-band esa QQS hisoboti HAMDA elektron hisobvaraq-fakturalar xavf darajasi past bölgan soliq tölovçilarini qamrab oladi.",
+            "Bu ikki asosdan biri yetarli: 25 BHMdan katta farq past xavfli toifa doirasida avtomatik ravishda rad etiladi degani emas. Yangi beşinçi qismga köra, mazkur toifalarda qaytariş uçun hisobotda körsatilgan summa alohida arizasiz yetti kun içida avtomatik qoplanadi; qoplaşning asoslanganligi böyiça kameral soliq tekşiruvi ötkazilmaydi. Bu boshqa soliq nazoratining umumiy bekor qilinişi emas."
+          ]
+        },
+        {
+          "heading": "Şartli misol: 9 mln söm salbiy farq",
+          "paragraphs": [
+            "Soliq davrida hisobga olişga haqli kiruvchi QQS 24 mln söm, realizatsiya böyiça hisoblangan QQS 15 mln söm deb olaylik. Salbiy farq: 24 − 15 = 9 mln söm.",
+            "PF-115 ga muvofiq BHM 440 000 söm bölgan holatda 25 BHM = 11 mln söm. Misoldagi 9 mln söm bu çegaradan oşmaydi. Biroq hisobotdagi salbiy farq bank hisobiga pul kelganini anglatmaydi: haqiqiy qaytim yoki hisobga oliş tegishli hujjatlar bilan tasdiqlanadi."
+          ]
+        },
+        {
+          "heading": "Buxgalter uchun amaliy nazorat",
+          "paragraphs": [
+            "Kirim va çiqim EHFlarini QQS hisoboti bilan soliştiring, hisobga oliş huquqini va qaytariş uçun körsatilgan summani tekşiring. Soliq kabinetidagi qaytariş holatini bank köçirmasi hamda shaxsiy kartochka bilan soliştiring.",
+            "Alohida arizaning talab etilmasligi QQS hisobotini taqdim etiş kerak emasligini anglatmaydi. Yetti kunning aynan qaysi hodisadan boşlab hisoblanishi, ötgan davr qoldiqlarining yangi tartibga mosligi va amaldagi kabinet jarayonini tegishli rasmiy tartib asosida aniqlang. Hali tasdiqlanmagan pulni kafolatlangan tuşum sifatida rejalashtirmang."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "Отрицательный НДС: с 1 января действует автоматическое возмещение за 7 дней",
+      "category": "Налоговые новости",
+      "excerpt": "Закон O‘RQ-1216 установил два новых основания автоматического возмещения НДС: отрицательная разница за налоговый период не более 25 БРВ либо низкая степень риска отчётности по НДС и электронных счетов-фактур.",
+      "blocks": [
+        {
+          "heading": "От проекта к закону",
+          "paragraphs": [
+            "Закон O‘RQ-1216 подписан 29 декабря и официально опубликован 30 декабря. Пункт 15 статьи 2 изменил статью 274 Налогового кодекса; согласно статье 6 эти положения действуют с 1 января 2027 года. В нашей публикации о проекте бюджета от 10 декабря мера ещё описывалась как предложение."
+          ]
+        },
+        {
+          "heading": "Два самостоятельных основания",
+          "paragraphs": [
+            "Новый пункт 10 части 4 статьи 274 охватывает налогоплательщиков с отрицательной разницей НДС за налоговый период не более 25 БРВ. Пункт 11 охватывает налогоплательщиков с низкой степенью риска как отчётности по НДС, так и электронных счетов-фактур.",
+            "Достаточно одного из этих оснований: превышение 25 БРВ само по себе не исключает применение основания низкого риска. По новой части 5 сумма, указанная к возврату в налоговой отчётности, для этих категорий возмещается автоматически в течение семи дней без отдельного заявления; камеральная проверка обоснованности возмещения не проводится. Это не отмена всех иных форм налогового контроля."
+          ]
+        },
+        {
+          "heading": "Условный пример: отрицательная разница 9 млн сумов",
+          "paragraphs": [
+            "Допустим, за налоговый период входной НДС, который правомерно принимается к зачёту, составил 24 млн сумов, а начисленный по реализации НДС — 15 млн сумов. Отрицательная разница: 24 − 15 = 9 млн сумов.",
+            "При БРВ 440 000 сумов по Указу PF-115 порог 25 БРВ равен 11 млн сумов. В примере 9 млн не превышают порог. Но отрицательная разница в отчёте не означает поступления денег на банковский счёт: фактический возврат или зачёт подтверждают соответствующими документами."
+          ]
+        },
+        {
+          "heading": "Практическая проверка для бухгалтера",
+          "paragraphs": [
+            "Сверьте входящие и исходящие ЭСФ с отчётностью по НДС, проверьте право на зачёт и сумму, указанную к возврату. Сопоставьте статус возмещения в налоговом кабинете с выпиской банка и лицевой карточкой.",
+            "Отсутствие отдельного заявления не отменяет подачу отчётности по НДС. Точный момент начала семидневного срока, применимость к остаткам прошлых периодов и действующую процедуру кабинета следует уточнять по официальному порядку. Не планируйте ещё не подтверждённое поступление как гарантированное."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Negative VAT balance: the seven-day automatic refund rule takes effect",
+      "category": "Tax news",
+      "excerpt": "Law O‘RQ-1216 adds two independent automatic VAT refund routes: a negative balance for the tax period of no more than 25 base calculation values, or low risk for both the VAT return and electronic invoices.",
+      "blocks": [
+        {
+          "heading": "From proposal to enacted law",
+          "paragraphs": [
+            "Signed on 29 December and officially published on 30 December, Law O‘RQ-1216 amends Tax Code Article 274 through Article 2(15). Under Article 6 these provisions take effect on 1 January 2027. Our 10 December budget draft article described this measure as a proposal, not an operative rule."
+          ]
+        },
+        {
+          "heading": "Two independent eligibility routes",
+          "paragraphs": [
+            "New point 10 of Article 274(4) covers taxpayers whose negative VAT balance for the tax period does not exceed 25 base calculation values (BHM). Point 11 covers taxpayers with low risk for both their VAT return and electronic invoices.",
+            "Either route can apply: exceeding 25 BHM does not by itself rule out the low-risk route. Under the revised paragraph 5, amounts indicated for refund in the tax return for these categories are refunded automatically within seven days without a separate application or a desk audit of the justification for the refund. This does not abolish other tax controls."
+          ]
+        },
+        {
+          "heading": "Illustration: a UZS 9 million negative balance",
+          "paragraphs": [
+            "Assume eligible creditable input VAT for a tax period is UZS 24 million, while output VAT is UZS 15 million. The negative difference is 24 − 15 = UZS 9 million.",
+            "At the BHM of UZS 440,000 established by Decree PF-115, 25 BHM equals UZS 11 million. The example balance is below this threshold. A negative balance on a return is not proof of cash received; actual refund or offset requires supporting records."
+          ]
+        },
+        {
+          "heading": "Practical accounting checks",
+          "paragraphs": [
+            "Reconcile purchase and sales electronic invoices with the VAT return; check the right to credit input VAT and the amount indicated for refund. Compare refund status in the taxpayer account with the bank statement and tax account records.",
+            "Waiving a separate application does not waive VAT return filing. Confirm the precise event starting the seven-day period, treatment of prior-period balances, and the current taxpayer-account process under the applicable official procedures. Do not budget unconfirmed funds as guaranteed receipts."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "增值税负差额：1月1日起实行七日自动退税新规",
+      "category": "税务新闻",
+      "excerpt": "O‘RQ-1216号法律新增两项独立的增值税自动退税依据：纳税期间负差额不超过25个基础计算金额，或者增值税申报表与电子发票均为低风险。",
+      "blocks": [
+        {
+          "heading": "从草案到正式法律",
+          "paragraphs": [
+            "O‘RQ-1216号法律于12月29日签署、12月30日正式公布。该法第2条第15项修改税法典第274条；根据第6条，有关规定自2027年1月1日起施行。我们12月10日关于预算草案的文章曾说明该措施当时仍是一项建议。"
+          ]
+        },
+        {
+          "heading": "两项独立适用依据",
+          "paragraphs": [
+            "税法典第274条第4款新增第10项，适用于纳税期间增值税负差额不超过25个基础计算金额（BHM）的纳税人。第11项则适用于增值税申报表和电子发票二者均属低风险的纳税人。",
+            "符合其中一项依据即可考虑适用：超过25个BHM并不当然排除低风险渠道。根据修订后的第5款，上述类别纳税人申报表中列明的应退税金额在七日内自动退还，无需单独申请，也不进行针对退税依据的案头税务检查。这并不意味着取消其他税务监管。"
+          ]
+        },
+        {
+          "heading": "假设示例：900万苏姆负差额",
+          "paragraphs": [
+            "假设某纳税期间符合抵扣条件的进项增值税为2,400万苏姆，销项增值税为1,500万苏姆。负差额为2,400 − 1,500 = 900万苏姆。",
+            "按PF-115号总统令规定的440,000苏姆BHM计算，25个BHM为1,100万苏姆。示例中的900万苏姆未超过该门槛。但申报表上的负差额并非银行账户已经收到退款的证明；实际退税或抵扣应由相应凭证确认。"
+          ]
+        },
+        {
+          "heading": "会计实务检查",
+          "paragraphs": [
+            "将进项和销项电子发票与增值税申报表核对，确认抵扣资格及申报应退金额；将纳税人账户中的退款状态与银行流水及税务账户记录核对。",
+            "无需单独申请不等于无需提交增值税申报表。七日期限的具体起算事件、以前期间余额的适用性及纳税人账户的实际流程，仍须根据适用的官方程序核实。不要把尚未确认的退款作为有保证的现金流入安排。"
+          ]
+        }
+      ]
+    }
+  }
+}
