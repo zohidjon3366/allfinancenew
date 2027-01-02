@@ -1,0 +1,162 @@
+{
+  "id": "2027-01-02-uzoq-muddatli-kontrakt-daromadi",
+  "date": "2027-01-02",
+  "image": "/assets/img/news/2027-01-02-uzoq-muddatli-kontrakt-daromadi.jpg",
+  "topics": [
+    "tax",
+    "accounting"
+  ],
+  "sources": [
+    {
+      "url": "https://lex.uz/pdffile/-8707780#page=18",
+      "publishedOn": "2026-12-30",
+      "appliesOn": "2027-01-01",
+      "label": {
+        "uz": "ÖRQ-1216-son Qonun, 2-modda 24-band (18-bet), 6-modda (38-bet)",
+        "ru": "Закон O‘RQ-1216, пункт 24 статьи 2 (стр. 18), статья 6 (стр. 38)",
+        "en": "Law O‘RQ-1216, Article 2(24) (p. 18) and Article 6 (p. 38)",
+        "zh": "O‘RQ-1216号法律第2条第24项（第18页）、第6条（第38页）"
+      }
+    },
+    {
+      "url": "https://lex.uz/uz/docs/-4674902?ONDATE=19.07.2026+00",
+      "publishedOn": "2019-12-31",
+      "label": {
+        "uz": "Soliq kodeksi, 303-moddaning 2026-yildagi tahriri",
+        "ru": "Налоговый кодекс, статья 303 в редакции 2026 года",
+        "en": "Tax Code Article 303, 2026 wording",
+        "zh": "税法典第303条2026年版本"
+      }
+    }
+  ],
+  "translations": {
+    "uz": {
+      "title": "Uzoq muddatli kontrakt: 600 mln sömdan nega 360 mln söm joriy davr daromadi?",
+      "category": "Soliq yangiliklari",
+      "excerpt": "1-yanvardan Soliq kodeksining 303-moddasida uzoq muddatli kontrakt böyiça daromadni hisoblaş formulasi aniqroq belgilandi. Daromadni ikki davrda takror hisoblamaslik muhim.",
+      "blocks": [
+        {
+          "heading": "1-yanvardan nima özgardi?",
+          "paragraphs": [
+            "29-dekabrda imzolangan va 30-dekabrda eʼlon qilingan ÖRQ-1216-son Qonunning 2-moddasi 24-bandi Soliq kodeksining 303-moddasi ikkinçi qismini hamda uçinçi qismining birinçi jumlasini yangiladi. 6-moddaga köra, mazkur tahrir 2027-yil 1-yanvardan amal qiladi. Avval ham yiğilib borgan xarajatlar uluşi asosida hisoblaş va ilgari hisobga olingan daromadni çegiriş tartibi bor edi; hozir uluş va kontrakt narxi köpaytmasi aniq ifodalandi."
+          ]
+        },
+        {
+          "heading": "Qaysi kontraktlarga tegishli?",
+          "paragraphs": [
+            "Qoida bir soliq davridan ortiq davom etadigan uzoq texnologik siklli işlab çiqarişda, kontrakt şartlarida xizmatlarni bosqiçma-bosqiç topşiriş nazarda tutilmagan holatga tegishli. Har qanday quriliş yoki uzoq davom etadigan xizmatga uni avtomatik tatbiq etmang."
+          ]
+        },
+        {
+          "heading": "Şartli misol: ikki hisobot davri",
+          "paragraphs": [
+            "Kontrakt narxi 1 200 mln söm, uni bajariş böyiça jami kutilayotgan xarajat 900 mln söm deb faraz qilaylik. Birinçi hisobot davri oxirida kontrakt boşidan qilingan xarajat 180 mln söm: 180 ÷ 900 = 20%. Hisoblangan yiğma daromad: 1 200 × 20% = 240 mln söm.",
+            "Keyingi davr oxirida kontrakt boşidan jami xarajat 450 mln sömga yetdi: 450 ÷ 900 = 50%. Yiğma daromad 1 200 × 50% = 600 mln söm. Ilgari hisobga olingan 240 mln sömni çegiramiz: joriy davr daromadi 600 − 240 = 360 mln söm. Ikki davrda jami 600 mln söm, 840 mln emas."
+          ]
+        },
+        {
+          "heading": "Buxgalter va rahbar nimani tekşirsin?",
+          "paragraphs": [
+            "Kontrakt şartlarini, umumiy xarajat smetasini va uning asoslangan yangilanişlarini, kontrakt boşidan tasdiqlangan haqiqiy xarajatlarni hamda ilgari hisobga olingan daromadni alohida soliştiring. Misol foyda soliği maqsadidagi daromadni aniqlaşga oid; bu sof foyda, QQS summasi yoki bankka tuşgan pul emas. Moliyaviy hisob standartlari, xarajatlarning çegirilişi va haqiqiy soliq majburiyatini alohida tekşiring."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "title": "Долгосрочный контракт: почему из 600 млн сумов доход текущего периода составляет 360 млн?",
+      "category": "Налоговые новости",
+      "excerpt": "С 1 января статья 303 Налогового кодекса уточняет формулу дохода по долгосрочному контракту. Важно не учитывать доход дважды в разных периодах.",
+      "blocks": [
+        {
+          "heading": "Что изменилось с 1 января?",
+          "paragraphs": [
+            "Закон O‘RQ-1216, подписанный 29 декабря и опубликованный 30 декабря, пунктом 24 статьи 2 уточнил часть 2 и первое предложение части 3 статьи 303 Налогового кодекса. По статье 6 новая редакция действует с 1 января 2027 года. Расчёт по накопленной доле расходов и вычет ранее учтённого дохода существовали и прежде; теперь произведение доли на общую цену контракта указано прямо."
+          ]
+        },
+        {
+          "heading": "Для каких контрактов?",
+          "paragraphs": [
+            "Правило относится к производству с длительным технологическим циклом (более одного налогового периода), когда условия контракта не предусматривают поэтапную сдачу услуг. Не применяйте его автоматически к любому строительству или длительной услуге."
+          ]
+        },
+        {
+          "heading": "Условный пример: два отчётных периода",
+          "paragraphs": [
+            "Допустим, цена контракта — 1 200 млн сумов, общая ожидаемая сумма расходов на исполнение — 900 млн сумов. К концу первого отчётного периода расходы с начала контракта составили 180 млн: 180 ÷ 900 = 20%. Накопленный доход — 1 200 × 20% = 240 млн сумов.",
+            "К концу следующего периода расходы с начала контракта достигли 450 млн: 450 ÷ 900 = 50%. Накопленный доход — 1 200 × 50% = 600 млн сумов. Вычитаем ранее учтённые 240 млн: доход текущего периода — 600 − 240 = 360 млн сумов. Всего за два периода — 600 млн, а не 840 млн."
+          ]
+        },
+        {
+          "heading": "Что проверить бухгалтеру и руководителю?",
+          "paragraphs": [
+            "Сверьте условия договора, общую смету и её обоснованные изменения, документально подтверждённые фактические расходы с начала контракта и ранее учтённые доходы. Пример иллюстрирует определение дохода для налога на прибыль; это не чистая прибыль, не сумма НДС и не деньги, поступившие в банк. Стандарты финансового учёта, вычитаемость расходов и фактическое налоговое обязательство проверяются отдельно."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Long-term contracts: why UZS 360 million of UZS 600 million is current-period revenue",
+      "category": "Tax news",
+      "excerpt": "From 1 January, Tax Code Article 303 clarifies the revenue formula for long-term contracts. Avoid counting the same revenue twice across periods.",
+      "blocks": [
+        {
+          "heading": "What changed on 1 January?",
+          "paragraphs": [
+            "Law O‘RQ-1216, signed on 29 December and officially published on 30 December, amends Article 303(2) and the first sentence of Article 303(3) through Article 2(24). Article 6 makes the new wording effective on 1 January 2027. The cumulative cost ratio and deduction of previously recognised revenue already existed; the amendment explicitly states the multiplication of the ratio by the total contract price."
+          ]
+        },
+        {
+          "heading": "Which contracts are covered?",
+          "paragraphs": [
+            "The rule applies to production with a long technological cycle (more than one tax period) where the contract does not provide for phased handover of services. Do not automatically apply it to every construction project or long-duration service."
+          ]
+        },
+        {
+          "heading": "Illustration: two reporting periods",
+          "paragraphs": [
+            "Assume a contract price of UZS 1,200 million and total expected contract costs of UZS 900 million. At the end of the first reporting period, costs incurred since commencement are UZS 180 million: 180 ÷ 900 = 20%. Cumulative revenue is 1,200 × 20% = UZS 240 million.",
+            "At the end of the next reporting period, total costs since commencement reach UZS 450 million: 450 ÷ 900 = 50%. Cumulative revenue is 1,200 × 50% = UZS 600 million. Deduct the UZS 240 million previously recognised: current-period revenue is 600 − 240 = UZS 360 million. Total for both periods is UZS 600 million, not UZS 840 million."
+          ]
+        },
+        {
+          "heading": "Checks for accountants and managers",
+          "paragraphs": [
+            "Reconcile contract terms, the total cost estimate and supported revisions, documented actual contract costs since commencement, and revenue previously recognised. The illustration concerns revenue for profit tax purposes; it is not net profit, VAT, or a bank receipt. Financial reporting standards, deductibility of costs and actual tax liability require separate checks."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "长期合同：为什么6亿苏姆累计收入中本期收入仅为3.6亿？",
+      "category": "税务新闻",
+      "excerpt": "自1月1日起，税法典第303条进一步明确长期合同收入计算公式。关键是避免在不同期间重复确认同一笔收入。",
+      "blocks": [
+        {
+          "heading": "1月1日起有何变化？",
+          "paragraphs": [
+            "O‘RQ-1216号法律于12月29日签署、12月30日正式公布。该法第2条第24项修订税法典第303条第2款及第3款第一句。根据第6条，新表述自2027年1月1日起施行。此前已有按累计成本比例计算和扣除以前已确认收入的规则；此次修订明确了成本比例与合同总价相乘的计算方式。"
+          ]
+        },
+        {
+          "heading": "适用于哪些合同？",
+          "paragraphs": [
+            "该规则适用于技术生产周期超过一个纳税期间，且合同条款未约定分阶段交付服务的情形。不能自动将其用于所有建筑工程或长期服务。"
+          ]
+        },
+        {
+          "heading": "假设示例：两个报告期间",
+          "paragraphs": [
+            "假设合同总价为12亿苏姆，预计履约总成本为9亿苏姆。第一报告期末，自合同开始累计发生的成本为1.8亿苏姆：180 ÷ 900 = 20%。累计收入为1,200 × 20% = 2.4亿苏姆（计算单位为百万苏姆）。",
+            "下一报告期末，自合同开始累计成本达到4.5亿苏姆：450 ÷ 900 = 50%。累计收入为1,200 × 50% = 6亿苏姆。扣除此前已确认的2.4亿苏姆，本期收入为600 − 240 = 3.6亿苏姆。两个期间总收入为6亿苏姆，而非8.4亿苏姆。"
+          ]
+        },
+        {
+          "heading": "会计与管理人员应核对什么？",
+          "paragraphs": [
+            "核对合同条款、履约总成本预算及有依据的调整、自合同开始有凭证支持的实际成本和此前已确认的收入。本示例说明利润税目的下的收入计算，不是净利润、增值税税额或银行实际收款。财务报告准则、成本扣除资格和实际纳税义务应另行核实。"
+          ]
+        }
+      ]
+    }
+  }
+}
