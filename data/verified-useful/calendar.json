@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "entries": [
     {
       "date": "2026-08-05",
@@ -1946,6 +1946,24 @@
       "id": "tour-operator-vat-2027-01-01"
     },
     {
+      "date": "2027-01-01",
+      "source": "https://lex.uz/pdffile/-8707780#page=19",
+      "title": {
+        "uz": "Taʼsisçi: köçmas mulk ijarasida eng kam stavka istisnosi",
+        "ru": "Учредитель: исключение из минимальной ставки аренды недвижимости",
+        "en": "Founder real estate rental: minimum-rate exception",
+        "zh": "出资人出租不动产：最低租赁费率例外"
+      },
+      "note": {
+        "uz": "1-yanvardan jismoniy şaxs özi taʼsisçisi bölgan yuridik şaxsga köçmas mulkni ijaraga yoki tekin foydalanishga berganda JŞDS uçun mulkiy daromadni aniqlashda eng kam ijara stavkalari qöllanmaydi. Bu barcha soliqlardan ozod etiş emas. Soliq kodeksi 375(1)(3); ÖRQ-1216, 2-modda 29-band va 6-modda.",
+        "ru": "С 1 января при передаче физлицом недвижимости в аренду или безвозмездное пользование юридическому лицу, учредителем которого оно является, минимальные ставки аренды не учитываются при определении имущественного дохода для НДФЛ. Это не освобождение от всех налогов. НК: ст. 375 ч. 1 п. 3; Закон O‘RQ-1216, ст. 2 п. 29 и ст. 6.",
+        "en": "From 1 January, minimum rental rates are not applied when determining property income for personal income tax if an individual leases or grants free use of real estate to a legal entity of which that individual is a founder. This is not an exemption from all taxes. Tax Code Article 375(1)(3); Law O‘RQ-1216, Article 2(29) and Article 6.",
+        "zh": "自1月1日起，个人将不动产出租或无偿提供给其担任出资人的法人时，在确定个人所得税的财产性收入时不适用最低租赁费率。这并非免除所有税款。依据：《税法典》第375条第1款第3项；O‘RQ-1216号法律第2条第29项及第6条。"
+      },
+      "type": "tartib",
+      "id": "founder-rent-minimum-2027-01-01"
+    },
+    {
       "date": "2027-01-02",
       "source": "https://lex.uz/docs/8705385",
       "title": {
@@ -1980,6 +1998,132 @@
       },
       "type": "boshqa",
       "id": "property-land-proactive-inputs-2027-01-05"
+    },
+    {
+      "date": "2027-01-20",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Mol-mulk soliği: 2027-yil bönak maʼlumotnomasi",
+        "ru": "Налог на имущество: справка об авансовых платежах за 2027 год",
+        "en": "Property tax: 2027 advance-payment certificate",
+        "zh": "财产税：2027年预缴税款申报资料"
+      },
+      "note": {
+        "uz": "Tegişli yuridik şaxslar 2027-yilgi soliq summasi töğrisidagi bönak maʼlumotnomasini 20-yanvardan kechiktirmay taqdim etadi. Kabinetga joylaştirilgan proaktiv maʼlumotnomani 5 iş kuni içida, ammo muddatdan kechiktirmay tekşiring yoki tuzating. Yangi tashkil etilganlar va yil davomida majburiyati yuzaga kelganlar uçun alohida 30 kunlik qoida bor. Bu yillik hisobot emas. Soliq kodeksi 417(5); 736-son qaror ilovasi.",
+        "ru": "Соответствующие юридические лица представляют справку о сумме налога для авансовых платежей за 2027 год не позднее 20 января. Проверьте или скорректируйте проактивно сформированную справку в течение пяти рабочих дней после размещения в кабинете, но не позже её срока. Для вновь созданных лиц и возникших в течение года обязательств действует отдельный 30-дневный срок. Это не годовая декларация. НК: ст. 417 ч. 5; приложение к постановлению №736.",
+        "en": "Applicable legal entities submit the 2027 estimated property tax certificate by 20 January. Review or correct the proactively generated certificate within five working days of its placement in the account, but no later than its deadline. Separate 30-day rules apply to newly formed entities and obligations arising during the year. This is not the annual return. Tax Code Article 417(5); annex to Resolution No. 736.",
+        "zh": "适用法人应于1月20日（含）前提交2027年财产税预缴金额资料。系统主动生成的资料应在纳税人账户收到后五个工作日内核对或更正，且不得超过其截止日。新设法人及年内新产生的纳税义务另适用30日期限。这并非年度申报。依据：《税法典》第417条第5款及第736号决议所附流程。"
+      },
+      "type": "hisobot",
+      "id": "property-advance-certificate-2027-01-20"
+    },
+    {
+      "date": "2027-01-20",
+      "source": "https://lex.uz/pdffile/-8707780#page=23",
+      "title": {
+        "uz": "Yer soliği: qişloq xöjaligiga möljallanmagan yerlar hisoboti",
+        "ru": "Земельный налог: отчёт по несельскохозяйственным землям",
+        "en": "Non-agricultural land tax: 2027 return",
+        "zh": "非农业用地土地税：2027年申报"
+      },
+      "note": {
+        "uz": "Yuridik şaxslarning 2027-yilgi qişloq xöjaligiga möljallanmagan yerlar hisoboti yer joylaşgan hududdagi soliq organiga 20-yanvardan kechiktirmay taqdim etiladi. Kabinetdagi avtomatik hisobotni joylaştirilgandan söng 5 iş kuni içida, lekin muddatdan kechiktirmay tekşiring yoki tuzating; qabul holatini alohida tekşiring. Soliq kodeksi 431-moddaning yangi 2-qismi (ÖRQ-1216, 2-modda 42-band, 6-modda); 736-son qaror, 11-band.",
+        "ru": "Отчёт юридического лица за 2027 год по землям несельскохозяйственного назначения представляется по месту нахождения участка не позднее 20 января. Проверьте или исправьте автоматически сформированный отчёт в кабинете в течение пяти рабочих дней после размещения, но не позже срока подачи; отдельно проверьте статус приёма. НК: новая ч. 2 ст. 431 (Закон O‘RQ-1216, ст. 2 п. 42, ст. 6); п. 11 Положения к постановлению №736.",
+        "en": "Legal entities with taxable non-agricultural land file the 2027 return with the tax office for the land location by 20 January. Review or correct the automated return within five working days of its placement in the account, capped at the filing deadline; check acceptance separately. Tax Code Article 431, new part 2 (Law O‘RQ-1216, Article 2(42), Article 6); Regulation under Resolution No. 736, paragraph 11.",
+        "zh": "有应税非农业用地的法人，应于1月20日（含）前向土地所在地税务机关提交2027年申报。自动生成的申报表应在账户收到后五个工作日内核对或更正，且不得超过申报截止日；另行核对受理状态。依据：《税法典》第431条新第2款（O‘RQ-1216号法律第2条第42项及第6条）；第736号决议所附条例第11条。"
+      },
+      "type": "hisobot",
+      "id": "nonag-land-report-2027-01-20"
+    },
+    {
+      "date": "2027-01-20",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Mol-mulk soliği: yanvar bönak tölovi",
+        "ru": "Налог на имущество: аванс за январь",
+        "en": "Property tax: January advance payment",
+        "zh": "财产税：1月预缴款"
+      },
+      "note": {
+        "uz": "AOS tölovçisi bölmagan va bönak tölov majburiyati mavjud korxonalar uçun yanvar bönagi yillik soliq summasining 1/12 qismi miqdorida. AOS tölovçileri uçun odatdagi çoraklik tartib amal qiladi. Maxsus toifalar va yangi majburiyatlarni alohida tekşiring. Soliq kodeksi 417(6).",
+        "ru": "Для предприятий, не уплачивающих налог с оборота и обязанных вносить авансы, январский платёж составляет 1/12 годовой суммы налога. Для плательщиков налога с оборота действует обычный квартальный порядок. Особые категории и новые обязательства проверяются отдельно. НК: ст. 417 ч. 6.",
+        "en": "Businesses outside the turnover-tax regime that owe advance payments pay 1/12 of annual property tax for January. Turnover-tax payers normally follow quarterly payments. Check special categories and newly arising obligations separately. Tax Code Article 417(6).",
+        "zh": "不适用营业额税且负有预缴义务的企业，1月财产税预缴金额为年度税额的十二分之一。营业额税纳税人通常按季度缴纳。特殊类别及新产生的义务应另行核对。依据：《税法典》第417条第6款。"
+      },
+      "type": "tolov",
+      "id": "property-advance-payment-2027-01-20"
+    },
+    {
+      "date": "2027-01-20",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Yer soliği: yanvar tölovi",
+        "ru": "Земельный налог: платёж за январь",
+        "en": "Non-agricultural land tax: January payment",
+        "zh": "非农业用地土地税：1月缴款"
+      },
+      "note": {
+        "uz": "Qişloq xöjaligiga möljallanmagan yer soliği majburiyati bor, AOS tölovçisi bölmagan korxonalar yanvar uçun yillik soliq summasining 1/12 qismini tölaydi. AOS tölovçilari odatda çoraklik tartibda tölaydi. Yil davomida yangi majburiyat yuzaga kelsa alohida muddatni tekşiring. Soliq kodeksi 432(1).",
+        "ru": "Организации, не уплачивающие налог с оборота и имеющие обязательство по налогу на несельскохозяйственные земли, вносят за январь 1/12 годовой суммы. Плательщики налога с оборота обычно платят ежеквартально. Для новых обязательств в течение года проверьте отдельный срок. НК: ст. 432 ч. 1.",
+        "en": "Businesses outside the turnover-tax regime liable for non-agricultural land tax pay 1/12 of annual tax for January. Turnover-tax payers normally pay quarterly. Check the separate deadline for obligations arising during the year. Tax Code Article 432(1).",
+        "zh": "不适用营业额税且负有非农业用地土地税义务的企业，1月缴款为年度税额的十二分之一。营业额税纳税人通常按季度缴纳。年内新产生的义务应另行核对期限。依据：《税法典》第432条第1款。"
+      },
+      "type": "tolov",
+      "id": "nonag-land-payment-2027-01-20"
+    },
+    {
+      "date": "2027-01-20",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "2026-yil dekabr QQS: hisobot va tölov",
+        "ru": "НДС за декабрь 2026 года: отчёт и уплата",
+        "en": "December 2026 VAT: filing and payment",
+        "zh": "2026年12月增值税：申报与缴纳"
+      },
+      "note": {
+        "uz": "Umumiy QQS tartibidagi oylik soliq tölovçileri 2026-yil dekabr hisoboti va tölanişi lozim bölgan soliq uçun muddat 20-yanvar. Hisobotni taqdim etiş va tölovni shu sanadan kechiktirmay bajaring. Import, maxsus tartiblar va soliq agentlari uçun alohida qoidalar bor. Kabinetdagi hisobot va tölov holatini alohida tekşiring. Soliq kodeksi 259, 273-moddalar.",
+        "ru": "При общем месячном порядке НДС декларация за декабрь 2026 года и уплата причитающегося налога — не позднее 20 января. Для импорта, специальных режимов и налоговых агентов действуют отдельные правила. Отдельно проверяйте статус отчёта и оплаты в кабинете. НК: ст. 259, 273.",
+        "en": "Standard monthly VAT taxpayers file the December 2026 return and pay any tax due by 20 January. Imports, special regimes and tax agents have separate rules. Check filing and payment status separately in the taxpayer account. Tax Code Articles 259 and 273.",
+        "zh": "按一般月度增值税制度申报的纳税人须于1月20日（含）前提交2026年12月申报表并缴纳应纳税款。进口、特殊制度及扣缴义务人另有规则。申报和付款状态应分别核对。依据：《税法典》第259、273条。"
+      },
+      "type": "hisobot_tolov",
+      "id": "vat-report-payment-2026-12"
+    },
+    {
+      "date": "2027-01-20",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Suv soliği: 2027-yil bönak maʼlumotnomasi",
+        "ru": "Налог за пользование водой: справка об авансах за 2027 год",
+        "en": "Water-use tax: 2027 advance-payment certificate",
+        "zh": "水资源使用税：2027年预缴税款申报资料"
+      },
+      "note": {
+        "uz": "Bönak tölovi majburiyati mavjud suv soliği tölovçileri 2027-yil kutilayotgan suv hajmi va stavkalar asosida hisoblangan soliq summasi töğrisidagi maʼlumotnomani suvdan foydalanish yoki isteʼmol joyidagi soliq organiga taqdim etadi. 448-modda 1-qismidagi istisnolar, yangi tashkil etilganlar va yangi majburiyatlar uçun 30 kunlik qoida alohida tekşiriladi. Soliq kodeksi 448(1–2).",
+        "ru": "Плательщики водного налога, обязанные вносить авансы, представляют по месту водопользования или потребления справку о расчётной сумме на 2027 год исходя из ожидаемого объёма воды и ставок. Проверьте исключения ч. 1 ст. 448 и отдельный 30-дневный срок для новых лиц или обязательств. НК: ст. 448 ч. 1–2.",
+        "en": "Water-use taxpayers liable for advances submit their estimated 2027 tax certificate based on expected water volume and rates to the tax office for the place of use or consumption. Check Article 448(1) exceptions and the separate 30-day rules for new entities or obligations. Tax Code Article 448(1–2).",
+        "zh": "负有预缴义务的水资源使用税纳税人，应依据2027年预计用水量及适用税率计算税额，向用水所在地税务机关提交预缴税款资料。请核对第448条第1款例外及新设纳税人或新产生义务适用的30日期限。依据：《税法典》第448条第1至2款。"
+      },
+      "type": "hisobot",
+      "id": "water-advance-certificate-2027-01-20"
+    },
+    {
+      "date": "2027-01-20",
+      "source": "https://lex.uz/uz/docs/-4674902",
+      "title": {
+        "uz": "Suv soliği: yanvar bönak tölovi",
+        "ru": "Налог за пользование водой: аванс за январь",
+        "en": "Water-use tax: January monthly advance",
+        "zh": "水资源使用税：1月预缴款"
+      },
+      "note": {
+        "uz": "Yillik suv soliği summasi 200 BHMdan ortiq, AOS tölovçisi bölmagan va bönak majburiyati bor yuridik şaxslar uçun yillik summaning 1/12 qismi. Boshqa toifalar uçun muddatni, aynan 200 BHM holatida esa tatbiqni soliq kabinetida tekşiring. Soliq kodeksi 448(1,3).",
+        "ru": "Для юридических лиц, не уплачивающих налог с оборота и обязанных вносить авансы, при годовой сумме водного налога свыше 200 БРВ — 1/12 годовой суммы. Для иных категорий и суммы ровно 200 БРВ уточните применимый порядок в кабинете. НК: ст. 448 ч. 1, 3.",
+        "en": "Legal entities outside the turnover-tax regime owing advances with annual water-use tax above 200 BCU pay 1/12 of annual tax. Verify the applicable schedule for other categories, including exactly 200 BCU, in the taxpayer account. Tax Code Article 448(1,3).",
+        "zh": "不适用营业额税且负有预缴义务、年度水资源使用税超过200个基础计算单位的法人，应缴年度税额的十二分之一。其他类别以及恰好200个基础计算单位的情形，请在纳税人账户核实适用期限。依据：《税法典》第448条第1、3款。"
+      },
+      "type": "tolov",
+      "id": "water-advance-payment-2027-01-20"
     }
   ]
 }
